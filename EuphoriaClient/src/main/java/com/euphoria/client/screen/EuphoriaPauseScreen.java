@@ -23,10 +23,10 @@ public class EuphoriaPauseScreen extends Screen implements EuphoriaScreenMarker 
     @Override
     protected void init() {
         int cx = this.width / 2;
-        int y = this.height / 4 + 16;
-        int w = 200;
+        int w = Layout.width(this.width, 200);
         int h = 20;
         int gap = 24;
+        int y = top();
 
         this.addDrawableChild(ButtonWidget.builder(
                         Text.translatable("menu.returnToGame"),
@@ -52,6 +52,12 @@ public class EuphoriaPauseScreen extends Screen implements EuphoriaScreenMarker 
                 .dimensions(cx - w / 2, y + gap * 2, w, h).build());
     }
 
+    /** Верх блока из трёх кнопок, блок отцентрован по вертикали. */
+    private int top() {
+        int block = 24 * 2 + 20;
+        return Math.max(28, (this.height - block) / 2);
+    }
+
     private void disconnectToTitle() {
         if (this.client == null) {
             return;
@@ -72,7 +78,7 @@ public class EuphoriaPauseScreen extends Screen implements EuphoriaScreenMarker 
         super.render(context, mouseX, mouseY, delta);
         context.drawCenteredTextWithShadow(this.textRenderer,
                 Text.translatable("menu.euphoriaclient.paused"),
-                this.width / 2, this.height / 4 - 8, Theme.ACCENT);
+                this.width / 2, top() - 16, Theme.ACCENT);
     }
 
     @Override

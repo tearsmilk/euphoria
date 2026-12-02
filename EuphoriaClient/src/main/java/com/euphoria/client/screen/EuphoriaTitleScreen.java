@@ -19,7 +19,7 @@ import java.util.List;
  * <p>Два состояния на одном экране:
  * <ul>
  *   <li>главное - фон, кнопки "Играть" и "Настройки" слева по центру по вертикали,
- *       кнопка Credits в левом нижнем углу;</li>
+ *       кнопка Credits в правом нижнем углу;</li>
  *   <li>мини-меню "Играть" - до трёх слотов миров: существующие миры можно
  *       продолжить, пустые слоты открывают создание мира.</li>
  * </ul>
@@ -44,8 +44,8 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
     }
 
     private void initMainMenu() {
-        int left = 24;
-        int w = 160;
+        int left = Layout.margin(this.width);
+        int w = Layout.width(this.width, 160);
         int h = 20;
         int gap = 4;
         // Блок из двух кнопок, отцентрованный по вертикали у левого края.
@@ -75,15 +75,17 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
                                 this.client.setScreen(new EuphoriaCreditsScreen(this));
                             }
                         })
-                .dimensions(8, this.height - h - 8, 80, h).build());
+                .dimensions(this.width - 80 - 8, this.height - h - 8, 80, h).build());
     }
 
     private void initPlayMenu() {
         int cx = this.width / 2;
-        int w = 220;
+        int w = Layout.width(this.width, 220);
         int h = 20;
         int gap = 24;
-        int top = this.height / 4 + 8;
+        // Блок: SLOTS слотов + отступ + "Назад", центрируем по вертикали,
+        // оставляя сверху место под заголовок "Миры".
+        int top = playMenuTop();
 
         List<String> worlds = loadWorldNames();
 
@@ -110,6 +112,11 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
                             this.clearAndInit();
                         })
                 .dimensions(cx - w / 2, top + SLOTS * gap + 10, w, h).build());
+    }
+
+    private int playMenuTop() {
+        int block = SLOTS * 24 + 10 + 20;
+        return Math.max(28, (this.height - block) / 2);
     }
 
     private List<String> loadWorldNames() {
@@ -155,7 +162,7 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
         super.render(context, mouseX, mouseY, delta);
         if (this.playMenuOpen) {
             context.drawCenteredTextWithShadow(this.textRenderer, Text.literal("Миры"),
-                    this.width / 2, this.height / 4 - 12, Theme.ACCENT);
+                    this.width / 2, playMenuTop() - 14, Theme.ACCENT);
         }
     }
 

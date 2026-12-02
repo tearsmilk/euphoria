@@ -39,6 +39,7 @@ public class EuphoriaCreditsScreen extends Screen implements EuphoriaScreenMarke
     private int lineHeight;
     private int entryHeight;
     private int scrollPx;
+    private int panelHalf;
 
     public EuphoriaCreditsScreen(Screen parent) {
         super(Text.literal("Credits"));
@@ -55,20 +56,25 @@ public class EuphoriaCreditsScreen extends Screen implements EuphoriaScreenMarke
         this.entryHeight = this.lineHeight * 2 + 6;
         this.listTop = 44;
         this.listBottom = this.height - 40;
+        // Ширина списка подстраивается под масштаб интерфейса: справа от него
+        // должны поместиться кнопки прокрутки.
+        this.panelHalf = Math.min(200, (this.width - 64) / 2);
+        int arrowX = this.width / 2 + this.panelHalf + 4;
+        int backW = Layout.width(this.width, 200);
 
         int step = Math.max(this.entryHeight, (this.listBottom - this.listTop) / 2);
 
         this.addDrawableChild(ButtonWidget.builder(Text.literal("▲"),
                         b -> scrollBy(-step))
-                .dimensions(this.width / 2 + 172, this.listTop, 20, 20).build());
+                .dimensions(arrowX, this.listTop, 20, 20).build());
 
         this.addDrawableChild(ButtonWidget.builder(Text.literal("▼"),
                         b -> scrollBy(step))
-                .dimensions(this.width / 2 + 172, this.listBottom - 20, 20, 20).build());
+                .dimensions(arrowX, this.listBottom - 20, 20, 20).build());
 
         this.addDrawableChild(ButtonWidget.builder(Text.translatable("gui.back"),
                         b -> close())
-                .dimensions(this.width / 2 - 100, this.height - 30, 200, 20).build());
+                .dimensions(this.width / 2 - backW / 2, this.height - 30, backW, 20).build());
 
         clampScroll();
     }
@@ -103,8 +109,8 @@ public class EuphoriaCreditsScreen extends Screen implements EuphoriaScreenMarke
         context.drawCenteredTextWithShadow(this.textRenderer, Text.literal(COPYRIGHT),
                 this.width / 2, 30, Theme.TEXT_MUTED);
 
-        int left = this.width / 2 - 200;
-        int right = this.width / 2 + 200;
+        int left = this.width / 2 - this.panelHalf;
+        int right = this.width / 2 + this.panelHalf;
         context.enableScissor(left, this.listTop, right, this.listBottom);
         int y = this.listTop - this.scrollPx;
         if (this.entries.isEmpty()) {

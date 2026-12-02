@@ -3,6 +3,7 @@
   "package": "com.euphoria.client.mixin.client",
   "compatibilityLevel": "JAVA_21",
   "client": [
+    "GameOptionsMixin",
     "MinecraftClientMixin"
   ],
   "injectors": {
