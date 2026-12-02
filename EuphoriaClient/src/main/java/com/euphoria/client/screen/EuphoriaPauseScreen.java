@@ -2,7 +2,6 @@ package com.euphoria.client.screen;
 
 import com.euphoria.client.theme.Theme;
 import net.minecraft.client.gui.DrawContext;
-import net.minecraft.client.gui.screen.MessageScreen;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.gui.screen.TitleScreen;
 import net.minecraft.client.gui.screen.option.OptionsScreen;
@@ -57,16 +56,10 @@ public class EuphoriaPauseScreen extends Screen implements EuphoriaScreenMarker 
         if (this.client == null) {
             return;
         }
-        boolean singleplayer = this.client.isInSingleplayer();
-        if (this.client.world != null) {
-            this.client.world.disconnect();
-        }
-        if (singleplayer) {
-            this.client.disconnect(new MessageScreen(Text.translatable("menu.savingLevel")));
-        } else {
-            this.client.disconnect();
-        }
-        this.client.setScreen(new TitleScreen());
+        // 1.21.11: disconnect(Screen экран-после-отключения, boolean transferring).
+        // Клиент сам выгружает мир и сохраняет одиночную игру. Передаём наш
+        // TitleScreen (миксин подменит его на EuphoriaTitleScreen).
+        this.client.disconnect(new TitleScreen(), false);
     }
 
     @Override
