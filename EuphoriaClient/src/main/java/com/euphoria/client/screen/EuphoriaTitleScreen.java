@@ -1,18 +1,32 @@
 package com.euphoria.client.screen;
 
+import com.euphoria.client.EuphoriaClient;
 import com.euphoria.client.theme.Theme;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
+import net.minecraft.client.gui.screen.world.CreateWorldScreen;
 import net.minecraft.client.gui.widget.ButtonWidget;
 import net.minecraft.text.Text;
+import net.minecraft.world.level.storage.LevelStorage;
+
+import java.util.ArrayList;
+import java.util.List;
 
 /**
  * Собственное главное меню, заменяющее ванильный {@code TitleScreen}.
  *
- * <p>Экран почти пустой: фон и одна кнопка Credits в левом нижнем углу.
- * Остальной UI добавим по мере дизайна.
+ * <p>Два состояния на одном экране:
+ * <ul>
+ *   <li>главное - фон, кнопка "Играть" и кнопка Credits в левом нижнем углу;</li>
+ *   <li>мини-меню "Играть" - до трёх слотов миров: существующие миры можно
+ *       продолжить, пустые слоты открывают создание мира.</li>
+ * </ul>
  */
 public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker {
+
+    private static final int SLOTS = 3;
+
+    private boolean playMenuOpen = false;
 
     public EuphoriaTitleScreen() {
         super(Text.translatable("menu.euphoriaclient.title"));
@@ -20,9 +34,26 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
 
     @Override
     protected void init() {
-        int w = 80;
+        if (this.playMenuOpen) {
+            initPlayMenu();
+        } else {
+            initMainMenu();
+        }
+    }
+
+    private void initMainMenu() {
+        int cx = this.width / 2;
+        int w = 200;
         int h = 20;
-        int margin = 8;
+
+        this.addDrawableChild(ButtonWidget.builder(
+                        Text.literal("Играть"),
+                        b -> {
+                            this.playMenuOpen = true;
+                            this.clearAndInit();
+                        })
+                .dimensions(cx - w / 2, this.height / 2 - h / 2, w, h).build());
+
         this.addDrawableChild(ButtonWidget.builder(
                         Text.literal("Credits"),
                         b -> {
@@ -30,12 +61,86 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
                                 this.client.setScreen(new EuphoriaCreditsScreen(this));
                             }
                         })
-                .dimensions(margin, this.height - h - margin, w, h).build());
+                .dimensions(8, this.height - h - 8, 80, h).build());
+    }
+
+    private void initPlayMenu() {
+        int cx = this.width / 2;
+        int w = 220;
+        int h = 20;
+        int gap = 24;
+        int top = this.height / 4 + 8;
+
+        List<String> worlds = loadWorldNames();
+
+        for (int i = 0; i < SLOTS; i++) {
+            int y = top + i * gap;
+            if (i < worlds.size()) {
+                String name = worlds.get(i);
+                this.addDrawableChild(ButtonWidget.builder(
+                                Text.literal("Играть: " + name),
+                                b -> playWorld(name))
+                        .dimensions(cx - w / 2, y, w, h).build());
+            } else {
+                this.addDrawableChild(ButtonWidget.builder(
+                                Text.literal("Слот " + (i + 1) + ": создать мир"),
+                                b -> createWorld())
+                        .dimensions(cx - w / 2, y, w, h).build());
+            }
+        }
+
+        this.addDrawableChild(ButtonWidget.builder(
+                        Text.translatable("gui.back"),
+                        b -> {
+                            this.playMenuOpen = false;
+                            this.clearAndInit();
+                        })
+                .dimensions(cx - w / 2, top + SLOTS * gap + 10, w, h).build());
+    }
+
+    private List<String> loadWorldNames() {
+        List<String> names = new ArrayList<>();
+        if (this.client == null) {
+            return names;
+        }
+        try {
+            LevelStorage.LevelList list = this.client.getLevelStorage().getLevelList();
+            for (LevelStorage.LevelSave save : list.levels()) {
+                names.add(save.getRootPath());
+                if (names.size() >= SLOTS) {
+                    break;
+                }
+            }
+        } catch (Exception e) {
+            EuphoriaClient.LOGGER.warn("[EuphoriaClient] Не удалось прочитать список миров", e);
+        }
+        return names;
+    }
+
+    private void playWorld(String name) {
+        if (this.client != null) {
+            this.client.createIntegratedServerLoader().start(name, () -> this.client.setScreen(this));
+        }
+    }
+
+    private void createWorld() {
+        if (this.client != null) {
+            CreateWorldScreen.create(this.client, this);
+        }
     }
 
     @Override
     public void renderBackground(DrawContext context, int mouseX, int mouseY, float delta) {
         context.fillGradient(0, 0, this.width, this.height, Theme.BG_TOP, Theme.BG_BOTTOM);
+    }
+
+    @Override
+    public void render(DrawContext context, int mouseX, int mouseY, float delta) {
+        super.render(context, mouseX, mouseY, delta);
+        if (this.playMenuOpen) {
+            context.drawCenteredTextWithShadow(this.textRenderer, Text.literal("Миры"),
+                    this.width / 2, this.height / 4 - 12, Theme.ACCENT);
+        }
     }
 
     @Override
