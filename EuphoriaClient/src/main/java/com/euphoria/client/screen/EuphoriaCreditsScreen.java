@@ -1,18 +1,44 @@
 package com.euphoria.client.screen;
 
+import com.euphoria.client.EuphoriaClient;
 import com.euphoria.client.theme.Theme;
+import com.google.gson.JsonArray;
+import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
+import com.google.gson.JsonParser;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.gui.widget.ButtonWidget;
 import net.minecraft.text.Text;
 
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.List;
+
 /**
- * Экран Credits (плейсхолдер). Открывается кнопкой из главного меню.
- * Содержимое заполним позже; пока фон, заголовок и кнопка возврата.
+ * Экран Credits. Открывается кнопкой из главного меню.
+ *
+ * <p>Сверху - ванильная строка копирайта Mojang. Ниже - прокручиваемый список
+ * сторонних модов и их авторов. Список берётся из редактируемого файла
+ * {@code assets/euphoriaclient/credits.json} (блок "mods": [{name, authors}]).
+ *
+ * <p>Прокрутка - кнопками со стрелками (колесо мыши добавим позже: в 1.21.11
+ * сигнатуры ввода изменились, не хочу гадать).
  */
 public class EuphoriaCreditsScreen extends Screen implements EuphoriaScreenMarker {
 
+    private static final String COPYRIGHT = "Copyright Mojang AB. Do not distribute!";
+
     private final Screen parent;
+    private final List<ModEntry> entries = new ArrayList<>();
+
+    private int listTop;
+    private int listBottom;
+    private int lineHeight;
+    private int entryHeight;
+    private int scrollPx;
 
     public EuphoriaCreditsScreen(Screen parent) {
         super(Text.literal("Credits"));
@@ -21,16 +47,46 @@ public class EuphoriaCreditsScreen extends Screen implements EuphoriaScreenMarke
 
     @Override
     protected void init() {
-        int w = 200;
-        int h = 20;
-        this.addDrawableChild(ButtonWidget.builder(
-                        Text.translatable("gui.back"),
-                        b -> {
-                            if (this.client != null) {
-                                this.client.setScreen(this.parent);
-                            }
-                        })
-                .dimensions(this.width / 2 - w / 2, this.height - 40, w, h).build());
+        if (this.entries.isEmpty()) {
+            this.entries.addAll(loadEntries());
+        }
+
+        this.lineHeight = this.textRenderer.fontHeight + 2;
+        this.entryHeight = this.lineHeight * 2 + 6;
+        this.listTop = 44;
+        this.listBottom = this.height - 40;
+
+        int step = Math.max(this.entryHeight, (this.listBottom - this.listTop) / 2);
+
+        this.addDrawableChild(ButtonWidget.builder(Text.literal("▲"),
+                        b -> scrollBy(-step))
+                .dimensions(this.width / 2 + 172, this.listTop, 20, 20).build());
+
+        this.addDrawableChild(ButtonWidget.builder(Text.literal("▼"),
+                        b -> scrollBy(step))
+                .dimensions(this.width / 2 + 172, this.listBottom - 20, 20, 20).build());
+
+        this.addDrawableChild(ButtonWidget.builder(Text.translatable("gui.back"),
+                        b -> close())
+                .dimensions(this.width / 2 - 100, this.height - 30, 200, 20).build());
+
+        clampScroll();
+    }
+
+    private void scrollBy(int delta) {
+        this.scrollPx += delta;
+        clampScroll();
+    }
+
+    private void clampScroll() {
+        int visible = this.listBottom - this.listTop;
+        int total = this.entries.size() * this.entryHeight;
+        int max = Math.max(0, total - visible);
+        if (this.scrollPx < 0) {
+            this.scrollPx = 0;
+        } else if (this.scrollPx > max) {
+            this.scrollPx = max;
+        }
     }
 
     @Override
@@ -41,11 +97,29 @@ public class EuphoriaCreditsScreen extends Screen implements EuphoriaScreenMarke
     @Override
     public void render(DrawContext context, int mouseX, int mouseY, float delta) {
         super.render(context, mouseX, mouseY, delta);
+
         context.drawCenteredTextWithShadow(this.textRenderer, Text.literal("Credits"),
-                this.width / 2, this.height / 3, Theme.ACCENT);
-        context.drawCenteredTextWithShadow(this.textRenderer,
-                Text.literal("Euphoria - placeholder"),
-                this.width / 2, this.height / 3 + 16, Theme.TEXT_MUTED);
+                this.width / 2, 16, Theme.ACCENT);
+        context.drawCenteredTextWithShadow(this.textRenderer, Text.literal(COPYRIGHT),
+                this.width / 2, 30, Theme.TEXT_MUTED);
+
+        int left = this.width / 2 - 200;
+        int right = this.width / 2 + 200;
+        context.enableScissor(left, this.listTop, right, this.listBottom);
+        int y = this.listTop - this.scrollPx;
+        if (this.entries.isEmpty()) {
+            context.drawCenteredTextWithShadow(this.textRenderer,
+                    Text.literal("Список пуст"), this.width / 2, y, Theme.TEXT_MUTED);
+        } else {
+            for (ModEntry entry : this.entries) {
+                context.drawCenteredTextWithShadow(this.textRenderer,
+                        Text.literal(entry.name()), this.width / 2, y, Theme.TEXT);
+                context.drawCenteredTextWithShadow(this.textRenderer,
+                        Text.literal(entry.authors()), this.width / 2, y + this.lineHeight, Theme.TEXT_MUTED);
+                y += this.entryHeight;
+            }
+        }
+        context.disableScissor();
     }
 
     @Override
@@ -53,5 +127,32 @@ public class EuphoriaCreditsScreen extends Screen implements EuphoriaScreenMarke
         if (this.client != null) {
             this.client.setScreen(this.parent);
         }
+    }
+
+    private static List<ModEntry> loadEntries() {
+        List<ModEntry> result = new ArrayList<>();
+        try (InputStream is = EuphoriaCreditsScreen.class.getResourceAsStream("/assets/euphoriaclient/credits.json")) {
+            if (is == null) {
+                return result;
+            }
+            try (InputStreamReader reader = new InputStreamReader(is, StandardCharsets.UTF_8)) {
+                JsonObject root = JsonParser.parseReader(reader).getAsJsonObject();
+                JsonArray mods = root.getAsJsonArray("mods");
+                if (mods != null) {
+                    for (JsonElement element : mods) {
+                        JsonObject mod = element.getAsJsonObject();
+                        String name = mod.has("name") ? mod.get("name").getAsString() : "?";
+                        String authors = mod.has("authors") ? mod.get("authors").getAsString() : "";
+                        result.add(new ModEntry(name, authors));
+                    }
+                }
+            }
+        } catch (Exception e) {
+            EuphoriaClient.LOGGER.warn("[EuphoriaClient] Не удалось прочитать credits.json", e);
+        }
+        return result;
+    }
+
+    private record ModEntry(String name, String authors) {
     }
 }

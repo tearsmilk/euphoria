@@ -1,0 +1,6 @@
+{
+  "mods": [
+    { "name": "Fabric API", "authors": "FabricMC" },
+    { "name": "EuphoriaClient", "authors": "hoka" }
+  ]
+}
