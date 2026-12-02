@@ -1,6 +1,7 @@
 name: EuphoriaClient build
 
 on:
+  workflow_dispatch:
   push:
     branches: [ main ]
     paths:
@@ -33,3 +34,11 @@ jobs:
 
       - name: Build
         run: ./gradlew build --stacktrace --no-daemon
+
+      - name: Upload jar
+        uses: actions/upload-artifact@v4
+        with:
+          name: euphoriaclient
+          path: |
+            EuphoriaClient/build/libs/*.jar
+            !EuphoriaClient/build/libs/*-sources.jar
