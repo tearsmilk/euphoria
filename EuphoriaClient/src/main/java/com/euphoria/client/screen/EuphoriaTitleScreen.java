@@ -4,7 +4,7 @@ import com.euphoria.client.EuphoriaClient;
 import com.euphoria.client.theme.Theme;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
-import net.minecraft.client.gui.screen.world.CreateWorldScreen;
+import net.minecraft.client.gui.screen.world.SelectWorldScreen;
 import net.minecraft.client.gui.widget.ButtonWidget;
 import net.minecraft.text.Text;
 import net.minecraft.world.level.storage.LevelStorage;
@@ -84,7 +84,7 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
             } else {
                 this.addDrawableChild(ButtonWidget.builder(
                                 Text.literal("Слот " + (i + 1) + ": создать мир"),
-                                b -> createWorld())
+                                b -> openWorldScreen())
                         .dimensions(cx - w / 2, y, w, h).build());
             }
         }
@@ -123,9 +123,11 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
         }
     }
 
-    private void createWorld() {
+    private void openWorldScreen() {
         if (this.client != null) {
-            CreateWorldScreen.create(this.client, this);
+            // Создание мира в 1.21.11 идёт через полноценный экран выбора/создания
+            // миров (там корректный для версии мастер генерации).
+            this.client.setScreen(new SelectWorldScreen(this));
         }
     }
 
