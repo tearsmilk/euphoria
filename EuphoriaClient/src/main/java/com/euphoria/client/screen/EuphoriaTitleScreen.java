@@ -4,6 +4,7 @@ import com.euphoria.client.EuphoriaClient;
 import com.euphoria.client.theme.Theme;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
+import net.minecraft.client.gui.screen.option.OptionsScreen;
 import net.minecraft.client.gui.screen.world.SelectWorldScreen;
 import net.minecraft.client.gui.widget.ButtonWidget;
 import net.minecraft.text.Text;
@@ -17,7 +18,8 @@ import java.util.List;
  *
  * <p>Два состояния на одном экране:
  * <ul>
- *   <li>главное - фон, кнопка "Играть" и кнопка Credits в левом нижнем углу;</li>
+ *   <li>главное - фон, кнопки "Играть" и "Настройки" слева по центру по вертикали,
+ *       кнопка Credits в левом нижнем углу;</li>
  *   <li>мини-меню "Играть" - до трёх слотов миров: существующие миры можно
  *       продолжить, пустые слоты открывают создание мира.</li>
  * </ul>
@@ -42,9 +44,12 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
     }
 
     private void initMainMenu() {
-        int cx = this.width / 2;
-        int w = 200;
+        int left = 24;
+        int w = 160;
         int h = 20;
+        int gap = 4;
+        // Блок из двух кнопок, отцентрованный по вертикали у левого края.
+        int top = this.height / 2 - (h * 2 + gap) / 2;
 
         this.addDrawableChild(ButtonWidget.builder(
                         Text.literal("Играть"),
@@ -52,7 +57,16 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
                             this.playMenuOpen = true;
                             this.clearAndInit();
                         })
-                .dimensions(cx - w / 2, this.height / 2 - h / 2, w, h).build());
+                .dimensions(left, top, w, h).build());
+
+        this.addDrawableChild(ButtonWidget.builder(
+                        Text.translatable("menu.options"),
+                        b -> {
+                            if (this.client != null) {
+                                this.client.setScreen(new OptionsScreen(this, this.client.options));
+                            }
+                        })
+                .dimensions(left, top + h + gap, w, h).build());
 
         this.addDrawableChild(ButtonWidget.builder(
                         Text.literal("Credits"),
