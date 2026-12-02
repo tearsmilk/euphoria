@@ -2,12 +2,14 @@ package com.euphoria.client.screen;
 
 import com.euphoria.client.EuphoriaClient;
 import com.euphoria.client.theme.Theme;
+import net.minecraft.client.gl.RenderPipelines;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.gui.screen.option.OptionsScreen;
 import net.minecraft.client.gui.screen.world.SelectWorldScreen;
 import net.minecraft.client.gui.widget.ButtonWidget;
 import net.minecraft.text.Text;
+import net.minecraft.util.Identifier;
 import net.minecraft.world.level.storage.LevelStorage;
 
 import java.util.ArrayList;
@@ -27,6 +29,12 @@ import java.util.List;
 public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker {
 
     private static final int SLOTS = 3;
+
+    /** Фон главного меню: assets/euphoriaclient/textures/gui/title_background.png. */
+    private static final Identifier BACKGROUND =
+            Identifier.of(EuphoriaClient.MOD_ID, "textures/gui/title_background.png");
+    private static final int BG_WIDTH = 1920;
+    private static final int BG_HEIGHT = 1080;
 
     private boolean playMenuOpen = false;
 
@@ -114,6 +122,16 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
                 .dimensions(cx - w / 2, top + SLOTS * gap + 10, w, h).build());
     }
 
+    private Boolean backgroundPresent;
+
+    private boolean hasBackground() {
+        if (this.backgroundPresent == null) {
+            this.backgroundPresent = this.client != null
+                    && this.client.getResourceManager().getResource(BACKGROUND).isPresent();
+        }
+        return this.backgroundPresent;
+    }
+
     private int playMenuTop() {
         int block = SLOTS * 24 + 10 + 20;
         return Math.max(28, (this.height - block) / 2);
@@ -154,7 +172,26 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
 
     @Override
     public void renderBackground(DrawContext context, int mouseX, int mouseY, float delta) {
-        context.fillGradient(0, 0, this.width, this.height, Theme.BG_TOP, Theme.BG_BOTTOM);
+        if (!hasBackground()) {
+            // Картинки нет в ресурсах - запасной вариант, градиент.
+            context.fillGradient(0, 0, this.width, this.height, Theme.BG_TOP, Theme.BG_BOTTOM);
+            return;
+        }
+        // Картинка растягивается "по заполнению" (cover): закрывает весь экран
+        // при любом соотношении сторон и масштабе интерфейса, лишнее по краям
+        // обрезается симметрично.
+        float scale = Math.max((float) this.width / BG_WIDTH, (float) this.height / BG_HEIGHT);
+        int regionW = Math.round(this.width / scale);
+        int regionH = Math.round(this.height / scale);
+        float u = (BG_WIDTH - regionW) / 2.0F;
+        float v = (BG_HEIGHT - regionH) / 2.0F;
+        context.drawTexture(RenderPipelines.GUI_TEXTURED, BACKGROUND, 0, 0, u, v,
+                this.width, this.height, regionW, regionH, BG_WIDTH, BG_HEIGHT, 0xFFFFFFFF);
+
+        if (this.playMenuOpen) {
+            // Под мини-меню миров - лёгкое затемнение, чтобы читались кнопки.
+            context.fillGradient(0, 0, this.width, this.height, Theme.OVERLAY_TOP, Theme.OVERLAY_BOTTOM);
+        }
     }
 
     @Override
