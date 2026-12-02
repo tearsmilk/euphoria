@@ -1,0 +1,35 @@
+name: EuphoriaClient build
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'EuphoriaClient/**'
+      - '.github/workflows/euphoriaclient-build.yml'
+  pull_request:
+    paths:
+      - 'EuphoriaClient/**'
+      - '.github/workflows/euphoriaclient-build.yml'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: EuphoriaClient
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+
+      - name: Make gradlew executable
+        run: chmod +x gradlew
+
+      - name: Build
+        run: ./gradlew build --stacktrace --no-daemon
