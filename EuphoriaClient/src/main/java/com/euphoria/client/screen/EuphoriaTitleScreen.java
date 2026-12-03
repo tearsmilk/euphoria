@@ -95,11 +95,22 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
         l.left = Layout.margin(this.width);
         l.logoTop = Math.max(Layout.EDGE, this.height / 14);
         l.logoH = Math.max(28, Math.min(64, this.height / 5));
+        // Логотип не шире экрана: при нехватке места уменьшаем его целиком.
+        l.logoW = Math.round(l.logoH * (float) LOGO_WIDTH / LOGO_HEIGHT);
+        int maxLogoW = this.width - l.left - Layout.EDGE;
+        if (l.logoW > maxLogoW) {
+            l.logoW = maxLogoW;
+            l.logoH = Math.round(l.logoW * (float) LOGO_HEIGHT / LOGO_WIDTH);
+        }
+        // Значок версии - по центру под логотипом, слегка заходит на него.
+        l.versionH = Math.round(l.logoH * 0.55F);
+        l.versionW = Math.round(l.versionH * (float) VERSION_WIDTH / VERSION_HEIGHT);
+        l.versionTop = l.logoTop + l.logoH - Math.round(l.versionH * 0.2F);
         l.buttonW = Layout.width(this.width, compact ? 130 : 160);
         l.buttonH = compact ? 22 : 26;
         l.gap = compact ? 5 : 7;
         l.textScale = compact ? 1.25F : 1.5F;
-        l.buttonsTop = l.logoTop + l.logoH + Math.max(10, this.height / 18);
+        l.buttonsTop = l.versionTop + l.versionH + Math.max(8, this.height / 22);
         return l;
     }
 
@@ -107,6 +118,10 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
         int left;
         int logoTop;
         int logoH;
+        int logoW;
+        int versionTop;
+        int versionH;
+        int versionW;
         int buttonsTop;
         int buttonW;
         int buttonH;
@@ -160,18 +175,22 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
     private static final int LOGO_WIDTH = 1000;
     private static final int LOGO_HEIGHT = 200;
 
+    /** Значок версии под логотипом: assets/euphoriaclient/textures/gui/version.png. */
+    private static final Identifier VERSION =
+            Identifier.of(EuphoriaClient.MOD_ID, "textures/gui/version.png");
+    private static final int VERSION_WIDTH = 400;
+    private static final int VERSION_HEIGHT = 245;
+
     private void renderLogo(DrawContext context) {
         MainLayout l = mainLayout();
-        if (LOGO_WIDTH > 0 && hasResource(LOGO)) {
-            int h = l.logoH;
-            int w = Math.round(h * (float) LOGO_WIDTH / LOGO_HEIGHT);
-            int maxW = this.width - l.left - Layout.EDGE;
-            if (w > maxW) {
-                w = maxW;
-                h = Math.round(w * (float) LOGO_HEIGHT / LOGO_WIDTH);
-            }
+        if (hasResource(LOGO)) {
             context.drawTexture(RenderPipelines.GUI_TEXTURED, LOGO, l.left, l.logoTop, 0.0F, 0.0F,
-                    w, h, LOGO_WIDTH, LOGO_HEIGHT, LOGO_WIDTH, LOGO_HEIGHT, 0xFFFFFFFF);
+                    l.logoW, l.logoH, LOGO_WIDTH, LOGO_HEIGHT, LOGO_WIDTH, LOGO_HEIGHT, 0xFFFFFFFF);
+            if (hasResource(VERSION)) {
+                int vx = l.left + (l.logoW - l.versionW) / 2;
+                context.drawTexture(RenderPipelines.GUI_TEXTURED, VERSION, vx, l.versionTop, 0.0F, 0.0F,
+                        l.versionW, l.versionH, VERSION_WIDTH, VERSION_HEIGHT, VERSION_WIDTH, VERSION_HEIGHT, 0xFFFFFFFF);
+            }
             return;
         }
         // Запасной вариант, пока нет картинки: крупная надпись.
@@ -183,8 +202,12 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
         context.getMatrices().popMatrix();
     }
 
+    /** Проверка наличия текстуры, с кэшем: вызывается каждый кадр. */
+    private final java.util.Map<Identifier, Boolean> resourceCache = new java.util.HashMap<>();
+
     private boolean hasResource(Identifier id) {
-        return this.client != null && this.client.getResourceManager().getResource(id).isPresent();
+        return this.resourceCache.computeIfAbsent(id, key ->
+                this.client != null && this.client.getResourceManager().getResource(key).isPresent());
     }
 
     private int playMenuTop() {
