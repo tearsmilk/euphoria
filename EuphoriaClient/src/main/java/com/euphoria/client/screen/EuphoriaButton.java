@@ -5,18 +5,20 @@ import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.font.TextRenderer;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.widget.ButtonWidget;
-import net.minecraft.text.Text;
 
 /**
  * Крупная фиолетовая кнопка главного меню в "блочном" стиле:
  * тёмная рамка, светлая кромка сверху, тень снизу, градиентная заливка
  * и увеличенный текст. При наведении заливка светлеет.
+ *
+ * <p>Тип {@code net.minecraft.text.Text} пишется полностью: внутри ButtonWidget
+ * есть вложенный класс с тем же именем.
  */
 public class EuphoriaButton extends ButtonWidget {
 
     private final float textScale;
 
-    public EuphoriaButton(int x, int y, int width, int height, Text message, float textScale, PressAction onPress) {
+    public EuphoriaButton(int x, int y, int width, int height, net.minecraft.text.Text message, float textScale, PressAction onPress) {
         super(x, y, width, height, message, onPress, DEFAULT_NARRATION_SUPPLIER);
         this.textScale = textScale;
     }
