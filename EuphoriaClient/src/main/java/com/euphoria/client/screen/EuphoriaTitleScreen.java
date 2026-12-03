@@ -5,9 +5,9 @@ import com.euphoria.client.theme.Theme;
 import net.minecraft.client.gl.RenderPipelines;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
+import net.minecraft.client.gui.screen.multiplayer.MultiplayerScreen;
 import net.minecraft.client.gui.screen.option.OptionsScreen;
 import net.minecraft.client.gui.screen.world.SelectWorldScreen;
-import net.minecraft.client.gui.widget.ButtonWidget;
 import net.minecraft.text.Text;
 import net.minecraft.util.Identifier;
 import net.minecraft.world.level.storage.LevelStorage;
@@ -20,8 +20,8 @@ import java.util.List;
  *
  * <p>Два состояния на одном экране:
  * <ul>
- *   <li>главное - фон, кнопки "Играть" и "Настройки" слева по центру по вертикали,
- *       кнопка Credits в правом нижнем углу;</li>
+ *   <li>главное - фон, логотип слева сверху, под ним фиолетовые кнопки
+ *       "Начать", "Сетевая игра", "Настройки"; Credits в правом нижнем углу;</li>
  *   <li>мини-меню "Играть" - до трёх слотов миров: существующие миры можно
  *       продолжить, пустые слоты открывают создание мира.</li>
  * </ul>
@@ -52,38 +52,66 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
     }
 
     private void initMainMenu() {
-        int left = Layout.margin(this.width);
-        int w = Layout.width(this.width, 160);
-        int h = 20;
-        int gap = 4;
-        // Блок из двух кнопок, отцентрованный по вертикали у левого края.
-        int top = this.height / 2 - (h * 2 + gap) / 2;
+        MainLayout l = mainLayout();
 
-        this.addDrawableChild(ButtonWidget.builder(
-                        Text.literal("Играть"),
-                        b -> {
-                            this.playMenuOpen = true;
-                            this.clearAndInit();
-                        })
-                .dimensions(left, top, w, h).build());
+        this.addDrawableChild(new EuphoriaButton(l.left, l.buttonsTop, l.buttonW, l.buttonH,
+                Text.literal("Начать"), l.textScale, b -> {
+                    this.playMenuOpen = true;
+                    this.clearAndInit();
+                }));
 
-        this.addDrawableChild(ButtonWidget.builder(
-                        Text.translatable("menu.options"),
-                        b -> {
-                            if (this.client != null) {
-                                this.client.setScreen(new OptionsScreen(this, this.client.options));
-                            }
-                        })
-                .dimensions(left, top + h + gap, w, h).build());
+        this.addDrawableChild(new EuphoriaButton(l.left, l.buttonsTop + (l.buttonH + l.gap), l.buttonW, l.buttonH,
+                Text.literal("Сетевая игра"), l.textScale, b -> {
+                    if (this.client != null) {
+                        this.client.setScreen(new MultiplayerScreen(this));
+                    }
+                }));
 
-        this.addDrawableChild(ButtonWidget.builder(
-                        Text.literal("Credits"),
-                        b -> {
-                            if (this.client != null) {
-                                this.client.setScreen(new EuphoriaCreditsScreen(this));
-                            }
-                        })
-                .dimensions(this.width - 80 - 8, this.height - h - 8, 80, h).build());
+        this.addDrawableChild(new EuphoriaButton(l.left, l.buttonsTop + (l.buttonH + l.gap) * 2, l.buttonW, l.buttonH,
+                Text.translatable("menu.options"), l.textScale, b -> {
+                    if (this.client != null) {
+                        this.client.setScreen(new OptionsScreen(this, this.client.options));
+                    }
+                }));
+
+        int cw = 70;
+        int ch = 18;
+        this.addDrawableChild(new EuphoriaButton(this.width - cw - Layout.EDGE, this.height - ch - Layout.EDGE, cw, ch,
+                Text.literal("Credits"), 1.0F, b -> {
+                    if (this.client != null) {
+                        this.client.setScreen(new EuphoriaCreditsScreen(this));
+                    }
+                }));
+    }
+
+    /**
+     * Раскладка главного меню: логотип в левом верхнем углу, под ним столбик
+     * из трёх крупных кнопок. Размеры подстраиваются под масштаб интерфейса,
+     * чтобы всё помещалось даже в минимальные 320x240.
+     */
+    private MainLayout mainLayout() {
+        MainLayout l = new MainLayout();
+        boolean compact = this.height < 300;
+        l.left = Layout.margin(this.width);
+        l.logoTop = Math.max(Layout.EDGE, this.height / 14);
+        l.logoH = Math.max(28, Math.min(64, this.height / 5));
+        l.buttonW = Layout.width(this.width, compact ? 130 : 160);
+        l.buttonH = compact ? 22 : 26;
+        l.gap = compact ? 5 : 7;
+        l.textScale = compact ? 1.25F : 1.5F;
+        l.buttonsTop = l.logoTop + l.logoH + Math.max(10, this.height / 18);
+        return l;
+    }
+
+    private static final class MainLayout {
+        int left;
+        int logoTop;
+        int logoH;
+        int buttonsTop;
+        int buttonW;
+        int buttonH;
+        int gap;
+        float textScale;
     }
 
     private void initPlayMenu() {
@@ -101,25 +129,19 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
             int y = top + i * gap;
             if (i < worlds.size()) {
                 String name = worlds.get(i);
-                this.addDrawableChild(ButtonWidget.builder(
-                                Text.literal("Играть: " + name),
-                                b -> playWorld(name))
-                        .dimensions(cx - w / 2, y, w, h).build());
+                this.addDrawableChild(new EuphoriaButton(cx - w / 2, y, w, h,
+                        Text.literal("Играть: " + name), 1.0F, b -> playWorld(name)));
             } else {
-                this.addDrawableChild(ButtonWidget.builder(
-                                Text.literal("Слот " + (i + 1) + ": создать мир"),
-                                b -> openWorldScreen())
-                        .dimensions(cx - w / 2, y, w, h).build());
+                this.addDrawableChild(new EuphoriaButton(cx - w / 2, y, w, h,
+                        Text.literal("Слот " + (i + 1) + ": создать мир"), 1.0F, b -> openWorldScreen()));
             }
         }
 
-        this.addDrawableChild(ButtonWidget.builder(
-                        Text.translatable("gui.back"),
-                        b -> {
-                            this.playMenuOpen = false;
-                            this.clearAndInit();
-                        })
-                .dimensions(cx - w / 2, top + SLOTS * gap + 10, w, h).build());
+        this.addDrawableChild(new EuphoriaButton(cx - w / 2, top + SLOTS * gap + 10, w, h,
+                Text.translatable("gui.back"), 1.0F, b -> {
+                    this.playMenuOpen = false;
+                    this.clearAndInit();
+                }));
     }
 
     private Boolean backgroundPresent;
@@ -130,6 +152,39 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
                     && this.client.getResourceManager().getResource(BACKGROUND).isPresent();
         }
         return this.backgroundPresent;
+    }
+
+    /** Логотип-название: assets/euphoriaclient/textures/gui/logo.png. */
+    private static final Identifier LOGO =
+            Identifier.of(EuphoriaClient.MOD_ID, "textures/gui/logo.png");
+    private static final int LOGO_WIDTH = 0;
+    private static final int LOGO_HEIGHT = 0;
+
+    private void renderLogo(DrawContext context) {
+        MainLayout l = mainLayout();
+        if (LOGO_WIDTH > 0 && hasResource(LOGO)) {
+            int h = l.logoH;
+            int w = Math.round(h * (float) LOGO_WIDTH / LOGO_HEIGHT);
+            int maxW = this.width - l.left - Layout.EDGE;
+            if (w > maxW) {
+                w = maxW;
+                h = Math.round(w * (float) LOGO_HEIGHT / LOGO_WIDTH);
+            }
+            context.drawTexture(RenderPipelines.GUI_TEXTURED, LOGO, l.left, l.logoTop, 0.0F, 0.0F,
+                    w, h, LOGO_WIDTH, LOGO_HEIGHT, LOGO_WIDTH, LOGO_HEIGHT, 0xFFFFFFFF);
+            return;
+        }
+        // Запасной вариант, пока нет картинки: крупная надпись.
+        float s = l.logoH / (float) this.textRenderer.fontHeight * 0.6F;
+        context.getMatrices().pushMatrix();
+        context.getMatrices().translate(l.left, l.logoTop + (l.logoH - this.textRenderer.fontHeight * s) / 2.0F);
+        context.getMatrices().scale(s, s);
+        context.drawTextWithShadow(this.textRenderer, Text.literal("EUPHORIA"), 0, 0, Theme.LOGO);
+        context.getMatrices().popMatrix();
+    }
+
+    private boolean hasResource(Identifier id) {
+        return this.client != null && this.client.getResourceManager().getResource(id).isPresent();
     }
 
     private int playMenuTop() {
@@ -197,6 +252,9 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
     @Override
     public void render(DrawContext context, int mouseX, int mouseY, float delta) {
         super.render(context, mouseX, mouseY, delta);
+        if (!this.playMenuOpen) {
+            renderLogo(context);
+        }
         if (this.playMenuOpen) {
             context.drawCenteredTextWithShadow(this.textRenderer, Text.literal("Миры"),
                     this.width / 2, playMenuTop() - 14, Theme.ACCENT);
