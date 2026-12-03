@@ -1,0 +1,81 @@
+{
+  "id": "ch1_p1",
+  "group": "Глава I. Пробуждение",
+  "title": "Акт I. Первый рассвет",
+  "icon": "minecraft:campfire",
+  "order": 10,
+  "quests": [
+    {
+      "id": "euphoria:ch1_p1_q01_shore_wreck",
+      "title": "Обломки на берегу",
+      "subtitle": "Wreckage on the Shore",
+      "icon": "minecraft:chest",
+      "shape": "circle",
+      "size": 1.25,
+      "x": 0,
+      "y": 0,
+      "description": [
+        "Повозка разбита, возница ранен, а дорога позади размыта. Прежде чем думать о чём-то большем, нужно помочь выжившему и собрать то, что уцелело.",
+        "",
+        "Ночью, в сильный дождь, повозка торгового каравана сорвалась с подмытого склона к реке Мора. Возница Корвин выжил, но сломал ногу и не может идти. Груз частью разбросан по берегу, частью ушёл в воду."
+      ],
+      "tasks": [
+        { "type": "checkmark", "title": "Осмотреть место крушения: обрыв склона, перевёрнутую повозку и кромку воды" },
+        { "type": "item", "item": "minecraft:water_bucket", "count": 1, "title": "Принести Корвину воды" },
+        { "type": "item", "item": "minecraft:chest", "count": 3, "title": "Собрать уцелевший груз: 3 ящика" },
+        { "type": "checkmark", "title": "Вернуться к Корвину и взять его письмо старосте", "icon": "minecraft:paper" }
+      ],
+      "rewards": [
+        { "type": "xp", "amount": 15 },
+        { "type": "item", "item": "minecraft:bread", "count": 3 }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p1_q02_road_to_ford",
+      "title": "Дорога к броду",
+      "subtitle": "The Road to the Ford",
+      "icon": "minecraft:map",
+      "x": 2,
+      "y": 0,
+      "dependencies": [ "euphoria:ch1_p1_q01_shore_wreck" ],
+      "description": [
+        "Корвин остаётся у повозки и просит отнести его письмо старосте ближайшей деревни, Тихого Брода. Там помогут с людьми и телегой.",
+        "",
+        "Дорога недлинная, но после ночного дождя её размыло. Возьмите с собой еды."
+      ],
+      "tasks": [
+        { "type": "item", "item": "minecraft:bread", "count": 2, "title": "Взять в дорогу еду" },
+        { "type": "checkmark", "title": "Дойти до деревни Тихий Брод и найти дом старосты Харальда", "icon": "minecraft:oak_door" },
+        { "type": "item", "item": "minecraft:paper", "count": 1, "consume": true, "title": "Отдать письмо Корвина старосте" }
+      ],
+      "rewards": [
+        { "type": "xp", "amount": 20 },
+        { "type": "item", "item": "minecraft:white_bed", "count": 1 }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p1_q03_stranger",
+      "title": "Чужак в деревне",
+      "subtitle": "A Stranger in the Village",
+      "icon": "minecraft:lever",
+      "shape": "diamond",
+      "x": 4,
+      "y": 0,
+      "dependencies": [ "euphoria:ch1_p1_q02_road_to_ford" ],
+      "description": [
+        "Староста не спешит доверять чужаку. Чтобы в Тихом Броде с вами говорили, нужно сперва помочь деревне.",
+        "",
+        "Затвор на запруде заклинило после паводка, а по ночам к броду выходят твари."
+      ],
+      "tasks": [
+        { "type": "item", "item": "minecraft:iron_ingot", "count": 2, "consume": true, "title": "Принести Ведомиру железо для починки затвора" },
+        { "type": "kill", "entity": "minecraft:zombie", "count": 2, "title": "Отогнать ночных тварей от брода" },
+        { "type": "checkmark", "title": "Поднять затвор на запруде", "icon": "minecraft:lever" }
+      ],
+      "rewards": [
+        { "type": "xp", "amount": 30 },
+        { "type": "item", "item": "minecraft:lantern", "count": 1 }
+      ]
+    }
+  ]
+}

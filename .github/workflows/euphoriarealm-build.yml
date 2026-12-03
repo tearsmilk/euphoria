@@ -1,0 +1,44 @@
+name: EuphoriaRealm build
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - 'EuphoriaRealm/**'
+      - '.github/workflows/euphoriarealm-build.yml'
+  pull_request:
+    paths:
+      - 'EuphoriaRealm/**'
+      - '.github/workflows/euphoriarealm-build.yml'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: EuphoriaRealm
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+
+      - name: Make gradlew executable
+        run: chmod +x gradlew
+
+      - name: Build
+        run: ./gradlew build --stacktrace --no-daemon
+
+      - name: Upload jar
+        uses: actions/upload-artifact@v4
+        with:
+          name: euphoriarealm
+          path: |
+            EuphoriaRealm/build/libs/*.jar
+            !EuphoriaRealm/build/libs/*-sources.jar
