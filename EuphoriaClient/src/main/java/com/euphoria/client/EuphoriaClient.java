@@ -17,6 +17,7 @@ public class EuphoriaClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        EuphoriaSuite.verify(MOD_ID);
         LOGGER.info("[EuphoriaClient] Инициализация клиентского мода");
     }
 }
