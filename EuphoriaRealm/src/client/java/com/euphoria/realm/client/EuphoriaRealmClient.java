@@ -70,6 +70,10 @@ public class EuphoriaRealmClient implements ClientModInitializer {
         });
     }
 
+    public static void sendEdit(String op, String data) {
+        ClientPlayNetworking.send(new QuestPayloads.EditPayload(op, data));
+    }
+
     public static void sendAction(String action, String questId, int task) {
         ClientPlayNetworking.send(new QuestPayloads.ActionPayload(action, questId, task));
     }

@@ -37,6 +37,8 @@ public final class QuestBook {
         public String title = "";
         public String icon = "minecraft:book";
         public int order = 0;
+        /** Отметка удалённой главы в папке квестов (см. QuestLoader). */
+        public boolean removed = false;
         public List<Quest> quests = new ArrayList<>();
     }
 

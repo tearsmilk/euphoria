@@ -1,6 +1,7 @@
 package com.euphoria.realm;
 
 import com.euphoria.realm.net.QuestPayloads;
+import com.euphoria.realm.quest.QuestLoader;
 import com.euphoria.realm.quest.QuestManager;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
@@ -42,9 +43,13 @@ public class EuphoriaRealm implements ModInitializer {
                 context.server().execute(() ->
                         QuestManager.onAction(context.player(), payload.action(), payload.questId(), payload.task())));
 
+        ServerPlayNetworking.registerGlobalReceiver(QuestPayloads.EditPayload.ID, (payload, context) ->
+                context.server().execute(() ->
+                        QuestManager.onEdit(context.player(), payload.op(), payload.data())));
+
+        // Команды доступны всем игрокам, не только операторам.
         CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) ->
                 dispatcher.register(CommandManager.literal("equests")
-                        .requires(CommandManager.requirePermissionLevel(CommandManager.GAMEMASTERS_CHECK))
                         .then(CommandManager.literal("reload").executes(ctx -> {
                             QuestManager.reloadBook();
                             for (ServerPlayerEntity player : ctx.getSource().getServer().getPlayerManager().getPlayerList()) {
@@ -52,6 +57,20 @@ public class EuphoriaRealm implements ModInitializer {
                                 QuestManager.syncProgress(player);
                             }
                             ctx.getSource().sendFeedback(() -> Text.literal("Квесты перезагружены"), true);
+                            return 1;
+                        }))
+                        .then(CommandManager.literal("folder").executes(ctx -> {
+                            ctx.getSource().sendFeedback(() -> Text.literal("Квесты: "
+                                    + QuestLoader.questsDir().toAbsolutePath()), false);
+                            ctx.getSource().sendFeedback(() -> Text.literal("Резервные копии: "
+                                    + QuestLoader.backupDir().toAbsolutePath()), false);
+                            ctx.getSource().sendFeedback(() -> Text.literal("Прогресс игроков: "
+                                    + QuestManager.progressFile()), false);
+                            return 1;
+                        }))
+                        .then(CommandManager.literal("save").executes(ctx -> {
+                            QuestManager.save();
+                            ctx.getSource().sendFeedback(() -> Text.literal("Прогресс квестов сохранён"), false);
                             return 1;
                         }))
                         .then(CommandManager.literal("reset").executes(ctx -> {

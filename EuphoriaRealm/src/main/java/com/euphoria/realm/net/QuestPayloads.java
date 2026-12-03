@@ -62,7 +62,25 @@ public final class QuestPayloads {
         }
     }
 
+    /**
+     * Клиент -> сервер: правка из редактора.
+     * {@code op}: save_chapter (data - JSON главы), delete_chapter (data - id главы).
+     */
+    public record EditPayload(String op, String data) implements CustomPayload {
+        public static final Id<EditPayload> ID = new Id<>(Identifier.of(EuphoriaRealm.MOD_ID, "edit"));
+        public static final PacketCodec<RegistryByteBuf, EditPayload> CODEC = PacketCodec.tuple(
+                PacketCodecs.string(32), EditPayload::op,
+                PacketCodecs.string(MAX_JSON), EditPayload::data,
+                EditPayload::new);
+
+        @Override
+        public Id<? extends CustomPayload> getId() {
+            return ID;
+        }
+    }
+
     public static void register() {
+        PayloadTypeRegistry.playC2S().register(EditPayload.ID, EditPayload.CODEC);
         PayloadTypeRegistry.playS2C().register(BookPayload.ID, BookPayload.CODEC);
         PayloadTypeRegistry.playS2C().register(ProgressPayload.ID, ProgressPayload.CODEC);
         PayloadTypeRegistry.playC2S().register(ActionPayload.ID, ActionPayload.CODEC);

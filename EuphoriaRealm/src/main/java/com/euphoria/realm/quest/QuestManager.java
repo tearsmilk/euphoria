@@ -72,6 +72,78 @@ public final class QuestManager {
         bookJson = QuestBook.GSON.toJson(book);
     }
 
+    // ------------------------------------------------------------------ редактор
+
+    /** Правка книги из внутриигрового редактора. */
+    public static void onEdit(ServerPlayerEntity player, String op, String data) {
+        MinecraftServer server = player.getCommandSource().getServer();
+        try {
+            switch (op) {
+                case "save_chapter" -> {
+                    QuestBook.Chapter chapter = QuestLoader.sanitize(QuestBook.GSON.fromJson(data, QuestBook.Chapter.class));
+                    String error = validate(chapter);
+                    if (error != null) {
+                        player.sendMessage(Text.literal("Редактор: " + error).formatted(Formatting.RED), false);
+                        syncBook(player);
+                        return;
+                    }
+                    chapter.removed = false;
+                    QuestLoader.saveChapter(chapter);
+                    book.chapters.removeIf(c -> c.id.equals(chapter.id));
+                    book.chapters.add(chapter);
+                    book.chapters.sort(java.util.Comparator.comparingInt(c -> c.order));
+                }
+                case "delete_chapter" -> {
+                    if (book.chapters.removeIf(c -> c.id.equals(data))) {
+                        QuestLoader.removeChapter(data);
+                    }
+                }
+                default -> {
+                    return;
+                }
+            }
+        } catch (Exception e) {
+            EuphoriaRealm.LOGGER.error("[EuphoriaRealm] Ошибка редактора ({})", op, e);
+            player.sendMessage(Text.literal("Редактор: не удалось сохранить, подробности в логе сервера")
+                    .formatted(Formatting.RED), false);
+            syncBook(player);
+            return;
+        }
+        bookJson = QuestBook.GSON.toJson(book);
+        for (ServerPlayerEntity other : server.getPlayerManager().getPlayerList()) {
+            syncBook(other);
+            PlayerProgress p = get(other);
+            updatePassive(other, p);
+            syncProgress(other);
+        }
+    }
+
+    private static String validate(QuestBook.Chapter chapter) {
+        if (chapter == null || chapter.id == null || !chapter.id.matches("[a-z0-9_./-]{1,64}")) {
+            return "id главы - латиница в нижнем регистре, цифры и _ . / -";
+        }
+        java.util.Set<String> ids = new java.util.HashSet<>();
+        for (QuestBook.Quest quest : chapter.quests) {
+            if (quest.id == null || quest.id.isBlank()) {
+                return "у квеста пустой id";
+            }
+            if (!ids.add(quest.id)) {
+                return "повтор id квеста " + quest.id;
+            }
+            for (QuestBook.Chapter other : book.chapters) {
+                if (other.id.equals(chapter.id)) {
+                    continue;
+                }
+                for (QuestBook.Quest q : other.quests) {
+                    if (q.id.equals(quest.id)) {
+                        return "id " + quest.id + " уже занят в главе " + other.title;
+                    }
+                }
+            }
+        }
+        return null;
+    }
+
     public static void save() {
         if (progressFile == null) {
             return;
@@ -87,6 +159,10 @@ public final class QuestManager {
         } catch (Exception e) {
             EuphoriaRealm.LOGGER.error("[EuphoriaRealm] Не удалось сохранить прогресс квестов", e);
         }
+    }
+
+    public static String progressFile() {
+        return progressFile == null ? "(мир не загружен)" : progressFile.toAbsolutePath().toString();
     }
 
     public static PlayerProgress get(ServerPlayerEntity player) {
