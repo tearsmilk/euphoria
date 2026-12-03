@@ -157,8 +157,8 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
     /** Логотип-название: assets/euphoriaclient/textures/gui/logo.png. */
     private static final Identifier LOGO =
             Identifier.of(EuphoriaClient.MOD_ID, "textures/gui/logo.png");
-    private static final int LOGO_WIDTH = 0;
-    private static final int LOGO_HEIGHT = 0;
+    private static final int LOGO_WIDTH = 1000;
+    private static final int LOGO_HEIGHT = 200;
 
     private void renderLogo(DrawContext context) {
         MainLayout l = mainLayout();
