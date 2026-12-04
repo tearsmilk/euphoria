@@ -1,0 +1,376 @@
+{
+  "id": "alc_d10",
+  "group": "Ветка. Алкогольная промышленность",
+  "title": "X. Купажирование",
+  "icon": "minecraft:cauldron",
+  "order": 1100,
+  "quests": [
+    {
+      "id": "euphoria:alc_q115",
+      "title": "Купажный стол",
+      "subtitle": "Blending Table",
+      "icon": "minecraft:crafting_table",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Купажистка Ксения Долина показывает стол с мерными кувшинами.",
+        "",
+        "Требуется: завершённый Акт V Главы II.",
+        "Связь с другими направлениями: ALC_Q059."
+      ],
+      "dependencies": [
+        "euphoria:alc_q059"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Ксенией Долиной",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать купажный стол",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сделать мерные кувшины",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 750
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q116",
+      "title": "Доли компонентов",
+      "subtitle": "Component Shares",
+      "icon": "minecraft:paper",
+      "x": 2.0,
+      "y": 0.0,
+      "description": [
+        "Купаж - это доли. Ксения учит записывать их точно.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q115"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Смешать два вина в трёх долях",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Оценить каждую пробу",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 756
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q117",
+      "title": "Купаж вин",
+      "subtitle": "Wine Blend",
+      "icon": "minecraft:purple_dye",
+      "x": 4.0,
+      "y": -2.625,
+      "description": [
+        "Красное, белое и сортовое в одной партии.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q116"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать купаж трёх вин",
+          "icon": "minecraft:purple_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Попасть в целевой профиль",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 762
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q118",
+      "title": "Купаж пива",
+      "subtitle": "Beer Blend",
+      "icon": "minecraft:honey_bottle",
+      "x": 4.0,
+      "y": -0.875,
+      "description": [
+        "Светлое и тёмное в одной кружке.",
+        "",
+        "Требуется: завершённый Акт V Главы II.",
+        "Связь с другими направлениями: ALC_Q045."
+      ],
+      "dependencies": [
+        "euphoria:alc_q045",
+        "euphoria:alc_q116"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать купаж пива",
+          "icon": "minecraft:honey_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Попасть в целевой профиль",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 768
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q119",
+      "title": "Купаж крепких",
+      "subtitle": "Spirits Blend",
+      "icon": "minecraft:glass_bottle",
+      "x": 4.0,
+      "y": 0.875,
+      "description": [
+        "Зерновой, фруктовый и виноградный дистилляты.",
+        "",
+        "Требуется: завершённый Акт V Главы II.",
+        "Связь с другими направлениями: ALC_Q103."
+      ],
+      "dependencies": [
+        "euphoria:alc_q103",
+        "euphoria:alc_q116"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать купаж крепких",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Попасть в целевой профиль",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 774
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q120",
+      "title": "Дозатор",
+      "subtitle": "Doser",
+      "icon": "minecraft:dispenser",
+      "x": 4.0,
+      "y": 2.625,
+      "description": [
+        "Механический дозатор отмеряет доли без ошибок.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q116"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать дозатор",
+          "icon": "minecraft:dispenser"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отмерить купаж на дозаторе",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 780
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q121",
+      "title": "Лаборатория вкуса",
+      "subtitle": "Taste Lab",
+      "icon": "minecraft:brewing_stand",
+      "x": 6.0,
+      "y": 0.0,
+      "description": [
+        "Электрическая лаборатория даёт профиль партии в цифрах.",
+        "",
+        "Требуется: завершённый Акт VIII Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q120"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать лабораторию",
+          "icon": "minecraft:brewing_stand"
+        },
+        {
+          "type": "checkmark",
+          "title": "Снять профиль трёх партий (0/3)",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 786
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q122",
+      "title": "Повторяемый купаж",
+      "subtitle": "Repeatable Blend",
+      "icon": "minecraft:writable_book",
+      "x": 8.0,
+      "y": 0.0,
+      "description": [
+        "Рецептура купажа записывается и повторяется.",
+        "",
+        "Требуется: завершённый Акт VIII Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q121"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Записать рецептуру",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Повторить купаж дважды",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Совпасть по профилю",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 792
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q123",
+      "title": "Анализатор партии",
+      "subtitle": "Batch Analyzer",
+      "icon": "minecraft:observer",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Химия Акта IX даёт точный анализ примесей.",
+        "",
+        "Требуется: завершённый Акт IX Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q122"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать анализатор",
+          "icon": "minecraft:observer"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить партию на примеси",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 798
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q124",
+      "title": "Мастер купажа",
+      "subtitle": "Blend Master",
+      "icon": "minecraft:enchanted_book",
+      "x": 12.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Ксения признаёт мастерство игрока.",
+        "",
+        "Требуется: завершённый Акт IX Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q117",
+        "euphoria:alc_q118",
+        "euphoria:alc_q119",
+        "euphoria:alc_q123"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Купаж вин «Высокое»",
+          "icon": "minecraft:purple_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Купаж пива «Высокое»",
+          "icon": "minecraft:honey_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Купаж крепких «Высокое»",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 1004
+        }
+      ]
+    }
+  ]
+}

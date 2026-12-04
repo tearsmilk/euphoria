@@ -1,0 +1,725 @@
+{
+  "id": "alc_d08",
+  "group": "Ветка. Алкогольная промышленность",
+  "title": "VIII. Крепкие напитки",
+  "icon": "minecraft:glass_bottle",
+  "order": 1080,
+  "quests": [
+    {
+      "id": "euphoria:alc_q089",
+      "title": "Зерновая основа",
+      "subtitle": "Grain Base",
+      "icon": "minecraft:wheat",
+      "x": 0.0,
+      "y": -1.75,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Чистый зерновой дистиллят с колонны - основа для настоев.",
+        "",
+        "Требуется: завершённый Акт IV Главы II.",
+        "Связь с другими направлениями: ALC_Q084."
+      ],
+      "dependencies": [
+        "euphoria:alc_q084"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить зерновой дистиллят на колонне",
+          "icon": "minecraft:iron_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить запас основы",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Оценить чистоту",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 594
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q090",
+      "title": "Фруктовая основа",
+      "subtitle": "Fruit Base",
+      "icon": "minecraft:apple",
+      "x": 0.0,
+      "y": 0.0,
+      "description": [
+        "Фруктовые дистилляты на колонне - основа для настоек и пустынной основы.",
+        "",
+        "Требуется: завершённый Акт IV Главы II.",
+        "Связь с другими направлениями: ALC_Q083, ALC_Q084."
+      ],
+      "dependencies": [
+        "euphoria:alc_q083",
+        "euphoria:alc_q084"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сбродить фруктовые основы",
+          "icon": "minecraft:apple"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перегнать на колонне",
+          "icon": "minecraft:iron_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить запас",
+          "icon": "minecraft:barrel"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 600
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q091",
+      "title": "Виноградная основа",
+      "subtitle": "Grape Base",
+      "icon": "minecraft:sweet_berries",
+      "x": 0.0,
+      "y": 1.75,
+      "description": [
+        "Виноградный дистиллят для выдержанных напитков.",
+        "",
+        "Требуется: завершённый Акт IV Главы II.",
+        "Связь с другими направлениями: ALC_Q082, ALC_Q084."
+      ],
+      "dependencies": [
+        "euphoria:alc_q082",
+        "euphoria:alc_q084"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Взять винные партии",
+          "icon": "minecraft:sweet_berries"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перегнать на колонне",
+          "icon": "minecraft:iron_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить запас",
+          "icon": "minecraft:barrel"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 606
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q092",
+      "title": "Травяной сбор",
+      "subtitle": "Herb Gathering",
+      "icon": "minecraft:fern",
+      "x": 2.0,
+      "y": -2.625,
+      "description": [
+        "Травница Зинаида Горечь показывает травяной склон: можжевельник, анис, полынь.",
+        "",
+        "Требуется: завершённый Акт IV Главы II.",
+        "Связь с другими направлениями: ALC_Q020."
+      ],
+      "dependencies": [
+        "euphoria:alc_q020",
+        "euphoria:alc_q089"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Зинаидой Горечь",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать можжевельник",
+          "icon": "minecraft:fern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать анис",
+          "icon": "minecraft:fern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать полынь",
+          "icon": "minecraft:fern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать настойный чан",
+          "icon": "minecraft:barrel"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 612
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q093",
+      "title": "Можжевеловый настой",
+      "subtitle": "Juniper Infusion",
+      "icon": "minecraft:spruce_sapling",
+      "x": 4.0,
+      "y": -1.75,
+      "description": [
+        "Можжевельник в зерновой основе, затем повторная перегонка.",
+        "",
+        "Требуется: завершённый Акт IV Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q092"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Заложить настой",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выдержать настой",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перегнать повторно",
+          "icon": "minecraft:iron_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 618
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q094",
+      "title": "Анисовая основа",
+      "subtitle": "Anise Base",
+      "icon": "minecraft:fern",
+      "x": 4.0,
+      "y": 0.0,
+      "description": [
+        "Анис даёт пряную основу для крепких напитков Пади.",
+        "",
+        "Требуется: завершённый Акт IV Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q092"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Заложить настой",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выдержать",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 624
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q095",
+      "title": "Тростниковый дистиллят",
+      "subtitle": "Cane Spirit",
+      "icon": "minecraft:sugar_cane",
+      "x": 2.0,
+      "y": -0.875,
+      "description": [
+        "Сахарный тростник с выгона - сырьё для отдельной категории.",
+        "",
+        "Требуется: завершённый Акт IV Главы II.",
+        "Связь с другими направлениями: ALC_Q020."
+      ],
+      "dependencies": [
+        "euphoria:alc_q020",
+        "euphoria:alc_q089"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Собрать тростник",
+          "item": "minecraft:sugar_cane",
+          "count": 48,
+          "consume": false,
+          "icon": "minecraft:sugar_cane"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отжать тростник",
+          "icon": "minecraft:piston"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сбродить основу",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перегнать",
+          "icon": "minecraft:iron_block"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 630
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q096",
+      "title": "Пустынная основа",
+      "subtitle": "Desert Base",
+      "icon": "minecraft:cactus",
+      "x": 2.0,
+      "y": 0.875,
+      "description": [
+        "Зинаида привозит отросток «пустынного сердца» - сочного растения с юга. Его сердцевина даёт необычную основу.",
+        "",
+        "Требуется: завершённый Акт IV Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q090"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Посадить пустынное сердце",
+          "icon": "minecraft:cactus"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дождаться созревания",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сбродить сердцевину",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перегнать",
+          "icon": "minecraft:iron_block"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 636
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q097",
+      "title": "Горький настой",
+      "subtitle": "Bitter Infusion",
+      "icon": "minecraft:fern",
+      "x": 4.0,
+      "y": 1.75,
+      "description": [
+        "Полынь и травы дают горький настой. Его добавляют по капле.",
+        "",
+        "Требуется: завершённый Акт IV Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q092"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать горькие травы",
+          "icon": "minecraft:fern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить настой",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выдержать",
+          "icon": "minecraft:clock"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 642
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q098",
+      "title": "Ягодная настойка",
+      "subtitle": "Berry Infusion",
+      "icon": "minecraft:sweet_berries",
+      "x": 2.0,
+      "y": 2.625,
+      "description": [
+        "Ягоды сада на фруктовой основе.",
+        "",
+        "Требуется: завершённый Акт IV Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q090"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать ягоды",
+          "icon": "minecraft:sweet_berries"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить настойку",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 648
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q099",
+      "title": "Ликёрная основа",
+      "subtitle": "Liqueur Base",
+      "icon": "minecraft:sugar",
+      "x": 6.0,
+      "y": -0.875,
+      "description": [
+        "Сироп из мёда и сахара смешивают с настоем в механическом смесителе.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q097",
+        "euphoria:alc_q098"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сварить сироп",
+          "icon": "minecraft:sugar"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать смеситель",
+          "icon": "minecraft:cauldron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Смешать сироп с настоем",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать долю сиропа",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 654
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q100",
+      "title": "Сливочный ликёр",
+      "subtitle": "Cream Liqueur",
+      "icon": "minecraft:milk_bucket",
+      "x": 8.0,
+      "y": -1.75,
+      "description": [
+        "Сливки и мёд на ликёрной основе. Храниться долго не может.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q099"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Принести сливки",
+          "item": "minecraft:milk_bucket",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:milk_bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Смешать",
+          "icon": "minecraft:cauldron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 660
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q101",
+      "title": "Кофейный ликёр",
+      "subtitle": "Coffee Liqueur",
+      "icon": "minecraft:cocoa_beans",
+      "x": 8.0,
+      "y": 0.0,
+      "description": [
+        "Горный кофейник дал первые зёрна. Их обжаривают и настаивают.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q099"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать зёрна горного кофейника",
+          "icon": "minecraft:cocoa_beans"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обжарить зёрна",
+          "icon": "minecraft:smoker"
+        },
+        {
+          "type": "checkmark",
+          "title": "Настоять",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 666
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q102",
+      "title": "Ореховый ликёр",
+      "subtitle": "Nut Liqueur",
+      "icon": "minecraft:brown_dye",
+      "x": 8.0,
+      "y": 1.75,
+      "description": [
+        "Лещина даёт ореховый ликёр.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q099"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать орехи лещины",
+          "icon": "minecraft:brown_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подсушить орехи",
+          "icon": "minecraft:smoker"
+        },
+        {
+          "type": "checkmark",
+          "title": "Настоять",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 672
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q103",
+      "title": "Шесть крепких",
+      "subtitle": "Six Spirits",
+      "icon": "minecraft:glass_bottle",
+      "x": 6.0,
+      "y": 0.875,
+      "description": [
+        "Фёдор Обозов берёт на пробу набор из шести крепких напитков разных основ.",
+        "",
+        "Требуется: завершённый Акт IV Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q091",
+        "euphoria:alc_q093",
+        "euphoria:alc_q094",
+        "euphoria:alc_q095",
+        "euphoria:alc_q096"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Зерновой",
+          "icon": "minecraft:wheat"
+        },
+        {
+          "type": "checkmark",
+          "title": "Виноградный",
+          "icon": "minecraft:sweet_berries"
+        },
+        {
+          "type": "checkmark",
+          "title": "Можжевеловый",
+          "icon": "minecraft:spruce_sapling"
+        },
+        {
+          "type": "checkmark",
+          "title": "Анисовый",
+          "icon": "minecraft:fern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Тростниковый",
+          "icon": "minecraft:sugar_cane"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пустынный",
+          "icon": "minecraft:cactus"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 678
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q104",
+      "title": "Мастер крепкого",
+      "subtitle": "Spirits Master",
+      "icon": "minecraft:enchanted_book",
+      "x": 10.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Тихон и Зинаида признают игрока мастером. Набор крепких и ликёров готов.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q100",
+        "euphoria:alc_q101",
+        "euphoria:alc_q102",
+        "euphoria:alc_q103"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Набор шести крепких",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сливочный ликёр",
+          "icon": "minecraft:milk_bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Кофейный ликёр",
+          "icon": "minecraft:cocoa_beans"
+        },
+        {
+          "type": "checkmark",
+          "title": "Ореховый ликёр",
+          "icon": "minecraft:brown_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Качество «Хорошее» у всех",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 884
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+{
+  "id": "alc_d09",
+  "group": "Ветка. Алкогольная промышленность",
+  "title": "IX. Выдержка",
+  "icon": "minecraft:spruce_log",
+  "order": 1090,
+  "quests": [
+    {
+      "id": "euphoria:alc_q105",
+      "title": "Бондарня",
+      "subtitle": "Cooperage",
+      "icon": "minecraft:barrel",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Бондарь Платон Клёпка готов учить. Обручи теперь медные и железные, клёпка - из выдержанного дуба.",
+        "",
+        "Требуется: завершённый Акт III Главы II.",
+        "Связь с другими направлениями: ALC_Q010."
+      ],
+      "dependencies": [
+        "euphoria:alc_q010"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Платоном Клёпкой",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать бондарский верстак",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "item",
+          "title": "Заготовить дуб на клёпку",
+          "item": "minecraft:oak_log",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:oak_log"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать первую бочку",
+          "icon": "minecraft:barrel"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 690
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q106",
+      "title": "Обжиг бочки",
+      "subtitle": "Barrel Charring",
+      "icon": "minecraft:campfire",
+      "x": 2.0,
+      "y": 0.0,
+      "description": [
+        "Обожжённая изнутри бочка придаёт напитку цвет и мягкость. Степень обжига - решение бондаря.",
+        "",
+        "Требуется: завершённый Акт III Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q105"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать обжиговую жаровню",
+          "icon": "minecraft:campfire"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обжечь бочку слабо",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обжечь бочку сильно",
+          "icon": "minecraft:barrel"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 696
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q107",
+      "title": "Восемь бочек",
+      "subtitle": "Eight Barrels",
+      "icon": "minecraft:barrel",
+      "x": 4.0,
+      "y": 0.0,
+      "description": [
+        "Платон показывает все виды бочек: сосна, берёза, светлый и обожжённый дуб, вишня, ясень, медовая и винная.",
+        "",
+        "Требуется: завершённый Акт III Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q106"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сосновая",
+          "icon": "minecraft:spruce_log"
+        },
+        {
+          "type": "checkmark",
+          "title": "Берёзовая",
+          "icon": "minecraft:birch_log"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дубовая светлая",
+          "icon": "minecraft:oak_log"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дубовая обожжённая",
+          "icon": "minecraft:dark_oak_log"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вишнёвая",
+          "icon": "minecraft:cherry_log"
+        },
+        {
+          "type": "checkmark",
+          "title": "Ясеневая",
+          "icon": "minecraft:acacia_log"
+        },
+        {
+          "type": "checkmark",
+          "title": "Медовая",
+          "icon": "minecraft:honey_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Винная",
+          "icon": "minecraft:red_dye"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 702
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q108",
+      "title": "Погреб выдержки",
+      "subtitle": "Aging Cellar",
+      "icon": "minecraft:deepslate_bricks",
+      "x": 6.0,
+      "y": 0.0,
+      "description": [
+        "В Погребах Пади под горой выделен зал для выдержки.",
+        "",
+        "Требуется: завершённый Акт III Главы II.",
+        "Связь с другими направлениями: ALC_Q006."
+      ],
+      "dependencies": [
+        "euphoria:alc_q006",
+        "euphoria:alc_q107"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Расчистить зал",
+          "icon": "minecraft:iron_pickaxe"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выложить пол и стены",
+          "icon": "minecraft:deepslate_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить стеллажи для бочек",
+          "icon": "minecraft:spruce_slab"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить бочки (0/4)",
+          "icon": "minecraft:barrel"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 708
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q109",
+      "title": "Выдержка без присмотра",
+      "subtitle": "Unattended Aging",
+      "icon": "minecraft:clock",
+      "x": 8.0,
+      "y": 0.0,
+      "description": [
+        "Бочка помнит время закладки и дозревает, даже когда игрок далеко.",
+        "",
+        "Алексия: «Я записала дату. Когда вернёмся, бочка покажет, сколько прошло».",
+        "",
+        "Требуется: завершённый Акт III Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q108"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Заложить бочку",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Уйти далеко от погреба",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вернуться через игровой день",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить прирост качества",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 714
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q110",
+      "title": "Смена бочки",
+      "subtitle": "Barrel Finish",
+      "icon": "minecraft:cherry_log",
+      "x": 10.0,
+      "y": -0.875,
+      "description": [
+        "Перелив в бочку другого типа под конец даёт новый оттенок.",
+        "",
+        "Требуется: завершённый Акт III Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q109"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выдержать в дубовой бочке",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перелить в вишнёвую",
+          "icon": "minecraft:cherry_log"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить профиль",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 720
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q111",
+      "title": "Климат погреба",
+      "subtitle": "Cellar Climate",
+      "icon": "minecraft:redstone",
+      "x": 10.0,
+      "y": 0.875,
+      "description": [
+        "Электрический регулятор держит климат погреба ровно.",
+        "",
+        "Требуется: завершённый Акт VIII Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q109"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать регулятор климата",
+          "icon": "minecraft:redstone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подключить к сети",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить ровность режима",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 726
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q112",
+      "title": "Долгая выдержка",
+      "subtitle": "Long Aging",
+      "icon": "minecraft:clock",
+      "x": 12.0,
+      "y": 0.0,
+      "description": [
+        "Десять игровых дней без перерывов.",
+        "",
+        "Требуется: завершённый Акт III Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q110"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Заложить бочку",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выдержать 10 игровых дней",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Оценить качество",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 732
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q113",
+      "title": "Доля испарения",
+      "subtitle": "Angel's Share",
+      "icon": "minecraft:glass_bottle",
+      "x": 14.0,
+      "y": 0.0,
+      "description": [
+        "Часть напитка уходит сквозь дерево. Платон зовёт это долей горы.",
+        "",
+        "Требуется: завершённый Акт III Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q112"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Замерить объём до и после выдержки",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать долю испарения",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 738
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q114",
+      "title": "Хранитель погреба",
+      "subtitle": "Cellar Keeper",
+      "icon": "minecraft:enchanted_book",
+      "x": 16.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Платон отдаёт ключи от погреба выдержки.",
+        "",
+        "Требуется: завершённый Акт VIII Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q111",
+        "euphoria:alc_q113"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Держать 8 бочек разных типов",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Держать климат ровным",
+          "icon": "minecraft:redstone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить «Высокое» после выдержки",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить ключи от Платона",
+          "icon": "minecraft:tripwire_hook"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 944
+        }
+      ]
+    }
+  ]
+}

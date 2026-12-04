@@ -1,0 +1,770 @@
+{
+  "id": "alc_d04",
+  "group": "Ветка. Алкогольная промышленность",
+  "title": "IV. Пивоварение",
+  "icon": "minecraft:honey_bottle",
+  "order": 1040,
+  "quests": [
+    {
+      "id": "euphoria:alc_q035",
+      "title": "Простое пиво",
+      "subtitle": "Simple Ale",
+      "icon": "minecraft:honey_bottle",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Пивовар Мирон Сусло варил когда-то для забойщиков в старой пивной. Он готов показать простейший путь: солод, вода, культура, кадушка.",
+        "",
+        "Требуется: завершённый Акт II Главы II.",
+        "Связь с другими направлениями: ALC_Q019, ALC_Q023."
+      ],
+      "dependencies": [
+        "euphoria:alc_q019",
+        "euphoria:alc_q023"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Мироном Суслом",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Взять готовый солод из солодовни",
+          "icon": "minecraft:smoker"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить партию простого пива",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дождаться окончания брожения",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить пиво в кувшины (0/4)",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 270
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q036",
+      "title": "Затор в кадке",
+      "subtitle": "Mash Tun",
+      "icon": "minecraft:cauldron",
+      "x": 2.0,
+      "y": 0.0,
+      "description": [
+        "Мирон показывает заторную кадку: смолотый солод заливают тёплой водой и выдерживают, пока он не отдаст сладость. На жерновах солод мелется ровнее.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q035"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поставить жернова для солода",
+          "icon": "minecraft:grindstone"
+        },
+        {
+          "type": "item",
+          "title": "Подготовить солод на помол",
+          "item": "minecraft:wheat",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:wheat"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать заторную кадку",
+          "icon": "minecraft:cauldron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Держать затор тёплым",
+          "icon": "minecraft:campfire"
+        },
+        {
+          "type": "checkmark",
+          "title": "Слить сусло",
+          "icon": "minecraft:bucket"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 276
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q037",
+      "title": "Хмелевая варка",
+      "subtitle": "Hop Boil",
+      "icon": "minecraft:campfire",
+      "x": 4.0,
+      "y": 0.0,
+      "description": [
+        "Сусло варят с хмелем на очаге с глиняным котлом. Ранний хмель даёт горечь, поздний - аромат.",
+        "",
+        "Требуется: завершённый Акт II Главы II.",
+        "Связь с другими направлениями: ALC_Q013."
+      ],
+      "dependencies": [
+        "euphoria:alc_q013",
+        "euphoria:alc_q036"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сложить варочный очаг",
+          "icon": "minecraft:campfire"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить глиняный котёл",
+          "icon": "minecraft:decorated_pot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Добавить горький хмель в начале варки",
+          "icon": "minecraft:vine"
+        },
+        {
+          "type": "checkmark",
+          "title": "Добавить ароматный хмель в конце варки",
+          "icon": "minecraft:vine"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать время закладки хмеля",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 282
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q038",
+      "title": "Светлое",
+      "subtitle": "Pale Ale",
+      "icon": "minecraft:honey_bottle",
+      "x": 6.0,
+      "y": -1.75,
+      "description": [
+        "Светлый солод, мало горечи, прозрачный цвет. Самый ходовой сорт для таверны.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q037"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Просушить светлый солод",
+          "icon": "minecraft:smoker"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сварить и заложить партию",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осветлить партию",
+          "icon": "minecraft:glass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить качество «Обычное» или выше",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 288
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q039",
+      "title": "Тёмное",
+      "subtitle": "Dark Ale",
+      "icon": "minecraft:cocoa_beans",
+      "x": 6.0,
+      "y": 0.0,
+      "description": [
+        "Часть солода обжаривают дольше, до цвета корки хлеба. Тёмное плотнее и любимо старыми забойщиками.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q037"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Обжарить тёмный солод",
+          "icon": "minecraft:smoker"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сварить и заложить партию",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выдержать партию дольше светлого",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить качество «Обычное» или выше",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 294
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q040",
+      "title": "Пшеничное",
+      "subtitle": "Wheat Ale",
+      "icon": "minecraft:wheat",
+      "x": 6.0,
+      "y": 1.75,
+      "description": [
+        "Сортовая пшеница даёт мягкое мутное пиво. Его не осветляют, муть здесь - часть сорта.",
+        "",
+        "Требуется: завершённый Акт II Главы II.",
+        "Связь с другими направлениями: ALC_Q020."
+      ],
+      "dependencies": [
+        "euphoria:alc_q020",
+        "euphoria:alc_q037"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Собрать сортовую пшеницу",
+          "item": "minecraft:wheat",
+          "count": 24,
+          "consume": false,
+          "icon": "minecraft:wheat"
+        },
+        {
+          "type": "checkmark",
+          "title": "Приготовить пшеничный солод",
+          "icon": "minecraft:smoker"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сварить и заложить партию",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить в листе, что муть допустима",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q041",
+      "title": "Медный котёл",
+      "subtitle": "Copper Kettle",
+      "icon": "minecraft:copper_block",
+      "x": 8.0,
+      "y": 0.0,
+      "description": [
+        "Медь из Акта III даёт ровный нагрев. Мирон давно мечтал о медном котле: в глиняном сусло пригорает.",
+        "",
+        "Требуется: завершённый Акт III Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q038"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Принести медь",
+          "item": "minecraft:copper_ingot",
+          "count": 18,
+          "consume": false,
+          "icon": "minecraft:copper_ingot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выковать днище и обечайку котла",
+          "icon": "minecraft:anvil"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать медный варочный котёл",
+          "icon": "minecraft:copper_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сварить пробную партию",
+          "icon": "minecraft:campfire"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить качество с глиняным котлом",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 306
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q042",
+      "title": "Фильтрация",
+      "subtitle": "Filtration",
+      "icon": "minecraft:paper",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Фильтр-чан с решётчатым дном отделяет дробину от сусла без мути.",
+        "",
+        "Требуется: завершённый Акт III Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q041"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сделать решётчатое дно",
+          "icon": "minecraft:iron_bars"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать фильтр-чан",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пропустить сусло через фильтр",
+          "icon": "minecraft:bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отправить дробину в компост",
+          "icon": "minecraft:composter"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 312
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q043",
+      "title": "Стальной бродильный чан",
+      "subtitle": "Steel Fermenter",
+      "icon": "minecraft:iron_block",
+      "x": 12.0,
+      "y": 0.0,
+      "description": [
+        "Стальной чан не впитывает запахи и легко моется. Партии становятся вдвое больше и ровнее по качеству.",
+        "",
+        "Требуется: завершённый Акт IV Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q042"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Принести сталь Акта IV на листы",
+          "item": "minecraft:iron_ingot",
+          "count": 24,
+          "consume": false,
+          "icon": "minecraft:iron_ingot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Свальцевать стенки чана",
+          "icon": "minecraft:anvil"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать стальной бродильный чан",
+          "icon": "minecraft:iron_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить большую партию",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать разброс качества партии",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 318
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q044",
+      "title": "Механическая мельница солода",
+      "subtitle": "Malt Mill",
+      "icon": "minecraft:grindstone",
+      "x": 14.0,
+      "y": 0.0,
+      "description": [
+        "Сложные механизмы Акта V позволяют поставить мельницу на вал. Жернова больше не крутят руками.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q043"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать механическую мельницу солода",
+          "icon": "minecraft:grindstone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подвести вращение от колеса",
+          "icon": "minecraft:water_bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить воронку подачи солода",
+          "icon": "minecraft:hopper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Смолоть солод на три партии",
+          "icon": "minecraft:chest"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 324
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q045",
+      "title": "Четыре сорта",
+      "subtitle": "Four Styles",
+      "icon": "minecraft:honey_bottle",
+      "x": 16.0,
+      "y": 0.0,
+      "description": [
+        "Таверна просит постоянное меню: светлое, тёмное, пшеничное и сорт от пивовара. Все четыре должны быть в погребе одновременно.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q038",
+        "euphoria:alc_q039",
+        "euphoria:alc_q040",
+        "euphoria:alc_q044"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сварить светлое",
+          "icon": "minecraft:honey_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сварить тёмное",
+          "icon": "minecraft:cocoa_beans"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сварить пшеничное",
+          "icon": "minecraft:wheat"
+        },
+        {
+          "type": "checkmark",
+          "title": "Придумать с Мироном свой сорт",
+          "icon": "minecraft:vine"
+        },
+        {
+          "type": "checkmark",
+          "title": "Держать в погребе все четыре сорта",
+          "icon": "minecraft:barrel"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 330
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q046",
+      "title": "Крепкое тёмное",
+      "subtitle": "Strong Dark",
+      "icon": "minecraft:dark_oak_log",
+      "x": 18.0,
+      "y": -1.75,
+      "description": [
+        "Плотное тёмное, выдержанное в бочке. Мирон хранит рецепт для особых дней Пади.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q045"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Приготовить двойную порцию тёмного солода",
+          "icon": "minecraft:smoker"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить плотную партию",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отправить партию в бочку на дозревание",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить качество «Хорошее» или выше",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 336
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q047",
+      "title": "Сезонные сорта",
+      "subtitle": "Seasonal Brews",
+      "icon": "minecraft:pumpkin",
+      "x": 18.0,
+      "y": 0.0,
+      "description": [
+        "Весной - травяное, летом - лёгкое ягодное, осенью - тыквенное, зимой - пряное. Таверна хочет сезонную карту.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q045"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сварить весенний травяной сорт",
+          "icon": "minecraft:poppy"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сварить летний ягодный сорт",
+          "icon": "minecraft:sweet_berries"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сварить осенний тыквенный сорт",
+          "icon": "minecraft:pumpkin"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сварить зимний пряный сорт",
+          "icon": "minecraft:cocoa_beans"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 342
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q048",
+      "title": "Заказ забойщиков",
+      "subtitle": "Miners' Order",
+      "icon": "minecraft:iron_pickaxe",
+      "x": 18.0,
+      "y": 1.75,
+      "description": [
+        "Бригада из шахты заказала пиво на праздник забоя. Объём большой, срок короткий.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q045"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Принять заказ у бригадира через Фёдора Обозова",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить партии под заказ (0/3)",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Уложиться в срок",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать заказ",
+          "icon": "minecraft:barrel"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 348
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q049",
+      "title": "Розлив в бочонки",
+      "subtitle": "Keg Filling",
+      "icon": "minecraft:barrel",
+      "x": 20.0,
+      "y": 0.0,
+      "description": [
+        "Механизация Акта VI позволяет разливать пиво в бочонки на ленте, а не вёдрами.",
+        "",
+        "Требуется: завершённый Акт VI Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q047",
+        "euphoria:alc_q048"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Изготовить малые бочонки (0/8)",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить ленту с подачей бочонков",
+          "icon": "minecraft:hopper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Наладить розлив из чана",
+          "icon": "minecraft:bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить партию в бочонки",
+          "icon": "minecraft:chest"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 354
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q050",
+      "title": "Пивоварня Пади",
+      "subtitle": "Padi Brewery",
+      "icon": "minecraft:bell",
+      "x": 22.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Пивоварня работает как цех: мельница, котёл, фильтр, чаны и розлив. Мирон впервые за много лет снова главный пивовар Пади.",
+        "",
+        "Требуется: завершённый Акт VI Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q046",
+        "euphoria:alc_q049"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Соединить мельницу, котёл и фильтр в линию",
+          "icon": "minecraft:grindstone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить не меньше трёх стальных чанов",
+          "icon": "minecraft:iron_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить в бочонки все четыре сорта",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Открыть пивоварню вместе с Мироном",
+          "icon": "minecraft:bell"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 560
+        }
+      ]
+    }
+  ]
+}
