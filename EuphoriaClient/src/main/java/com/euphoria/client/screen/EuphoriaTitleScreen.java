@@ -7,7 +7,6 @@ import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.gui.screen.multiplayer.MultiplayerScreen;
 import net.minecraft.client.gui.screen.option.OptionsScreen;
-import net.minecraft.client.gui.screen.world.SelectWorldScreen;
 import net.minecraft.text.Text;
 import net.minecraft.util.Identifier;
 import net.minecraft.world.level.storage.LevelStorage;
@@ -242,9 +241,8 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
 
     private void openWorldScreen() {
         if (this.client != null) {
-            // Создание мира в 1.21.11 идёт через полноценный экран выбора/создания
-            // миров (там корректный для версии мастер генерации).
-            this.client.setScreen(new SelectWorldScreen(this));
+            // Свой упрощённый экран: только выбор режима игры и кнопка "Создать".
+            this.client.setScreen(new EuphoriaCreateWorldScreen(this));
         }
     }
 
