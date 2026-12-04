@@ -39,7 +39,7 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
 
     // Кнопки-картинки главного меню (assets/euphoriaclient/textures/gui/buttons/).
     private static final int BTN_W = 1956;
-    private static final int BTN_H = 638;
+    private static final int BTN_H = 463;
     private static final float BUTTON_ASPECT = (float) BTN_H / BTN_W;
     private static final Identifier BTN_PLAY =
             Identifier.of(EuphoriaClient.MOD_ID, "textures/gui/buttons/button_play.png");
@@ -127,7 +127,7 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
         l.versionH = Math.round(l.logoH * 0.55F);
         l.versionW = Math.round(l.versionH * (float) VERSION_WIDTH / VERSION_HEIGHT);
         l.versionTop = l.logoTop + l.logoH - Math.round(l.versionH * 0.2F);
-        l.gap = compact ? 4 : 6;
+        l.gap = compact ? 1 : 2;
         l.textScale = 1.0F; // не используется для кнопок-картинок
         l.buttonsTop = l.versionTop + l.versionH + Math.max(8, this.height / 22);
         // Четыре кнопки-картинки столбиком: ширина ограничена и экраном, и
