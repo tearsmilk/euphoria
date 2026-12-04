@@ -135,7 +135,7 @@ public class {name}Client implements ClientModInitializer {{
         "version": "${version}",
         "name": name,
         "description": f"Мод {name} сборки Euphoria.",
-        "authors": ["hoka"],
+        "authors": ["tearsmilk"],
         "contact": {},
         "license": "ARR",
         "environment": environment,

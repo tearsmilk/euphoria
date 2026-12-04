@@ -45,17 +45,21 @@ jobs:
         working-directory: EuphoriaClient
         run: chmod +x gradlew && ./gradlew build --stacktrace --no-daemon
 
+      - name: Build EuphoriaBuilds
+        working-directory: EuphoriaBuilds
+        run: chmod +x gradlew && ./gradlew build --stacktrace --no-daemon
+
       - name: Собрать jar-ы релиза
         run: |
           mkdir -p dist
-          for m in EuphoriaRealm EuphoriaEx EuphoriaClient; do
+          for m in EuphoriaRealm EuphoriaEx EuphoriaClient EuphoriaBuilds; do
             find "$m/build/libs" -maxdepth 1 -name '*.jar' ! -name '*-sources.jar' -exec cp {} dist/ \;
           done
           echo "Файлы релиза:"
           ls -l dist
           count=$(find dist -name '*.jar' | wc -l)
-          if [ "$count" -ne 3 ]; then
-            echo "Ожидалось 3 jar, найдено $count" >&2
+          if [ "$count" -ne 4 ]; then
+            echo "Ожидалось 4 jar, найдено $count" >&2
             exit 1
           fi
 

@@ -21,6 +21,13 @@
       "dir": "EuphoriaEx",
       "package": "com.euphoria.ex",
       "side": "both"
+    },
+    {
+      "id": "euphoriabuilds",
+      "name": "EuphoriaBuilds",
+      "dir": "EuphoriaBuilds",
+      "package": "com.euphoria.builds",
+      "side": "both"
     }
   ]
 }

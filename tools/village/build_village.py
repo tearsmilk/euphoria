@@ -17,7 +17,7 @@ import struct
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
-OUT = os.path.join(ROOT, "EuphoriaRealm", "src", "main", "resources",
+OUT = os.path.join(ROOT, "EuphoriaBuilds", "src", "main", "resources",
                    "data", "euphoria", "structure", "starter_village.nbt")
 
 # DataVersion 1.21 (датафиксеры доведут до текущей версии при загрузке).

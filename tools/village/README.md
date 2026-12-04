@@ -6,11 +6,11 @@
 ## Файлы
 
 - `build_village.py` — генератор геометрии. Пишет структуру
-  `EuphoriaRealm/.../data/euphoria/structure/starter_village.nbt`
+  `EuphoriaBuilds/.../data/euphoria/structure/starter_village.nbt`
   (формат Structure Block, как из игрового структур-блока, но собрано кодом).
   Запуск: `python3 tools/village/build_village.py`. Зависимостей нет.
 
-Подключение (worldgen, в ресурсах EuphoriaRealm, namespace `euphoria`):
+Подключение (worldgen, в ресурсах мода EuphoriaBuilds, namespace `euphoria`):
 
 - `worldgen/structure/starter_village.json` — структура типа jigsaw,
   ставится на поверхность (`WORLD_SURFACE_WG`), вписывается в рельеф

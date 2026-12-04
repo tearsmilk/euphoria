@@ -39,6 +39,7 @@ public final class EuphoriaSuite {
     private static final String[][] REQUIRED = {
             {"com.euphoria.client.EuphoriaSuite", "euphoriaclient", "client"},
             {"com.euphoria.realm.EuphoriaSuite", "euphoriarealm", "*"},
+            {"com.euphoria.builds.EuphoriaSuite", "euphoriabuilds", "*"},
     };
 
     private EuphoriaSuite() {
