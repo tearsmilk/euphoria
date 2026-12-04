@@ -1,0 +1,750 @@
+{
+  "id": "alc_d05",
+  "group": "Ветка. Алкогольная промышленность",
+  "title": "V. Виноделие",
+  "icon": "minecraft:sweet_berries",
+  "order": 1050,
+  "quests": [
+    {
+      "id": "euphoria:alc_q051",
+      "title": "Первые гроздья",
+      "subtitle": "First Clusters",
+      "icon": "minecraft:sweet_berries",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Лоза на террасе дала первые гроздья. Винодел Вера Лозовая приезжает посмотреть и говорит, что сбор - это половина вина.",
+        "",
+        "Требуется: завершённый Акт II Главы II.",
+        "Связь с другими направлениями: ALC_Q015."
+      ],
+      "dependencies": [
+        "euphoria:alc_q015"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Верой Лозовой",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить зрелость гроздей",
+          "icon": "minecraft:vine"
+        },
+        {
+          "type": "item",
+          "title": "Собрать виноград",
+          "item": "minecraft:sweet_berries",
+          "count": 24,
+          "consume": false,
+          "icon": "minecraft:sweet_berries"
+        },
+        {
+          "type": "checkmark",
+          "title": "Убрать урожай в тень",
+          "icon": "minecraft:barrel"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 366
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q052",
+      "title": "Давка",
+      "subtitle": "Crush",
+      "icon": "minecraft:oak_slab",
+      "x": 2.0,
+      "y": 0.0,
+      "description": [
+        "Виноград давят в корыте, а остаток дожимают на прессе.",
+        "",
+        "Требуется: завершённый Акт II Главы II.",
+        "Связь с другими направлениями: ALC_Q005."
+      ],
+      "dependencies": [
+        "euphoria:alc_q005",
+        "euphoria:alc_q051"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать давильное корыто",
+          "icon": "minecraft:oak_slab"
+        },
+        {
+          "type": "checkmark",
+          "title": "Раздавить виноград",
+          "icon": "minecraft:sweet_berries"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дожать мезгу на ручном прессе",
+          "icon": "minecraft:piston"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать сусло",
+          "icon": "minecraft:bucket"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 372
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q053",
+      "title": "Мезга и сусло",
+      "subtitle": "Must and Pomace",
+      "icon": "minecraft:bucket",
+      "x": 4.0,
+      "y": 0.0,
+      "description": [
+        "Для красного бродят вместе с кожицей, для белого - только сок. Вера учит разделять.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q052"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Отделить сусло для белого",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Оставить мезгу для красного",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать обе партии в журнал",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 378
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q054",
+      "title": "Красное домашнее",
+      "subtitle": "House Red",
+      "icon": "minecraft:red_dye",
+      "x": 6.0,
+      "y": -0.875,
+      "description": [
+        "Красное бродит на мезге и набирает цвет. Его нужно перемешивать, чтобы шапка из кожицы не пересохла.",
+        "",
+        "Требуется: завершённый Акт II Главы II.",
+        "Связь с другими направлениями: ALC_Q023."
+      ],
+      "dependencies": [
+        "euphoria:alc_q023",
+        "euphoria:alc_q053"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Заложить красное на мезге",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перемешивать шапку (0/3)",
+          "icon": "minecraft:stick"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отжать мезгу после брожения",
+          "icon": "minecraft:piston"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить красное в кувшины",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 384
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q055",
+      "title": "Белое домашнее",
+      "subtitle": "House White",
+      "icon": "minecraft:white_dye",
+      "x": 6.0,
+      "y": 0.875,
+      "description": [
+        "Белое бродит прохладно и медленно. Его главная беда - потемнение, поэтому тара должна быть полной.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q053"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поставить партию в прохладный угол",
+          "icon": "minecraft:snow_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить белое",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выдержать до конца брожения",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить белое под горло",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 390
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q056",
+      "title": "Розовое",
+      "subtitle": "House Rose",
+      "icon": "minecraft:pink_dye",
+      "x": 8.0,
+      "y": -0.875,
+      "description": [
+        "Короткий контакт с кожицей даёт розовый цвет. Вера просит не путать его со смесью красного и белого.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q054",
+        "euphoria:alc_q055"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Заложить сок на короткий контакт с мезгой",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Снять с мезги вовремя",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить розовое",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Оценить цвет на дегустационном столе",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 396
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q057",
+      "title": "Дубовая бочка для вина",
+      "subtitle": "Oak Wine Barrel",
+      "icon": "minecraft:dark_oak_log",
+      "x": 8.0,
+      "y": 0.875,
+      "description": [
+        "В бондарне собирают первую винную бочку. Красное в ней становится мягче.",
+        "",
+        "Требуется: завершённый Акт III Главы II.",
+        "Связь с другими направлениями: ALC_Q105."
+      ],
+      "dependencies": [
+        "euphoria:alc_q054",
+        "euphoria:alc_q105"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Взять бочку из бондарни",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Замочить бочку перед заливкой",
+          "icon": "minecraft:water_bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Залить красное в бочку",
+          "icon": "minecraft:red_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить дату закладки",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 402
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q058",
+      "title": "Винтовой пресс",
+      "subtitle": "Screw Press",
+      "icon": "minecraft:piston",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Механизмы Акта V дают настоящий винт с приводом. Пресс выжимает больше и мягче.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q057"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать винтовой пресс",
+          "icon": "minecraft:piston"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подвести вращение",
+          "icon": "minecraft:water_bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отжать партию винограда",
+          "icon": "minecraft:sweet_berries"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить выход с ручным прессом",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 408
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q059",
+      "title": "Сортовое вино",
+      "subtitle": "Varietal Wine",
+      "icon": "minecraft:purple_dye",
+      "x": 12.0,
+      "y": 0.0,
+      "description": [
+        "С сортовыми черенками на террасе появляются чёрный и янтарный виноград. Каждый сорт бродит отдельно.",
+        "",
+        "Требуется: завершённый Акт V Главы II.",
+        "Связь с другими направлениями: ALC_Q020."
+      ],
+      "dependencies": [
+        "euphoria:alc_q020",
+        "euphoria:alc_q058"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Привить чёрный и янтарный сорт",
+          "icon": "minecraft:vine"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать урожай по сортам",
+          "icon": "minecraft:sweet_berries"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить партии отдельно (0/4)",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Завести страницу каждого сорта",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 414
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q060",
+      "title": "Поздний сбор",
+      "subtitle": "Late Harvest",
+      "icon": "minecraft:glow_berries",
+      "x": 14.0,
+      "y": -2.625,
+      "description": [
+        "Часть гроздей оставляют на лозе до холодов. Сока мало, зато он густой и сладкий.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q059"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Оставить ряд лозы до холодов",
+          "icon": "minecraft:vine"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать подвяленные грозди",
+          "icon": "minecraft:glow_berries"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить сладкое вино",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выдержать долгое брожение",
+          "icon": "minecraft:clock"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 420
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q061",
+      "title": "Игристое",
+      "subtitle": "Sparkling Wine",
+      "icon": "minecraft:glass_bottle",
+      "x": 14.0,
+      "y": -0.875,
+      "description": [
+        "Вторичное брожение в толстостенной таре делает белое игристым. Тару каждый день поворачивают, чтобы осадок собрался у горла.",
+        "",
+        "Требуется: завершённый Акт V Главы II.",
+        "Связь с другими направлениями: ALC_Q030."
+      ],
+      "dependencies": [
+        "euphoria:alc_q030",
+        "euphoria:alc_q059"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подготовить белое основы",
+          "icon": "minecraft:white_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить в толстостенные кувшины",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поворачивать тару (0/7)",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Снять осадок у горла",
+          "icon": "minecraft:shears"
+        },
+        {
+          "type": "checkmark",
+          "title": "Оценить игристость",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 426
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q062",
+      "title": "Креплёное",
+      "subtitle": "Fortified Wine",
+      "icon": "minecraft:honey_bottle",
+      "x": 14.0,
+      "y": 0.875,
+      "description": [
+        "Немного винного дистиллята останавливает брожение и оставляет сладость. Нужен Тихон Медник.",
+        "",
+        "Требуется: завершённый Акт V Главы II.",
+        "Связь с другими направлениями: ALC_Q082."
+      ],
+      "dependencies": [
+        "euphoria:alc_q059",
+        "euphoria:alc_q082"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить у Тихона винный дистиллят",
+          "icon": "minecraft:copper_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить сладкое вино",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Внести дистиллят в партию",
+          "icon": "minecraft:bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Убрать в бочку на дозревание",
+          "icon": "minecraft:barrel"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 432
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q063",
+      "title": "Участки террасы",
+      "subtitle": "Terrace Plots",
+      "icon": "minecraft:oak_sign",
+      "x": 14.0,
+      "y": 2.625,
+      "description": [
+        "Вино с верхней и нижней террасы разное. Вера предлагает вести участки отдельно.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q059"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подписать участки террасы (0/4)",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать урожай по участкам",
+          "icon": "minecraft:sweet_berries"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить партии по участкам",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить качество участков",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 438
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q064",
+      "title": "Погреб винодела",
+      "subtitle": "Vintner's Cellar",
+      "icon": "minecraft:stone_bricks",
+      "x": 16.0,
+      "y": 0.0,
+      "description": [
+        "Вину нужен отдельный погреб: тёмный, ровный и без пивных запахов.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q063"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Подготовить камень",
+          "item": "minecraft:stone_bricks",
+          "count": 64,
+          "consume": false,
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вырубить погреб под террасой",
+          "icon": "minecraft:iron_pickaxe"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить стеллажи для кувшинов",
+          "icon": "minecraft:spruce_slab"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перенести винные партии",
+          "icon": "minecraft:barrel"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 444
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q065",
+      "title": "Винная карта",
+      "subtitle": "Wine List",
+      "icon": "minecraft:map",
+      "x": 18.0,
+      "y": 0.0,
+      "description": [
+        "Таверна просит винную карту: красное, белое, розовое, сладкое, игристое и креплёное.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q060",
+        "euphoria:alc_q061",
+        "euphoria:alc_q062",
+        "euphoria:alc_q064"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подать красное",
+          "icon": "minecraft:red_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подать белое",
+          "icon": "minecraft:white_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подать розовое",
+          "icon": "minecraft:pink_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подать сладкое позднего сбора",
+          "icon": "minecraft:glow_berries"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подать игристое",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подать креплёное",
+          "icon": "minecraft:honey_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 450
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q066",
+      "title": "Винодельня Пади",
+      "subtitle": "Padi Winery",
+      "icon": "minecraft:bell",
+      "x": 20.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Терраса, пресс, погреб и розлив работают вместе. Вера переезжает в Падь.",
+        "",
+        "Требуется: завершённый Акт VI Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q065"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Соединить пресс и чаны лентой",
+          "icon": "minecraft:piston"
+        },
+        {
+          "type": "checkmark",
+          "title": "Наладить подачу гроздей",
+          "icon": "minecraft:hopper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Наладить розлив",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Открыть винодельню вместе с Верой",
+          "icon": "minecraft:bell"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 656
+        }
+      ]
+    }
+  ]
+}

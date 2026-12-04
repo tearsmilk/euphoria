@@ -1,0 +1,414 @@
+{
+  "id": "alx_a1_e2",
+  "group": "Сюжет. История Алексии. Акт I «Осколки прошлого»",
+  "title": "II. Голоса из прошлого",
+  "icon": "minecraft:music_disc_far",
+  "order": 2020,
+  "quests": [
+    {
+      "id": "euphoria:alx_act01_q011",
+      "title": "Дорога без названия",
+      "subtitle": "The Road with No Name",
+      "icon": "minecraft:dirt_path",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Первая зацепка ведёт на старую дорогу, которой нет на картах. Алексия чувствует, что уже бывала здесь.",
+        "",
+        "Квест ALX_ACT01_Q011. Необязательная ветка «История Алексии».",
+        "Связь с другими этапами: ALX_ACT01_Q010."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q010"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выйти на старую дорогу",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть развилки без указателей",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить место лёгкого узнавания",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 124
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q012",
+      "title": "Место среди деревьев",
+      "subtitle": "A Place Among the Trees",
+      "icon": "minecraft:oak_sapling",
+      "x": 2.0,
+      "y": 0.0,
+      "description": [
+        "В глубине леса скрыта поляна, которую Алексия будто видела во сне.",
+        "",
+        "Квест ALX_ACT01_Q012. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q011"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти поляну среди деревьев",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить короткое видение места",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать воспоминание",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 128
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q013",
+      "title": "Забытый мост",
+      "subtitle": "The Forgotten Bridge",
+      "icon": "minecraft:oak_fence",
+      "x": 4.0,
+      "y": 0.0,
+      "description": [
+        "Разрушенный мост через реку когда-то соединял дорогу с поселением. Его нужно обойти или восстановить проход.",
+        "",
+        "Квест ALX_ACT01_Q013. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q012"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Собрать доски для настила",
+          "item": "minecraft:oak_planks",
+          "count": 8,
+          "consume": false,
+          "icon": "minecraft:oak_planks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Наладить переход через мост",
+          "icon": "minecraft:oak_fence"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть другой берег",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 132
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q014",
+      "title": "Поселение у дороги",
+      "subtitle": "The Roadside Settlement",
+      "icon": "minecraft:bell",
+      "x": 6.0,
+      "y": 0.0,
+      "description": [
+        "За мостом стоит небольшое поселение. Его жители могли видеть путников вроде Алексии.",
+        "",
+        "Квест ALX_ACT01_Q014. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q013"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Войти в поселение",
+          "icon": "minecraft:bell"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с жителями",
+          "icon": "minecraft:emerald"
+        },
+        {
+          "type": "checkmark",
+          "title": "Расспросить о прошлых путниках",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 136
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q015",
+      "title": "Человек, который видел",
+      "subtitle": "The One Who Saw",
+      "icon": "minecraft:spyglass",
+      "x": 8.0,
+      "y": 0.0,
+      "description": [
+        "Один старик утверждает, что видел, как давно по дороге шла девушка, похожая на Алексию.",
+        "",
+        "Квест ALX_ACT01_Q015. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q014"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти старика-свидетеля",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать его рассказ",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать показания свидетеля",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 140
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q016",
+      "title": "Следы путешественников",
+      "subtitle": "Travelers' Traces",
+      "icon": "minecraft:leather_boots",
+      "x": 10.0,
+      "y": -0.875,
+      "description": [
+        "На окраине поселения сохранились следы старых стоянок. Среди них могут быть и следы Алексии.",
+        "",
+        "Квест ALX_ACT01_Q016. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q015"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть старые стоянки",
+          "icon": "minecraft:brush"
+        },
+        {
+          "type": "item",
+          "title": "Собрать уцелевшие вещи путников",
+          "item": "minecraft:string",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:string"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сверить находки с воспоминаниями",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 144
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q017",
+      "title": "Забытая мелодия",
+      "subtitle": "The Forgotten Melody",
+      "icon": "minecraft:music_disc_cat",
+      "x": 10.0,
+      "y": 0.875,
+      "description": [
+        "В поселении звучит мелодия, которую Алексия, оказывается, знает наизусть, не помня откуда.",
+        "",
+        "Квест ALX_ACT01_Q017. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q015"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Услышать знакомую мелодию",
+          "icon": "minecraft:note_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить видение, связанное с музыкой",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать воспоминание о мелодии",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 148
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q018",
+      "title": "Дом, которого нет",
+      "subtitle": "The House That Isn't",
+      "icon": "minecraft:bricks",
+      "x": 12.0,
+      "y": 0.0,
+      "description": [
+        "Алексия ведёт к месту, где, как ей кажется, стоял дом. Там лишь фундамент, но узнавание сильное.",
+        "",
+        "Квест ALX_ACT01_Q018. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q016",
+        "euphoria:alx_act01_q017"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Прийти к месту исчезнувшего дома",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть сохранившийся фундамент",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить сильное воспоминание",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 152
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q019",
+      "title": "Карта воспоминаний",
+      "subtitle": "The Map of Memories",
+      "icon": "minecraft:filled_map",
+      "x": 14.0,
+      "y": 0.0,
+      "description": [
+        "Игрок и Алексия сводят все зацепки на одну карту, чтобы понять общее направление.",
+        "",
+        "Квест ALX_ACT01_Q019. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q018"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Подготовить карту",
+          "item": "minecraft:map",
+          "count": 1,
+          "consume": false,
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Нанести все найденные места",
+          "icon": "minecraft:filled_map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Определить следующий ориентир",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 156
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q020",
+      "title": "Следующий ориентир",
+      "subtitle": "The Next Landmark",
+      "icon": "minecraft:lodestone",
+      "x": 16.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Карта указывает на место, где хранят старые вещи и записи целого края. Туда и лежит путь.",
+        "",
+        "Квест ALX_ACT01_Q020. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q019"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выбрать направление по карте",
+          "icon": "minecraft:lodestone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отправиться к новому ориентиру",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обсудить план с Алексией",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 410
+        }
+      ]
+    }
+  ]
+}

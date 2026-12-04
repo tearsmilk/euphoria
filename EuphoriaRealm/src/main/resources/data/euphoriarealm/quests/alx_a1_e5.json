@@ -1,0 +1,407 @@
+{
+  "id": "alx_a1_e5",
+  "group": "Сюжет. История Алексии. Акт I «Осколки прошлого»",
+  "title": "V. Наследие семьи",
+  "icon": "minecraft:oak_sign",
+  "order": 2050,
+  "quests": [
+    {
+      "id": "euphoria:alx_act01_q041",
+      "title": "Семейный след",
+      "subtitle": "A Family Trail",
+      "icon": "minecraft:oak_sign",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Среди свидетельств проступает след самой семьи Алексии: не отдельные вещи, а связная история.",
+        "",
+        "Квест ALX_ACT01_Q041. Необязательная ветка «История Алексии».",
+        "Связь с другими этапами: ALX_ACT01_Q040."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q040"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выделить след семьи среди находок",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить воспоминание о родных",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Начать семейную хронику в дневнике",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 244
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q042",
+      "title": "Незнакомый символ",
+      "subtitle": "An Unknown Symbol",
+      "icon": "minecraft:flow_banner_pattern",
+      "x": 2.0,
+      "y": 0.0,
+      "description": [
+        "На вещах семьи повторяется один символ. Алексия не помнит его значения, но узнаёт очертания.",
+        "",
+        "Квест ALX_ACT01_Q042. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q041"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Рассмотреть повторяющийся символ",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Зарисовать знак",
+          "icon": "minecraft:flow_banner_pattern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить чувство узнавания",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 248
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q043",
+      "title": "История одного знака",
+      "subtitle": "The Story of a Sign",
+      "icon": "minecraft:loom",
+      "x": 4.0,
+      "y": 0.0,
+      "description": [
+        "Эдрик и Селена помогают понять, что символ - семейный знак, принятый не в этом мире.",
+        "",
+        "Квест ALX_ACT01_Q043. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q042"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Показать знак знатокам",
+          "icon": "minecraft:loom"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать толкование символа",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Связать знак с воспоминанием",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 252
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q044",
+      "title": "Люди из воспоминаний",
+      "subtitle": "People from Memories",
+      "icon": "minecraft:painting",
+      "x": 6.0,
+      "y": 0.0,
+      "description": [
+        "Образы родных становятся яснее. Алексия начинает различать отдельных людей, пусть пока без имён.",
+        "",
+        "Квест ALX_ACT01_Q044. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q043"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сосредоточиться на образах родных",
+          "icon": "minecraft:painting"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить воспоминание о семье",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать, кого удалось узнать",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 256
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q045",
+      "title": "Тепло родного дома",
+      "subtitle": "The Warmth of Home",
+      "icon": "minecraft:campfire",
+      "x": 8.0,
+      "y": 0.0,
+      "description": [
+        "Приходит тёплое воспоминание: дом, где её любили. Оно и греет, и причиняет боль.",
+        "",
+        "Квест ALX_ACT01_Q045. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q044"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Пережить тёплое воспоминание",
+          "icon": "minecraft:campfire"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Алексией о доме",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать светлое воспоминание",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 260
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q046",
+      "title": "Слова, которые остались",
+      "subtitle": "The Words That Stayed",
+      "icon": "minecraft:written_book",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Алексия вспоминает несколько фраз, сказанных ей родными. Они - всё, что осталось от их голосов.",
+        "",
+        "Квест ALX_ACT01_Q046. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q045"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Записать уцелевшие слова родных",
+          "icon": "minecraft:written_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить воспоминание о голосах",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Связать слова с забытой мелодией",
+          "icon": "minecraft:note_block"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 264
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q047",
+      "title": "Письмо семье",
+      "subtitle": "A Letter to Family",
+      "icon": "minecraft:writable_book",
+      "x": 12.0,
+      "y": 0.0,
+      "description": [
+        "Алексия хочет написать письмо родным, даже не зная, живы ли они. Игрок помогает ей собраться с мыслями.",
+        "",
+        "Квест ALX_ACT01_Q047. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q046"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Подготовить лист для письма",
+          "item": "minecraft:paper",
+          "count": 1,
+          "consume": false,
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Помочь Алексии написать письмо",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сохранить письмо до встречи",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 268
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q048",
+      "title": "За пределами известных земель",
+      "subtitle": "Beyond Known Lands",
+      "icon": "minecraft:filled_map",
+      "x": 14.0,
+      "y": 0.0,
+      "description": [
+        "Все следы семьи ведут за край известных земель - туда, куда обычные дороги не доходят.",
+        "",
+        "Квест ALX_ACT01_Q048. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q047"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Отметить край известных земель",
+          "icon": "minecraft:filled_map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть горизонт за границей карт",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Понять, что дом - в другом мире",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 272
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q049",
+      "title": "Неизвестная традиция",
+      "subtitle": "An Unknown Custom",
+      "icon": "minecraft:flower_banner_pattern",
+      "x": 16.0,
+      "y": 0.0,
+      "description": [
+        "В воспоминаниях Алексии оживает обычай, незнакомый этому миру. Он связан с её родным краем.",
+        "",
+        "Квест ALX_ACT01_Q049. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q048"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Вспомнить семейный обычай",
+          "icon": "minecraft:flower_banner_pattern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить связанное с ним видение",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать традицию в дневник",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 276
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q050",
+      "title": "Семья, которую предстоит найти",
+      "subtitle": "The Family Yet to Find",
+      "icon": "minecraft:compass",
+      "x": 18.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Теперь ясно: у Алексии была семья в далёком крае, и её ещё предстоит найти. Это становится целью пути.",
+        "",
+        "Квест ALX_ACT01_Q050. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q049"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог поискам семьи",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать решение Алексии искать родных",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Наметить направление к родному краю",
+          "icon": "minecraft:map"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 530
+        }
+      ]
+    }
+  ]
+}

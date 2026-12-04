@@ -1,0 +1,413 @@
+{
+  "id": "alx_a2_e1",
+  "group": "Сюжет. История Алексии. Акт II «Дорога домой»",
+  "title": "I. Поиск пути",
+  "icon": "minecraft:map",
+  "order": 2110,
+  "quests": [
+    {
+      "id": "euphoria:alx_act02_q066",
+      "title": "Обещание вернуться",
+      "subtitle": "A Promise to Return",
+      "icon": "minecraft:amethyst_cluster",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "После первого акта Алексия снова обращается к игроку. Она подтверждает: теперь она готова отправиться в родной город и просит игрока пойти с ней.",
+        "",
+        "Квест ALX_ACT02_Q066. Необязательная ветка «История Алексии».",
+        "Открывается после завершения ALX_ACT01_Q065 (финал Акта I)."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q065"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выслушать Алексию о её решении",
+          "icon": "minecraft:amethyst_cluster"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вспомнить вместе итоги первого акта",
+          "icon": "minecraft:written_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дать обещание отправиться в путь",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 634
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q067",
+      "title": "Последние записи Лиоры",
+      "subtitle": "Liora's Last Notes",
+      "icon": "minecraft:writable_book",
+      "x": 2.0,
+      "y": 0.0,
+      "description": [
+        "Игрок и Алексия навещают Лиору. Исследовательница помогает собрать все сведения, которые пригодятся в Нифльхейме, и обновляет дневник расследования.",
+        "",
+        "Квест ALX_ACT02_Q067. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q066"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Дойти до Лиоры",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Систематизировать сведения с Лиорой",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "item",
+          "title": "Получить обновлённый дневник расследования",
+          "item": "minecraft:book",
+          "count": 1,
+          "consume": false,
+          "icon": "minecraft:book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 388
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q068",
+      "title": "За пределами карты",
+      "subtitle": "Beyond the Map",
+      "icon": "minecraft:filled_map",
+      "x": 4.0,
+      "y": 0.0,
+      "description": [
+        "Игрок изучает всё, что известно о местоположении города. Нужно понять, почему обычные карты и дороги туда не ведут.",
+        "",
+        "Квест ALX_ACT02_Q068. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q067"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Изучить доступные карты",
+          "icon": "minecraft:filled_map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Убедиться, что город вне досягаемости обычных путей",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать, почему нужен иной путь",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 392
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q069",
+      "title": "Знакомая сила",
+      "subtitle": "A Familiar Power",
+      "icon": "minecraft:enchanting_table",
+      "x": 6.0,
+      "y": 0.0,
+      "description": [
+        "Игрок обращается к Селене. Она объясняет ограничения межмировых переходов, но не обучает игрока магии.",
+        "",
+        "Квест ALX_ACT02_Q069. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q068"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти Селену",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать об ограничениях переходов",
+          "icon": "minecraft:enchanting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать условия межмирового пути",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 396
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q070",
+      "title": "Старый знакомый",
+      "subtitle": "An Old Acquaintance",
+      "icon": "minecraft:ender_eye",
+      "x": 8.0,
+      "y": 0.0,
+      "description": [
+        "Нужен тот, кто уже водил игрока в Нифльхейм в десятом акте первой главы, - Нем Арун. Его предстоит отыскать.",
+        "",
+        "Квест ALX_ACT02_Q070. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q069"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Разыскать Нема Аруна",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить со старым знакомым",
+          "icon": "minecraft:ender_eye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Напомнить ему о прошлом путешествии",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 400
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q071",
+      "title": "Причина путешествия",
+      "subtitle": "The Reason for the Journey",
+      "icon": "minecraft:amethyst_shard",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Игрок рассказывает Нему Аруну историю Алексии, а она сама объясняет, зачем хочет вернуться. NPC оценивает возможность путешествия.",
+        "",
+        "Квест ALX_ACT02_Q071. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q070"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Рассказать историю Алексии",
+          "icon": "minecraft:written_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дать Алексии объяснить своё желание",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать оценку Нема Аруна",
+          "icon": "minecraft:ender_eye"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 404
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q072",
+      "title": "Закрытые дороги",
+      "subtitle": "Closed Roads",
+      "icon": "minecraft:barrier",
+      "x": 12.0,
+      "y": 0.0,
+      "description": [
+        "Выясняется: открыть переход прямо в нужный город без дополнительных сведений или разрешения нельзя. Нужно найти обоснованный обходной путь.",
+        "",
+        "Квест ALX_ACT02_Q072. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q071"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Узнать о препятствии для перехода",
+          "icon": "minecraft:barrier"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обсудить с Немом Аруном возможные решения",
+          "icon": "minecraft:ender_eye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать, чего не хватает для перехода",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 408
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q073",
+      "title": "Знак другого мира",
+      "subtitle": "A Sign of Another World",
+      "icon": "minecraft:gold_ingot",
+      "x": 14.0,
+      "y": 0.0,
+      "description": [
+        "Игрок исследует один из предметов, найденных ещё в первом акте. Его происхождение помогает определить подходящую точку перехода.",
+        "",
+        "Квест ALX_ACT02_Q073. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q072"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Исследовать предмет из первого акта",
+          "icon": "minecraft:gold_ingot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Связать предмет с точкой перехода",
+          "icon": "minecraft:ender_eye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить найденную точку",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 412
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q074",
+      "title": "Разрешение на переход",
+      "subtitle": "Permission to Cross",
+      "icon": "minecraft:paper",
+      "x": 16.0,
+      "y": 0.0,
+      "description": [
+        "Переход в город требует разрешения. Нем Арун улаживает это через связи с жителями Нифльхейма, и игрок получает нужные документы.",
+        "",
+        "Квест ALX_ACT02_Q074. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q073"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Собрать нужные документы",
+          "item": "minecraft:paper",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Помочь Нему Аруну договориться",
+          "icon": "minecraft:ender_eye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить разрешение на посещение города",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 416
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q075",
+      "title": "Дорога открывается",
+      "subtitle": "The Road Opens",
+      "icon": "minecraft:lodestone",
+      "x": 18.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Нем Арун подтверждает: путешествие возможно. Игрок получает список приготовлений, и открывается следующий этап.",
+        "",
+        "Квест ALX_ACT02_Q075. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q074"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить подтверждение о путешествии",
+          "icon": "minecraft:ender_eye"
+        },
+        {
+          "type": "item",
+          "title": "Взять список приготовлений",
+          "item": "minecraft:paper",
+          "count": 1,
+          "consume": false,
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подготовиться к дороге",
+          "icon": "minecraft:lodestone"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 670
+        }
+      ]
+    }
+  ]
+}

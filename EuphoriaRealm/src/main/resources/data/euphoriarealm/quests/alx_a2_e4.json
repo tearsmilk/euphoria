@@ -1,0 +1,410 @@
+{
+  "id": "alx_a2_e4",
+  "group": "Сюжет. История Алексии. Акт II «Дорога домой»",
+  "title": "IV. Люди и история города",
+  "icon": "minecraft:bookshelf",
+  "order": 2140,
+  "quests": [
+    {
+      "id": "euphoria:alx_act02_q096",
+      "title": "История магического города",
+      "subtitle": "History of the Magic City",
+      "icon": "minecraft:bookshelf",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Игрок посещает городского историка или архив. Раскрывается история основания города, его культура и роль в Нифльхейме.",
+        "",
+        "Квест ALX_ACT02_Q096. Необязательная ветка «История Алексии».",
+        "Связь с другими этапами: ALX_ACT02_Q095."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q095"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти городского историка",
+          "icon": "minecraft:bookshelf"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать историю основания города",
+          "icon": "minecraft:written_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать роль города в Нифльхейме",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 504
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q097",
+      "title": "Жизнь среди магии",
+      "subtitle": "Life Among Magic",
+      "icon": "minecraft:brewing_stand",
+      "x": 2.0,
+      "y": 0.0,
+      "description": [
+        "Игрок знакомится с повседневными магическими профессиями: магия в архитектуре, ремесле, транспорте и быту. Рецепты игроку не открываются.",
+        "",
+        "Квест ALX_ACT02_Q097. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q096"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть магические ремёсла",
+          "icon": "minecraft:brewing_stand"
+        },
+        {
+          "type": "checkmark",
+          "title": "Понаблюдать за магическим транспортом",
+          "icon": "minecraft:minecart"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать увиденные профессии",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 508
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q098",
+      "title": "Старые городские записи",
+      "subtitle": "Old City Records",
+      "icon": "minecraft:book",
+      "x": 4.0,
+      "y": 0.0,
+      "description": [
+        "Игрок получает доступ к историческим документам. Нужно определить, когда семья Алексии могла жить в городе.",
+        "",
+        "Квест ALX_ACT02_Q098. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q097"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Поднять старые записи",
+          "item": "minecraft:paper",
+          "count": 3,
+          "consume": false,
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сопоставить даты проживания семьи",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить возможный период",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 512
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q099",
+      "title": "Семейный знак",
+      "subtitle": "The Family Sign",
+      "icon": "minecraft:flow_banner_pattern",
+      "x": 6.0,
+      "y": 0.0,
+      "description": [
+        "Ранее найденный семейный символ получает объяснение. Используется его утверждённый вид и значение из первого акта.",
+        "",
+        "Квест ALX_ACT02_Q099. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q098"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Показать семейный знак знатокам",
+          "icon": "minecraft:flow_banner_pattern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Узнать значение символа",
+          "icon": "minecraft:written_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Связать знак с историей семьи",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 516
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q100",
+      "title": "Забытые имена",
+      "subtitle": "Forgotten Names",
+      "icon": "minecraft:name_tag",
+      "x": 8.0,
+      "y": 0.0,
+      "description": [
+        "Игрок находит первые достоверные записи о родителях Алексии: их имена, профессии и место в жизни города.",
+        "",
+        "Квест ALX_ACT02_Q100. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q099"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти записи об именах родителей",
+          "icon": "minecraft:name_tag"
+        },
+        {
+          "type": "checkmark",
+          "title": "Узнать их профессии",
+          "icon": "minecraft:written_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разделить с Алексией находку имён",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 520
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q101",
+      "title": "Профессия прошлого",
+      "subtitle": "A Trade of the Past",
+      "icon": "minecraft:smithing_table",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Игрок посещает место, связанное с деятельностью одного из родителей: мастерскую, исследовательский центр или библиотеку.",
+        "",
+        "Квест ALX_ACT02_Q101. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q100"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти место работы родителя",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть сохранившееся рабочее место",
+          "icon": "minecraft:smithing_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать, чем занимался родитель",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 524
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q102",
+      "title": "Семейные традиции",
+      "subtitle": "Family Traditions",
+      "icon": "minecraft:flower_banner_pattern",
+      "x": 12.0,
+      "y": 0.0,
+      "description": [
+        "Алексия знакомится с культурными особенностями, которые помнит с детства. Интерактивная сцена связывает её воспоминания с реальной культурой города.",
+        "",
+        "Квест ALX_ACT02_Q102. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q101"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Принять участие в семейной традиции",
+          "icon": "minecraft:flower_banner_pattern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Связать традицию с воспоминанием",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать обычай в дневник",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 528
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q103",
+      "title": "Старая фотография",
+      "subtitle": "An Old Photograph",
+      "icon": "minecraft:painting",
+      "x": 14.0,
+      "y": 0.0,
+      "description": [
+        "Игрок находит семейное изображение или магический портрет. Алексия впервые ясно видит лица родителей.",
+        "",
+        "Квест ALX_ACT02_Q103. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q102"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Найти семейный портрет",
+          "item": "minecraft:painting",
+          "count": 1,
+          "consume": false,
+          "icon": "minecraft:painting"
+        },
+        {
+          "type": "checkmark",
+          "title": "Впервые ясно увидеть лица родителей",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сохранить образ в дневнике",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 532
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q104",
+      "title": "События тех лет",
+      "subtitle": "The Events of Those Years",
+      "icon": "minecraft:written_book",
+      "x": 16.0,
+      "y": 0.0,
+      "description": [
+        "Игрок узнаёт о значимом событии, которое могло повлиять на судьбу семьи. Окончательная правда пока не раскрывается.",
+        "",
+        "Квест ALX_ACT02_Q104. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q103"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Изучить записи о событиях тех лет",
+          "icon": "minecraft:written_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить, что затронуло семью",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать незавершённую картину",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 536
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q105",
+      "title": "Адрес из прошлого",
+      "subtitle": "An Address from the Past",
+      "icon": "minecraft:oak_hanging_sign",
+      "x": 18.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Игрок получает сведения о старом семейном районе и о людях, которые могли лично знать родителей Алексии.",
+        "",
+        "Квест ALX_ACT02_Q105. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q104"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Узнать адрес семейного района",
+          "icon": "minecraft:oak_hanging_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить адрес на карте",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Наметить, к кому идти за памятью",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 790
+        }
+      ]
+    }
+  ]
+}

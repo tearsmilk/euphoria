@@ -1,0 +1,720 @@
+{
+  "id": "ch2_a2_p2",
+  "group": "Глава II. Эпоха машин",
+  "title": "Акт II. Горное дело — часть 2",
+  "icon": "minecraft:raw_iron",
+  "order": 550,
+  "quests": [
+    {
+      "id": "euphoria:ch2_a2_q26_stone_turns_powder",
+      "title": "Камень становится порошком",
+      "subtitle": "Stone Turns to Powder",
+      "icon": "minecraft:smooth_stone",
+      "x": 0.0,
+      "y": 0.0,
+      "description": [
+        "Григорий отправил игрока к Марфе Студенцовой на промывочную у ручья. Она знает, как превратить камень в порошок: нужны жернова - два камня с насечкой, опора с валом, корпус и воронка.",
+        "",
+        "Квест CH02_ACT02_Q026. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q25_ore_road"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти Марфу на промывочной",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать Марфе рудный камень",
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Прочитать «Жернова»",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить гранитные заготовки",
+          "item": "minecraft:granite",
+          "count": 4,
+          "consume": false,
+          "icon": "minecraft:granite"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить жерновые камни",
+          "item": "minecraft:smooth_stone",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:smooth_stone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить вал",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить опору",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить корпус",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить воронку",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать жернова",
+          "icon": "minecraft:comparator"
+        },
+        {
+          "type": "checkmark",
+          "title": "Запустить жернова (16 об/мин)",
+          "icon": "minecraft:comparator"
+        },
+        {
+          "type": "item",
+          "title": "Смолоть рудный камень",
+          "item": "minecraft:iron_axe",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:iron_axe"
+        },
+        {
+          "type": "item",
+          "title": "Смолоть уголь",
+          "item": "minecraft:coal",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:coal"
+        },
+        {
+          "type": "item",
+          "title": "Смолоть андезит",
+          "item": "minecraft:andesite",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:andesite"
+        },
+        {
+          "type": "item",
+          "title": "Подать сырьё с линии",
+          "item": "minecraft:raw_iron",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разобрать помол с Марфой (0/3)",
+          "icon": "minecraft:comparator"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 184
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a2_q27_crushing_force",
+      "title": "Сила дробления",
+      "subtitle": "Crushing Force",
+      "icon": "minecraft:andesite",
+      "x": 2.0,
+      "y": 0.0,
+      "description": [
+        "Жернов не справляется с крупным рудным камнем. По старому чертежу Марфы соберите пару дробильных колёс - массивный камень, закалённые сегменты, усиленные ступицы: они дробят быстрее и вытаскивают из камня больше руды.",
+        "",
+        "(ПП: игровые цели восстановлены по описанию квеста.)",
+        "",
+        "Квест CH02_ACT02_Q027. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q26_stone_turns_powder"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выслушать Марфу о дробильных колёсах",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить чертёж дробильных колёс",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить массивные камни колёс",
+          "item": "minecraft:smooth_stone",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:smooth_stone"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить закалённые сегменты",
+          "item": "minecraft:iron_ingot",
+          "count": 8,
+          "consume": false,
+          "icon": "minecraft:iron_ingot"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить усиленные ступицы",
+          "item": "minecraft:raw_iron",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать дробильные колёса",
+          "icon": "minecraft:comparator"
+        },
+        {
+          "type": "checkmark",
+          "title": "Запустить колёса от вала",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "item",
+          "title": "Передробить рудный камень",
+          "item": "minecraft:raw_iron",
+          "count": 32,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить выход с жерновами",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать результат Марфе",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 188
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a2_q28_separating_valuable",
+      "title": "Отделить ценное",
+      "subtitle": "Separating the Valuable",
+      "icon": "minecraft:iron_bars",
+      "x": 4.0,
+      "y": 0.0,
+      "description": [
+        "После дробления руда превращается в смесь: рудные зёрна, пустая порода и крупные куски. Марфа даст чертежи сит и грохота, который делит поток на три фракции; пустую породу надо собирать, а не выбрасывать.",
+        "",
+        "Квест CH02_ACT02_Q028. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q27_crushing_force"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Марфой",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отличить зерно от породы (0/3)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Прочитать «Сортировочное оборудование»",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить раму грохота",
+          "icon": "minecraft:comparator"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить крупную сетку",
+          "item": "minecraft:iron_bars",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:iron_bars"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить мелкую сетку",
+          "item": "minecraft:iron_bars",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:iron_bars"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить шатунный механизм",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить лоток",
+          "item": "minecraft:oak_trapdoor",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:oak_trapdoor"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить ручное сито",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "item",
+          "title": "Просеять смесь вручную",
+          "item": "minecraft:raw_iron",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать механический грохот",
+          "icon": "minecraft:comparator"
+        },
+        {
+          "type": "checkmark",
+          "title": "Настроить линию сортировки",
+          "icon": "minecraft:comparator"
+        },
+        {
+          "type": "item",
+          "title": "Рассортировать поток",
+          "item": "minecraft:raw_iron",
+          "count": 64,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "item",
+          "title": "Собрать мелочь",
+          "item": "minecraft:raw_iron",
+          "count": 32,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "item",
+          "title": "Собрать пустую породу",
+          "item": "minecraft:cobblestone",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:cobblestone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Рассчитаться с Евстафием",
+          "icon": "minecraft:player_head"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 192
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a2_q29_water_cleanses",
+      "title": "Вода очищает",
+      "subtitle": "Water Cleanses",
+      "icon": "minecraft:water_bucket",
+      "x": 6.0,
+      "y": 0.0,
+      "description": [
+        "Полезная мелочь после грохота всё ещё в глине и пыли. Марфа покажет, как мыть руду, и как заставить вентилятор гнать поток сквозь воду - после промывки получится рудный концентрат, чистое сырьё для будущей плавки.",
+        "",
+        "Квест CH02_ACT02_Q029. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q28_separating_valuable"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Марфой",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить корыто с водой",
+          "icon": "minecraft:water_bucket"
+        },
+        {
+          "type": "item",
+          "title": "Промыть мелочь в корыте",
+          "item": "minecraft:raw_iron",
+          "count": 8,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изучить свойства промывки (0/3)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Прочитать «Механический вентилятор»",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить корпус вентилятора",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить заготовку колеса",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить лопасти",
+          "item": "minecraft:iron_ingot",
+          "count": 4,
+          "consume": false,
+          "icon": "minecraft:iron_ingot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить пропеллер",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить валы",
+          "item": "minecraft:iron_bars",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:iron_bars"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить решётку",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать вентилятор",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Прочитать «Промывочная установка»",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подключить промывку к источнику воды",
+          "icon": "minecraft:water_bucket"
+        },
+        {
+          "type": "item",
+          "title": "Промыть сырьё установкой",
+          "item": "minecraft:raw_iron",
+          "count": 32,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "item",
+          "title": "Собрать концентрат",
+          "item": "minecraft:raw_iron",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "item",
+          "title": "Собрать шлам",
+          "item": "minecraft:cobblestone",
+          "count": 8,
+          "consume": false,
+          "icon": "minecraft:cobblestone"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 196
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a2_q30_ore_concentrate",
+      "title": "Рудный концентрат",
+      "subtitle": "Ore Concentrate",
+      "icon": "minecraft:raw_iron",
+      "x": 8.0,
+      "y": 0.0,
+      "description": [
+        "Дробление, помол, сортировка и промывка по отдельности уже работают. Аглая даёт схему обогащения, по которой руда проходит все стадии по порядку; концентрат - конечный продукт горного дела.",
+        "",
+        "Квест CH02_ACT02_Q030. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q29_water_cleanses"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Аглаей",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Прочитать «Линия обогащения»",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "item",
+          "title": "Подать железную руду в линию",
+          "item": "minecraft:raw_iron",
+          "count": 36,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "item",
+          "title": "Подать вторую руду в линию",
+          "item": "minecraft:raw_iron",
+          "count": 12,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выполнить дробление (0/48)",
+          "icon": "minecraft:comparator"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выполнить измельчение (0/40)",
+          "icon": "minecraft:comparator"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разделить фракции (0/40)",
+          "icon": "minecraft:comparator"
+        },
+        {
+          "type": "item",
+          "title": "Промыть фракции",
+          "item": "minecraft:raw_iron",
+          "count": 40,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отвести породу и шлам (0/16)",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "item",
+          "title": "Получить железный концентрат",
+          "item": "minecraft:raw_iron",
+          "count": 24,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "item",
+          "title": "Получить второй концентрат",
+          "item": "minecraft:raw_iron",
+          "count": 8,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить короткую и полную схемы (0/10)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отнести образцы Ирине на анализ (0/2)",
+          "icon": "minecraft:item_frame"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить акт о качестве у Аглаи",
+          "icon": "minecraft:book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a2_q31_one_enterprise",
+      "title": "Единое предприятие",
+      "subtitle": "One Enterprise",
+      "icon": "minecraft:redstone",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Соедините шахту и переработку в одну работающую линию. Рассчитайте мощность, свяжите добычу, подъём, транспорт, дробление, сортировку и промывку так, чтобы руда шла от забоя до концентрата без ваших рук.",
+        "",
+        "(ПП: игровые цели восстановлены по описанию квеста.)",
+        "",
+        "Квест CH02_ACT02_Q031. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q30_ore_concentrate"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить у Аглаи задание на единую линию",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Рассчитать потребную мощность сети",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Добавить источники вращения",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Связать добычу и подъём",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Связать транспорт и дробление",
+          "icon": "minecraft:comparator"
+        },
+        {
+          "type": "checkmark",
+          "title": "Связать сортировку и промывку",
+          "icon": "minecraft:comparator"
+        },
+        {
+          "type": "checkmark",
+          "title": "Организовать склады и отвал",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Запустить линию без ручного труда",
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пропустить контрольную партию руды (0/64)",
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать работающую линию Аглае",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 204
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a2_q32_wealth_deep",
+      "title": "Богатство недр",
+      "subtitle": "Wealth of the Deep",
+      "icon": "minecraft:raw_copper",
+      "x": 12.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Варден приехал в Горную Падь. Проведите его и Аглаю по всему предприятию и изготовьте контрольную партию: 128 железного и 64 медного концентрата - концентрат ещё не металл, что дальше расскажет Варден.",
+        "",
+        "(ПП: игровые цели восстановлены по описанию квеста.)",
+        "",
+        "Квест CH02_ACT02_Q032. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q31_one_enterprise"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Встретить Вардена в Горной Пади",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Провести экскурсию по предприятию (0/8)",
+          "icon": "minecraft:item_frame"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить железный концентрат",
+          "item": "minecraft:raw_iron",
+          "count": 128,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить медный концентрат",
+          "item": "minecraft:raw_copper",
+          "count": 64,
+          "consume": false,
+          "icon": "minecraft:raw_copper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать контрольную партию Вардену",
+          "icon": "minecraft:item_frame"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать Вардена о дальнейшем пути",
+          "icon": "minecraft:player_head"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 328
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,802 @@
+{
+  "id": "ch2_a1_p1",
+  "group": "Глава II. Эпоха машин",
+  "title": "Акт I. Основы ремесла — часть 1",
+  "icon": "minecraft:crafting_table",
+  "order": 500,
+  "quests": [
+    {
+      "id": "euphoria:ch2_a1_q01_new_beginning",
+      "title": "Новое начало",
+      "subtitle": "A New Beginning",
+      "icon": "minecraft:crafting_table",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Экспедиция главы I разошлась, и Варден ушёл вперёд к мельнице Тихого Брода. Чинить её нечем: в деревне не осталось ни железных деталей, ни людей, умеющих их делать.",
+        "",
+        "Варден ждёт у дороги, чтобы показать игроку, кто и что умеет, и получить у старосты Гордея разрешение на участок под будущую мастерскую.",
+        "",
+        "Квест CH02_ACT01_Q001. Глава II «Эпоха машин», Акт I «Основы ремесла»."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти Вардена у дороги в Тихий Брод",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Варденом",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пройти в Тихий Брод вместе с Варденом",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Узнать о состоянии мастерских деревни",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть рабочие места жителей (0/3)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Познакомиться со старостой Гордеем",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить разрешение на участок под мастерскую",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вернуться к Вардену в чертёжную",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить план развития мастерской",
+          "icon": "minecraft:book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 164
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a1_q02_carpenter_s_craft",
+      "title": "Искусство плотника",
+      "subtitle": "The Carpenter's Craft",
+      "icon": "minecraft:oak_planks",
+      "x": 2.0,
+      "y": -1.0,
+      "description": [
+        "Любой механизм начинается с правильного дерева. Плотник Тимофей научит распиливать бревно на брус и ровную доску и сделать пилу, которая режет, а не рвёт.",
+        "",
+        "Отходы не выбрасывают: опилки, кора и обрезки ещё пригодятся.",
+        "",
+        "Квест CH02_ACT01_Q002. Глава II «Эпоха машин», Акт I «Основы ремесла»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a1_q01_new_beginning"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти плотника Тимофея",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть плотницкий двор (0/3)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Посмотреть урок распила у козел Тимофея",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изучить чертёж ручной пилы",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изучить чертёж плотницкого верстака",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "item",
+          "title": "Заготовить очищенные брёвна",
+          "item": "minecraft:raw_iron",
+          "count": 12,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить ручную пилу",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить рубанок",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить разметочный инструмент",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Установить распиловочные козлы",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Распилить брёвна на брус на своих козлах (0/12)",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Установить плотницкий верстак",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить обработанные доски",
+          "item": "minecraft:oak_planks",
+          "count": 12,
+          "consume": false,
+          "icon": "minecraft:oak_planks"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить деревянные заготовки",
+          "item": "minecraft:raw_iron",
+          "count": 4,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить круглые заготовки",
+          "item": "minecraft:raw_iron",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отнести работу Тимофею",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 48
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a1_q03_stone_tool",
+      "title": "Камень и инструмент",
+      "subtitle": "Stone and Tool",
+      "icon": "minecraft:chiseled_stone_bricks",
+      "x": 2.0,
+      "y": 1.0,
+      "description": [
+        "Горн, наковальню и будущий станок ставят на камень. Каменщица Агния научит отличать гранит от андезита, слышать трещину в камне и тесать из него то, что держит вес.",
+        "",
+        "Камень тешут инструментом, а не складывают в верстаке.",
+        "",
+        "Квест CH02_ACT01_Q003. Глава II «Эпоха машин», Акт I «Основы ремесла»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a1_q01_new_beginning"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти каменщицу Агнию",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть каменоломню (0/3)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изучить образцы пород (0/4)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изучить чертёж молотка",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изучить чертёж зубила",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить молоток",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить зубило",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "item",
+          "title": "Добыть камень и гранит",
+          "item": "minecraft:granite",
+          "count": 28,
+          "consume": false,
+          "icon": "minecraft:granite"
+        },
+        {
+          "type": "checkmark",
+          "title": "Установить камнерезное место",
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить обработанный камень",
+          "item": "minecraft:raw_iron",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить обработанный гранит",
+          "item": "minecraft:granite",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:granite"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить каменные плиты и гранитную плиту",
+          "item": "minecraft:granite",
+          "count": 8,
+          "consume": false,
+          "icon": "minecraft:granite"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить каменные основания",
+          "item": "minecraft:stone_bricks",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Растолочь андезит в порошок (0/4)",
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сложить материалы для мастерской в своё хранилище",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать работу Агнии",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 52
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a1_q04_first_workshop",
+      "title": "Первая мастерская",
+      "subtitle": "The First Workshop",
+      "icon": "minecraft:crafting_table",
+      "x": 4.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Верстак, камнерезное место и основания стоят по чужим дворам. Варден даёт план мастерской: крыша над станками, свет, место под горн, рабочие столы и склад.",
+        "",
+        "Как будут выглядеть стены, игрок решает сам; важно, чтобы всё работало под одной крышей.",
+        "",
+        "Квест CH02_ACT01_Q004. Глава II «Эпоха машин», Акт I «Основы ремесла»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a1_q02_carpenter_s_craft",
+        "euphoria:ch2_a1_q03_stone_tool"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить план мастерской у Вардена",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вбить межевой колышек на выбранном месте",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить на участке каменные основания (0/2)",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить брус и обработанные доски для постройки",
+          "item": "minecraft:oak_planks",
+          "count": 8,
+          "consume": false,
+          "icon": "minecraft:oak_planks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить ремесленный стол",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Установить плотницкий верстак в мастерской",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Установить камнерезное место в мастерской",
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Установить ремесленный стол в мастерской",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подготовить места хранения (0/2)",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить ручное сверло",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить напильник",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить мастерскую (правый клик по колышку)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать мастерскую Вардену",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 176
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a1_q05_meeting_smith",
+      "title": "Знакомство с кузнецом",
+      "subtitle": "Meeting the Smith",
+      "icon": "minecraft:furnace",
+      "x": 6.0,
+      "y": 0.0,
+      "description": [
+        "Остап согласился показать, как работает кузня, не больше. Свой горн, своя наковальня и своё железо — забота игрока.",
+        "",
+        "Железа в деревне мало: лом придётся собрать у старой переправы и переплавить в заготовки, а первую полосу выковать в рабочем цвете.",
+        "",
+        "Квест CH02_ACT01_Q005. Глава II «Эпоха машин», Акт I «Основы ремесла»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a1_q04_first_workshop"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть кузню Остапа (0/3)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Посмотреть, как работает кузнец",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "item",
+          "title": "Собрать железный лом у старой переправы",
+          "item": "minecraft:raw_iron",
+          "count": 12,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отлить железные заготовки в горне Остапа (0/2)",
+          "icon": "minecraft:furnace"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить горн",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить горн на каменное основание в мастерской",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить кузнечную колоду",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить кузнечную колоду рядом с горном",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить деревянные клещи",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить каменный кузнечный молот",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разжечь горн",
+          "icon": "minecraft:furnace"
+        },
+        {
+          "type": "checkmark",
+          "title": "Нагреть заготовку до рабочего цвета",
+          "icon": "minecraft:furnace"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выковать железную полосу",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать полосу Остапу",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 60
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a1_q06_small_parts",
+      "title": "Маленькие детали",
+      "subtitle": "Small Parts",
+      "icon": "minecraft:tripwire_hook",
+      "x": 8.0,
+      "y": 0.0,
+      "description": [
+        "Любая машина держится на мелочи: колесо мельницы сползло с вала из-за сгнивших скоб. Остап покажет, как из одной полосы получить десяток одинаковых деталей.",
+        "",
+        "Для серийной мелочи нужен отдельный стол обработки, и все детали должны выйти одинаковыми.",
+        "",
+        "Квест CH02_ACT01_Q006. Глава II «Эпоха машин», Акт I «Основы ремесла»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a1_q05_meeting_smith"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить чертёж крепежа у Остапа",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить стол обработки",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Установить стол обработки в мастерской",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отлить железные заготовки в своём горне (0/2)",
+          "icon": "minecraft:furnace"
+        },
+        {
+          "type": "item",
+          "title": "Выковать железные полосы",
+          "item": "minecraft:raw_iron",
+          "count": 4,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "item",
+          "title": "Выковать железные прутки",
+          "item": "minecraft:raw_iron",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить гвозди",
+          "item": "minecraft:iron_nugget",
+          "count": 12,
+          "consume": false,
+          "icon": "minecraft:iron_nugget"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить заклёпки",
+          "item": "minecraft:iron_nugget",
+          "count": 12,
+          "consume": false,
+          "icon": "minecraft:iron_nugget"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить скобы",
+          "item": "minecraft:iron_nugget",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:iron_nugget"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить крепёжные пластины",
+          "item": "minecraft:iron_ingot",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:iron_ingot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать комплект креплений",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Передать образцы Остапу",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 64
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a1_q07_andesite_alloy",
+      "title": "Андезитовый сплав",
+      "subtitle": "Andesite Alloy",
+      "icon": "minecraft:andesite",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Железа на все шестерни не хватит. Варден знает рецепт андезитового сплава — тёртый андезит, связанный глиной и железом, обожжённый и прокованный, — а Остап покажет огонь.",
+        "",
+        "Из камня и горсти железа выходит материал крепче дуба и дешевле железа; перегреешь — получишь гравий.",
+        "",
+        "Квест CH02_ACT01_Q007. Глава II «Эпоха машин», Акт I «Основы ремесла»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a1_q06_small_parts"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Варденом в чертёжной",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть образец сплава",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Узнать у Агнии о свойствах андезита",
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить чертёж андезитового сплава",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить каменную ступку",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Растереть андезит в порошок (0/12)",
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подготовить металлический компонент: самородки (0/6) или обрезки (0/12)",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подготовить минеральное сырьё (0/6)",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обжечь заготовки сплава в горне (0/6)",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проковать андезитовый сплав (0/6)",
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Передать образец Вардену на пробу",
+          "icon": "minecraft:item_frame"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать Вардена о применении сплава",
+          "icon": "minecraft:player_head"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 68
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a1_q08_axis_rotation",
+      "title": "Ось вращения",
+      "subtitle": "Axis of Rotation",
+      "icon": "minecraft:iron_ingot",
+      "x": 12.0,
+      "y": 0.0,
+      "description": [
+        "Лука год назад нарисовал металлический вал из двух половин на муфте, но металла не было. Теперь есть андезитовый сплав, и пора выковать запас валов для ворота, мельницы и будущих приводов.",
+        "",
+        "Валы собирают на отдельном сборочном месте ключом; главное — соосность, иначе вал бьёт опоры.",
+        "",
+        "Квест CH02_ACT01_Q008. Глава II «Эпоха машин», Акт I «Основы ремесла»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a1_q07_andesite_alloy"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти Луку у паромного ворота",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изучить чертёж механического вала",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выковать сборочный ключ",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить сборочное место",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Установить сборочное место в мастерской",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "item",
+          "title": "Выковать заготовки вала",
+          "item": "minecraft:iron_bars",
+          "count": 4,
+          "consume": false,
+          "icon": "minecraft:iron_bars"
+        },
+        {
+          "type": "item",
+          "title": "Выковать соединительные муфты",
+          "item": "minecraft:raw_iron",
+          "count": 4,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обточить валы на столе обработки (0/8)",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить простые втулки",
+          "item": "minecraft:iron_nugget",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:iron_nugget"
+        },
+        {
+          "type": "item",
+          "title": "Собрать опоры вращения",
+          "item": "minecraft:raw_iron",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить 4 вала в ряд на испытательном месте",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать валы Луке",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 72
+        }
+      ]
+    }
+  ]
+}

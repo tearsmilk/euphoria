@@ -1,0 +1,209 @@
+{
+  "id": "alx_a1_e7",
+  "group": "Сюжет. История Алексии. Акт I «Осколки прошлого»",
+  "title": "VII. Дом за гранью мира",
+  "icon": "minecraft:ender_eye",
+  "order": 2070,
+  "quests": [
+    {
+      "id": "euphoria:alx_act01_q061",
+      "title": "Название родного города",
+      "subtitle": "The Name of Home",
+      "icon": "minecraft:oak_hanging_sign",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Впервые Алексия вслух произносит название родного города. Это слово она хранила, сама того не зная.",
+        "",
+        "Квест ALX_ACT01_Q061. Необязательная ветка «История Алексии».",
+        "Связь с другими этапами: ALX_ACT01_Q060."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q060"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Услышать название города от Алексии",
+          "icon": "minecraft:oak_hanging_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить воспоминание, связанное с именем города",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать название в дневник",
+          "icon": "minecraft:written_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 324
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q062",
+      "title": "Путь, которого нет",
+      "subtitle": "The Path That Isn't",
+      "icon": "minecraft:barrier",
+      "x": 2.0,
+      "y": 0.0,
+      "description": [
+        "Путь в Нифльхейм нельзя пройти обычным способом. Становится ясно, что без магического перехода не обойтись.",
+        "",
+        "Квест ALX_ACT01_Q062. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q061"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Убедиться, что обычного пути нет",
+          "icon": "minecraft:barrier"
+        },
+        {
+          "type": "checkmark",
+          "title": "Узнать у Нема Аруна об условиях перехода",
+          "icon": "minecraft:ender_eye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать, что нужно для пути",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 328
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q063",
+      "title": "Подтверждение прошлого",
+      "subtitle": "Confirming the Past",
+      "icon": "minecraft:written_book",
+      "x": 4.0,
+      "y": 0.0,
+      "description": [
+        "Собранные находки, воспоминания и слова Нема Аруна складываются в одно: прошлое Алексии подтверждено.",
+        "",
+        "Квест ALX_ACT01_Q063. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q062"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Свести все доказательства вместе",
+          "icon": "minecraft:written_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подтвердить историю вместе с Алексией",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить, что готово к путешествию",
+          "icon": "minecraft:filled_map"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 332
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q064",
+      "title": "Страх возвращения",
+      "subtitle": "Fear of Return",
+      "icon": "minecraft:soul_lantern",
+      "x": 6.0,
+      "y": 0.0,
+      "description": [
+        "Чем ближе возможность вернуться, тем сильнее страх Алексии перед тем, что она найдёт дома.",
+        "",
+        "Квест ALX_ACT01_Q064. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q063"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Алексией о страхе возвращения",
+          "icon": "minecraft:soul_lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поддержать её перед решением",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать её чувства",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 336
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q065",
+      "title": "Осколки прошлого",
+      "subtitle": "Fragments of the Past",
+      "icon": "minecraft:amethyst_cluster",
+      "x": 8.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Акт I завершается: прошлое собрано из осколков, но возвращение домой Алексия осознанно откладывает. Она пока не готова идти в Нифльхейм - это задел Акта II.",
+        "",
+        "Квест ALX_ACT01_Q065. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q064"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать осколки прошлого воедино",
+          "icon": "minecraft:amethyst_cluster"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать решение Алексии подождать",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Завершить дневник первого акта",
+          "icon": "minecraft:written_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 590
+        }
+      ]
+    }
+  ]
+}
