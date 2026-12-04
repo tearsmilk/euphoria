@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "euphoria:starter_village",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "distance": 4,
+    "spread": 2,
+    "count": 1,
+    "preferred_biomes": "#euphoria:has_starter_village"
+  }
+}
