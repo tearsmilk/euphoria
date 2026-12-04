@@ -1,0 +1,34 @@
+{
+  "minecraft": "1.21.11",
+  "loader": "fabric",
+  "mods": [
+    {
+      "id": "create",
+      "name": "Create Fly",
+      "purpose": "Механика Create (порт Create 6.0.9 на Fabric 1.21.11)",
+      "modrinth": "https://modrinth.com/mod/create-fly",
+      "source": "https://github.com/ZurrTum/Create-Fly",
+      "project_id": "dKvj0eNn",
+      "version_id": "fn0H9rSj",
+      "version": "1.21.11-6.0.9-5",
+      "side": "both",
+      "files": {
+        "client": {
+          "file": "create-fly-1.21.11-6.0.9-5.jar",
+          "url": "https://cdn.modrinth.com/data/dKvj0eNn/versions/fn0H9rSj/create-fly-1.21.11-6.0.9-5.jar",
+          "sha512": "c6cea5fa765ed8901cbb1ea83d9f58ffcdf99ff70e0912bbfb6ef3cca7c253b4257cbca6e0fc9bcf123a003ea3ea8f9a3654326bc1e243bbcb34a9af47fcc92b"
+        },
+        "server": {
+          "file": "create-fly-1.21.11-6.0.9-5-server.jar",
+          "url": "https://cdn.modrinth.com/data/dKvj0eNn/versions/fn0H9rSj/create-fly-1.21.11-6.0.9-5-server.jar",
+          "sha512": "88fcde379269577b270823fe7bc8da75cc4cb46919c30de73cb00319706afb4d79b3de1158e67a44a264570c1cab310f978e08306079cde0ca6bd94f3a21f1b5"
+        }
+      },
+      "notes": [
+        "Версия закреплена: ветка 1.21.11 у автора больше не обновляется.",
+        "Пакет кода com.zurrtum.create, аддоны к оригинальному Create (com.simibubi.create) несовместимы и портируются нами.",
+        "В систему целостности suite/ не входит: она только для кастомных модов Euphoria."
+      ]
+    }
+  ]
+}
