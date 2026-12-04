@@ -52,6 +52,10 @@ public class QuestBookScreen extends Screen {
     private static final int STATUS_H = 12;
     private static final int MARGIN = 6;
     private static final int FRAME = 5;
+    /** Отступ перед заголовком новой группы глав. */
+    private static final int GROUP_GAP = 6;
+    /** Высота строки-заголовка группы. */
+    private static final int GROUP_H = 13;
 
     // ------------------------------------------------------------------ состояние
 
@@ -60,9 +64,13 @@ public class QuestBookScreen extends Screen {
     private double panY;
     private float zoom = 1.0F;
     private int listScroll;
+    private int listMaxScroll;
+    /** Свёрнутые группы глав (по тексту группы). */
+    private final java.util.Set<String> collapsedGroups = new java.util.HashSet<>();
 
     private QuestBook.Quest openQuest;
     private int detailScroll;
+    private int detailMaxScroll;
 
     /** Координаты мыши в виртуальном масштабе книги. */
     private double mouseX;
@@ -573,14 +581,40 @@ public class QuestBookScreen extends Screen {
         context.enableScissor(x0, listTop, x0 + w, listBottom);
         int y = listTop + 2 - this.listScroll;
         String group = null;
+        boolean groupCollapsed = false;
+        boolean placed = false;
         PlayerProgress p = EuphoriaRealmClient.progress;
         boolean interactive = this.menu == null && this.openQuest == null;
         for (QuestBook.Chapter chapter : EuphoriaRealmClient.book.chapters) {
-            if (!chapter.group.isEmpty() && !chapter.group.equals(group)) {
+            boolean hasGroup = !chapter.group.isEmpty();
+            if (hasGroup && !chapter.group.equals(group)) {
                 group = chapter.group;
+                if (placed) {
+                    y += GROUP_GAP;
+                }
+                groupCollapsed = this.collapsedGroups.contains(group);
+                boolean overHdr = interactive && mx >= x0 && mx < x0 + w
+                        && my >= Math.max(y, listTop) && my < listBottom && my < y + GROUP_H;
+                String caret = groupCollapsed ? "▸ " : "▾ ";
                 context.drawText(this.textRenderer,
-                        this.textRenderer.trimToWidth(group, w - 8), x0 + 4, y + 4, TEXT_MUTED, false);
-                y += 13;
+                        caret + this.textRenderer.trimToWidth(group, w - 16), x0 + 4, y + 4,
+                        overHdr ? TEXT : TEXT_MUTED, false);
+                if (interactive) {
+                    int hy = Math.max(y, listTop);
+                    int hh = Math.min(y + GROUP_H, listBottom) - hy;
+                    if (hh > 0) {
+                        final String g = group;
+                        this.hits.add(new Hit(x0, hy, w, hh, () -> {
+                            click();
+                            toggleGroup(g);
+                        }));
+                    }
+                }
+                y += GROUP_H;
+                placed = true;
+            }
+            if (hasGroup && groupCollapsed) {
+                continue;
             }
             boolean selected = chapter.id.equals(this.chapterId);
             boolean over = interactive && mx >= x0 && mx < x0 + w && my >= listTop && my < listBottom
@@ -618,6 +652,7 @@ public class QuestBookScreen extends Screen {
                 }
             }
             y += ROW;
+            placed = true;
         }
 
         if (this.editMode) {
@@ -638,8 +673,14 @@ public class QuestBookScreen extends Screen {
         context.disableScissor();
 
         int contentH = y + this.listScroll - listTop;
-        int maxScroll = Math.max(0, contentH - (listBottom - listTop));
-        this.listScroll = Math.max(0, Math.min(this.listScroll, maxScroll));
+        this.listMaxScroll = Math.max(0, contentH - (listBottom - listTop));
+        this.listScroll = Math.max(0, Math.min(this.listScroll, this.listMaxScroll));
+    }
+
+    private void toggleGroup(String group) {
+        if (!this.collapsedGroups.remove(group)) {
+            this.collapsedGroups.add(group);
+        }
     }
 
     private QuestBook.Chapter chapterAt(double mx, double my) {
@@ -650,15 +691,27 @@ public class QuestBookScreen extends Screen {
         }
         int y = listTop() + 2 - this.listScroll;
         String group = null;
+        boolean groupCollapsed = false;
+        boolean placed = false;
         for (QuestBook.Chapter chapter : EuphoriaRealmClient.book.chapters) {
-            if (!chapter.group.isEmpty() && !chapter.group.equals(group)) {
+            boolean hasGroup = !chapter.group.isEmpty();
+            if (hasGroup && !chapter.group.equals(group)) {
                 group = chapter.group;
-                y += 13;
+                if (placed) {
+                    y += GROUP_GAP;
+                }
+                groupCollapsed = this.collapsedGroups.contains(group);
+                y += GROUP_H;
+                placed = true;
+            }
+            if (hasGroup && groupCollapsed) {
+                continue;
             }
             if (my >= y && my < y + ROW) {
                 return chapter;
             }
             y += ROW;
+            placed = true;
         }
         return null;
     }
@@ -1101,6 +1154,7 @@ public class QuestBookScreen extends Screen {
 
         int contentH = cyBody + this.detailScroll - bodyTop;
         int maxScroll = Math.max(0, contentH - (bodyBottom - bodyTop));
+        this.detailMaxScroll = maxScroll;
         this.detailScroll = Math.max(0, Math.min(this.detailScroll, maxScroll));
         if (maxScroll > 0) {
             int trackH = bodyBottom - bodyTop;
@@ -1329,11 +1383,13 @@ public class QuestBookScreen extends Screen {
             return true;
         }
         if (this.openQuest != null) {
-            this.detailScroll = Math.max(0, this.detailScroll - (int) Math.round(verticalAmount * 12));
+            int next = this.detailScroll - (int) Math.round(verticalAmount * 12);
+            this.detailScroll = Math.max(0, Math.min(next, this.detailMaxScroll));
             return true;
         }
         if (mx < canvasX0()) {
-            this.listScroll = Math.max(0, this.listScroll - (int) Math.round(verticalAmount * ROW));
+            int next = this.listScroll - (int) Math.round(verticalAmount * ROW);
+            this.listScroll = Math.max(0, Math.min(next, this.listMaxScroll));
             return true;
         }
         float old = this.zoom;
