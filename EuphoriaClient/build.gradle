@@ -10,6 +10,12 @@ base {
     archivesName = project.archives_base_name
 }
 
+// Jar без версии в имени: euphoriaclient.jar вместо euphoriaclient-0.1.0.jar
+// (версия мода остаётся в fabric.mod.json через processResources).
+tasks.withType(AbstractArchiveTask).configureEach {
+    archiveVersion = ''
+}
+
 repositories {
     // Loom добавляет нужные репозитории Fabric автоматически.
 }
