@@ -37,6 +37,19 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
 
     private boolean playMenuOpen = false;
 
+    // Кнопки-картинки главного меню (assets/euphoriaclient/textures/gui/buttons/).
+    private static final int BTN_W = 1956;
+    private static final int BTN_H = 638;
+    private static final float BUTTON_ASPECT = (float) BTN_H / BTN_W;
+    private static final Identifier BTN_PLAY =
+            Identifier.of(EuphoriaClient.MOD_ID, "textures/gui/buttons/button_play.png");
+    private static final Identifier BTN_MULTIPLAYER =
+            Identifier.of(EuphoriaClient.MOD_ID, "textures/gui/buttons/button_multiplayer.png");
+    private static final Identifier BTN_SETTINGS =
+            Identifier.of(EuphoriaClient.MOD_ID, "textures/gui/buttons/button_settings.png");
+    private static final Identifier BTN_QUIT =
+            Identifier.of(EuphoriaClient.MOD_ID, "textures/gui/buttons/button_quit.png");
+
     public EuphoriaTitleScreen() {
         super(Text.translatable("menu.euphoriaclient.title"));
     }
@@ -52,24 +65,33 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
 
     private void initMainMenu() {
         MainLayout l = mainLayout();
+        int step = l.buttonH + l.gap;
 
-        this.addDrawableChild(new EuphoriaButton(l.left, l.buttonsTop, l.buttonW, l.buttonH,
-                Text.literal("Начать"), l.textScale, b -> {
+        // Кнопки-картинки сверху вниз: Начать играть, Сетевая игра, Настройки, Выйти.
+        this.addDrawableChild(new EuphoriaImageButton(l.left, l.buttonsTop, l.buttonW, l.buttonH,
+                BTN_PLAY, BTN_W, BTN_H, Text.literal("Начать играть"), () -> {
                     this.playMenuOpen = true;
                     this.clearAndInit();
                 }));
 
-        this.addDrawableChild(new EuphoriaButton(l.left, l.buttonsTop + (l.buttonH + l.gap), l.buttonW, l.buttonH,
-                Text.literal("Сетевая игра"), l.textScale, b -> {
+        this.addDrawableChild(new EuphoriaImageButton(l.left, l.buttonsTop + step, l.buttonW, l.buttonH,
+                BTN_MULTIPLAYER, BTN_W, BTN_H, Text.literal("Сетевая игра"), () -> {
                     if (this.client != null) {
                         this.client.setScreen(new MultiplayerScreen(this));
                     }
                 }));
 
-        this.addDrawableChild(new EuphoriaButton(l.left, l.buttonsTop + (l.buttonH + l.gap) * 2, l.buttonW, l.buttonH,
-                Text.translatable("menu.options"), l.textScale, b -> {
+        this.addDrawableChild(new EuphoriaImageButton(l.left, l.buttonsTop + step * 2, l.buttonW, l.buttonH,
+                BTN_SETTINGS, BTN_W, BTN_H, Text.literal("Настройки"), () -> {
                     if (this.client != null) {
                         this.client.setScreen(new OptionsScreen(this, this.client.options));
+                    }
+                }));
+
+        this.addDrawableChild(new EuphoriaImageButton(l.left, l.buttonsTop + step * 3, l.buttonW, l.buttonH,
+                BTN_QUIT, BTN_W, BTN_H, Text.literal("Выйти из игры"), () -> {
+                    if (this.client != null) {
+                        this.client.scheduleStop();
                     }
                 }));
 
@@ -105,11 +127,18 @@ public class EuphoriaTitleScreen extends Screen implements EuphoriaScreenMarker 
         l.versionH = Math.round(l.logoH * 0.55F);
         l.versionW = Math.round(l.versionH * (float) VERSION_WIDTH / VERSION_HEIGHT);
         l.versionTop = l.logoTop + l.logoH - Math.round(l.versionH * 0.2F);
-        l.buttonW = Layout.width(this.width, compact ? 130 : 160);
-        l.buttonH = compact ? 22 : 26;
-        l.gap = compact ? 5 : 7;
-        l.textScale = compact ? 1.25F : 1.5F;
+        l.gap = compact ? 4 : 6;
+        l.textScale = 1.0F; // не используется для кнопок-картинок
         l.buttonsTop = l.versionTop + l.versionH + Math.max(8, this.height / 22);
+        // Четыре кнопки-картинки столбиком: ширина ограничена и экраном, и
+        // доступной высотой (сохраняем пропорции исходной картинки).
+        int maxW = Layout.width(this.width, compact ? 150 : 200);
+        int avail = this.height - l.buttonsTop - Layout.EDGE;
+        int slotH = Math.max(14, avail / 4);
+        int hByHeight = Math.max(10, slotH - l.gap);
+        int wByHeight = Math.round(hByHeight / BUTTON_ASPECT);
+        l.buttonW = Math.min(maxW, wByHeight);
+        l.buttonH = Math.max(1, Math.round(l.buttonW * BUTTON_ASPECT));
         return l;
     }
 
