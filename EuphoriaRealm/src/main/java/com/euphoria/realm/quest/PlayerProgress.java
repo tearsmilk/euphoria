@@ -10,6 +10,13 @@ import java.util.Set;
  */
 public final class PlayerProgress {
 
+    /**
+     * Режим тестирования: все квесты открыты сразу, зависимости не проверяются.
+     * Флаг общий для сервера и клиента, поэтому книга и сервер видят одно и то же.
+     * Перед релизом поставить false.
+     */
+    public static final boolean ALL_QUESTS_UNLOCKED = true;
+
     /** Прогресс задач: ключ "questId#номер задачи". */
     public Map<String, Integer> tasks = new HashMap<>();
     public Set<String> completed = new LinkedHashSet<>();
@@ -42,6 +49,9 @@ public final class PlayerProgress {
 
     /** Квест открыт, если выполнены все его зависимости. */
     public boolean isUnlocked(QuestBook.Quest quest) {
+        if (ALL_QUESTS_UNLOCKED) {
+            return true;
+        }
         for (String dep : quest.dependencies) {
             if (!this.completed.contains(dep)) {
                 return false;
