@@ -80,6 +80,9 @@
           "type": "xp",
           "amount": 50
         }
+      ],
+      "dependencies": [
+        "euphoria:ch1_p4_q40_deep_signal"
       ]
     },
     {

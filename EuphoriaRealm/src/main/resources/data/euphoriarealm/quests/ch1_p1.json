@@ -63,7 +63,8 @@
           "item": "minecraft:cooked_cod",
           "count": 2
         }
-      ]
+      ],
+      "dependencies": []
     },
     {
       "id": "euphoria:ch1_p1_q02_road_to_ford",
