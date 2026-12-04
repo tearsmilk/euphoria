@@ -247,6 +247,9 @@
           "item": "minecraft:glow_berries",
           "count": 3
         }
+      ],
+      "dependencies": [
+        "euphoria:ch1_p6_q60_four_directions"
       ]
     },
     {
@@ -418,6 +421,9 @@
           "type": "xp",
           "amount": 140
         }
+      ],
+      "dependencies": [
+        "euphoria:ch1_p6_q60_four_directions"
       ]
     },
     {
@@ -592,6 +598,9 @@
           "item": "minecraft:spyglass",
           "count": 1
         }
+      ],
+      "dependencies": [
+        "euphoria:ch1_p6_q60_four_directions"
       ]
     },
     {
