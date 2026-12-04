@@ -1,0 +1,396 @@
+{
+  "id": "ch2_a2_side1",
+  "group": "Глава II. Эпоха машин",
+  "title": "Акт II. Горное дело — побочные I",
+  "icon": "minecraft:amethyst_shard",
+  "order": 560,
+  "quests": [
+    {
+      "id": "euphoria:ch2_a2_s10_mineral_collector",
+      "title": "Коллекционер минералов",
+      "subtitle": "The Mineral Collector",
+      "icon": "minecraft:bookshelf",
+      "x": 0.0,
+      "y": -4.0,
+      "description": [
+        "Ирина Лемешева восстанавливает эталонную коллекцию пород и минералов округа. Соберите 16 разных образцов геологическим молотком, изготовьте каталожный шкаф и карточки и определите класс каждого образца.",
+        "",
+        "Квест CH02_ACT02_S010. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q17_language_stone"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Ириной",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить каталожный шкаф",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить карточки",
+          "item": "minecraft:paper",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "item",
+          "title": "Собрать образцы молотком",
+          "item": "minecraft:iron_axe",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:iron_axe"
+        },
+        {
+          "type": "checkmark",
+          "title": "Определить класс образцов (0/16)",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Исправить карточки",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Установить шкаф с коллекцией",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать каталог Ирине",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a2_s11_abandoned_adit",
+      "title": "Заброшенная штольня",
+      "subtitle": "The Abandoned Adit",
+      "icon": "minecraft:lantern",
+      "x": 0.0,
+      "y": -2.0,
+      "description": [
+        "Прохор и Савелий хотят вернуть архив старой штольни, закрытой после обвала. Получите разрешение Ирины, подготовьте крепь и свет, вскройте устье и пройдите до нарядной камеры - кровля ненадёжна.",
+        "",
+        "Квест CH02_ACT02_S011. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q20_first_mine"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Прохором у штольни",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить опись у Савелия",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить разрешение Ирины",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить стойки крепи",
+          "item": "minecraft:oak_log",
+          "count": 6,
+          "consume": false,
+          "icon": "minecraft:oak_log"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить освещение",
+          "item": "minecraft:lantern",
+          "count": 8,
+          "consume": false,
+          "icon": "minecraft:lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Снять забивку устья (0/6)",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Укрепить кровлю (0/2)",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разобрать завал (0/6)",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти записи прежних горняков (0/3)",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Восстановить план горизонта с Савелием",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Прохором",
+          "icon": "minecraft:player_head"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 124
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a2_s12_safety_underground",
+      "title": "Подземная безопасность",
+      "subtitle": "Safety Underground",
+      "icon": "minecraft:oak_log",
+      "x": 0.0,
+      "y": 0.0,
+      "description": [
+        "В угольной дудке Прохора после дождей повреждена крепь. Найдите три опасных участка и устраните каждую причину, восстановите освещение и запасной выход и пройдите с Прохором проверку.",
+        "",
+        "Квест CH02_ACT02_S012. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q20_first_mine"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Прохором",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить стойки крепи",
+          "item": "minecraft:oak_log",
+          "count": 6,
+          "consume": false,
+          "icon": "minecraft:oak_log"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить тёсаный камень",
+          "item": "minecraft:stone_bricks",
+          "count": 4,
+          "consume": false,
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить освещение",
+          "item": "minecraft:lantern",
+          "count": 6,
+          "consume": false,
+          "icon": "minecraft:lantern"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить лестницы",
+          "item": "minecraft:ladder",
+          "count": 6,
+          "consume": false,
+          "icon": "minecraft:ladder"
+        },
+        {
+          "type": "checkmark",
+          "title": "Спуститься в дудку",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Простучать кровлю (0/3)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заменить треснувшие стойки (0/2)",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Укрепить трещину и осыпь (0/2)",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подвести каменную подошву (0/4)",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отвести воду",
+          "icon": "minecraft:water_bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Освободить запасной выход (0/3)",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пройти проверку с Прохором",
+          "icon": "minecraft:compass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 128
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a2_s13_broken_hoist",
+      "title": "Сломанный подъёмник",
+      "subtitle": "The Broken Hoist",
+      "icon": "minecraft:chain",
+      "x": 0.0,
+      "y": 2.0,
+      "description": [
+        "Посёлковый грузовой подъёмник сломан: у каната лопнула прядь. Осмотрите узлы ключом, определите настоящую неисправность, изготовьте замену и проведите испытания с грузом и тормозом.",
+        "",
+        "(ПП: игровые цели восстановлены по описанию квеста.)",
+        "",
+        "Квест CH02_ACT02_S013. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q24_between_depth_surface"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Григорием о подъёмнике",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть узлы подъёмника ключом (0/4)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Определить настоящую неисправность",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить детали на замену",
+          "item": "minecraft:raw_iron",
+          "count": 3,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Установить новые детали",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Провести подъёмы с проверочным грузом (0/3)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить остановку тормозом",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать исправный подъёмник Григорию",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 132
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a2_s14_coal_dust",
+      "title": "Угольная пыль",
+      "subtitle": "Coal Dust",
+      "icon": "minecraft:coal",
+      "x": 0.0,
+      "y": 4.0,
+      "description": [
+        "Там, где идёт уголь, скапливается угольная пыль и становится опасной. Соберите пыль, найдите ей применение и наладьте защиту переработки.",
+        "",
+        "(ПП: английское название и игровые цели предположительны - описание квеста в документе отсутствует.)",
+        "",
+        "Квест CH02_ACT02_S014. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q27_crushing_force"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выслушать о проблеме угольной пыли",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть места скопления пыли (0/3)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "item",
+          "title": "Собрать угольную пыль",
+          "item": "minecraft:coal",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:coal"
+        },
+        {
+          "type": "item",
+          "title": "Переработать пыль в брикеты",
+          "item": "minecraft:charcoal",
+          "count": 4,
+          "consume": false,
+          "icon": "minecraft:charcoal"
+        },
+        {
+          "type": "checkmark",
+          "title": "Наладить защиту от пыли",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Доложить о результатах",
+          "icon": "minecraft:oak_sign"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 136
+        }
+      ]
+    }
+  ]
+}

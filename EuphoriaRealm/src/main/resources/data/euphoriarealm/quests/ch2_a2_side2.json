@@ -1,0 +1,334 @@
+{
+  "id": "ch2_a2_side2",
+  "group": "Глава II. Эпоха машин",
+  "title": "Акт II. Горное дело — побочные II",
+  "icon": "minecraft:redstone",
+  "order": 570,
+  "quests": [
+    {
+      "id": "euphoria:ch2_a2_s15_second_life_stone",
+      "title": "Вторая жизнь камня",
+      "subtitle": "Second Life of Stone",
+      "icon": "minecraft:cobblestone",
+      "x": 0.0,
+      "y": -4.0,
+      "description": [
+        "Пустая порода - не мусор, а камень, который уже поднят наверх. Раздробите её, перемелите и найдите ей работу: дорога, закладка выработок, наполнитель для раствора.",
+        "",
+        "(ПП: игровые цели восстановлены по описанию квеста.)",
+        "",
+        "Квест CH02_ACT02_S015. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q28_separating_valuable"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выслушать задачу о пустой породе",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "item",
+          "title": "Раздробить пустую породу",
+          "item": "minecraft:cobblestone",
+          "count": 32,
+          "consume": false,
+          "icon": "minecraft:cobblestone"
+        },
+        {
+          "type": "item",
+          "title": "Перемолоть породу в наполнитель",
+          "item": "minecraft:iron_axe",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:iron_axe"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отсыпать дорогу из щебня",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить выработку породой",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать наполнитель для раствора (0/8)",
+          "icon": "minecraft:item_frame"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать приход Евстафию",
+          "icon": "minecraft:item_frame"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать расчищенный отвал Аглае",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 140
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a2_s16_big_order",
+      "title": "Большой заказ",
+      "subtitle": "The Big Order",
+      "icon": "minecraft:chest",
+      "x": 0.0,
+      "y": -2.0,
+      "description": [
+        "Кузнечная артель заказала партию, какой Горная Падь не отгружала десять лет. Евстафий выдал ведомость: замерьте, сколько даёт каждый узел, найдите самый медленный и ускорьте его.",
+        "",
+        "(ПП: игровые цели восстановлены по описанию квеста.)",
+        "",
+        "Квест CH02_ACT02_S016. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q30_ore_concentrate"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить ведомость заказа у Евстафия",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Замерить выработку узлов линии (0/4)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти самый медленный узел",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Ускорить узкое место",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "item",
+          "title": "Изготовить партию заказа",
+          "item": "minecraft:raw_iron",
+          "count": 64,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "item",
+          "title": "Упаковать партию в ящики",
+          "item": "minecraft:chest",
+          "count": 4,
+          "consume": false,
+          "icon": "minecraft:chest"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать заказ в срок Евстафию",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 144
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a2_s17_mechanical_dead_end",
+      "title": "Механический тупик",
+      "subtitle": "Mechanical Dead End",
+      "icon": "minecraft:comparator",
+      "x": 0.0,
+      "y": 0.0,
+      "description": [
+        "Учебный стенд Аглаи стоит: сеть перегружена. Измерьте скорость и нагрузку, посчитайте, сколько берёт каждая машина, и перестройте передачу так, чтобы работали все машины и оставался запас.",
+        "",
+        "(ПП: игровые цели восстановлены по описанию квеста.)",
+        "",
+        "Квест CH02_ACT02_S017. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q22_birth_drill"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть заглохший учебный стенд",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Измерить скорость и нагрузку сети",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Рассчитать нагрузку машин (0/4)",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перестроить передачу",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Добавить запас мощности",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Запустить все машины стенда",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать работающий стенд Аглае",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 148
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a2_s18_underground_finds",
+      "title": "Подземные находки",
+      "subtitle": "Underground Finds",
+      "icon": "minecraft:amethyst_shard",
+      "x": 0.0,
+      "y": 2.0,
+      "description": [
+        "Бур Тихона вскрыл пещеру на Тихом склоне. Укрепите вход, осветите залы и помогите Ирине описать пещеру: редкие минералы, натёки и следы старой разведочной партии.",
+        "",
+        "(ПП: игровые цели восстановлены по описанию квеста.)",
+        "",
+        "Квест CH02_ACT02_S018. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q23_machine_underground"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть вскрытую буром пещеру",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Укрепить вход в пещеру (0/4)",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осветить залы пещеры (0/6)",
+          "icon": "minecraft:lantern"
+        },
+        {
+          "type": "item",
+          "title": "Собрать редкие минералы",
+          "item": "minecraft:raw_iron",
+          "count": 6,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть натёки",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти следы старой разведочной партии (0/3)",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Помочь Ирине описать пещеру",
+          "icon": "minecraft:oak_sign"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 152
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a2_s19_day_underground",
+      "title": "День под землёй",
+      "subtitle": "A Day Underground",
+      "icon": "minecraft:torch",
+      "x": 0.0,
+      "y": 4.0,
+      "description": [
+        "Алексия хочет провести один день под землёй - там, где камень никто не трогал. Прохор рассказал о Сухой щели: возьмите свет, верёвку и еду и спуститесь вместе.",
+        "",
+        "(ПП: игровые цели восстановлены по описанию квеста.)",
+        "",
+        "Квест CH02_ACT02_S019. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q20_first_mine"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выслушать просьбу Алексии",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Расспросить Прохора о Сухой щели",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Взять свет, верёвку и еду",
+          "icon": "minecraft:lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Спуститься в Сухую щель с Алексией",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть нетронутый камень (0/3)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отдохнуть под землёй с Алексией",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подняться на поверхность",
+          "icon": "minecraft:compass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 156
+        }
+      ]
+    }
+  ]
+}
