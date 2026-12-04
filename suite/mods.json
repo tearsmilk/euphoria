@@ -1,0 +1,19 @@
+{
+  "key": "ea2876176e4f09bf17120b61cd6041bf0c80bacc26ae9b41",
+  "mods": [
+    {
+      "id": "euphoriaclient",
+      "name": "EuphoriaClient",
+      "dir": "EuphoriaClient",
+      "package": "com.euphoria.client",
+      "side": "client"
+    },
+    {
+      "id": "euphoriarealm",
+      "name": "EuphoriaRealm",
+      "dir": "EuphoriaRealm",
+      "package": "com.euphoria.realm",
+      "side": "both"
+    }
+  ]
+}

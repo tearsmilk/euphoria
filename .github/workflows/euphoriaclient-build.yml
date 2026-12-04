@@ -7,10 +7,12 @@ on:
     paths:
       - 'EuphoriaClient/**'
       - '.github/workflows/euphoriaclient-build.yml'
+      - 'suite/**'
   pull_request:
     paths:
       - 'EuphoriaClient/**'
       - '.github/workflows/euphoriaclient-build.yml'
+      - 'suite/**'
 
 jobs:
   build:
