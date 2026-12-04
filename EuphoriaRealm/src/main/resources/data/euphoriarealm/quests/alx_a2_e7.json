@@ -1,0 +1,214 @@
+{
+  "id": "alx_a2_e7",
+  "group": "Сюжет. История Алексии. Акт II «Дорога домой»",
+  "title": "VII. Возвращение домой",
+  "icon": "minecraft:ender_eye",
+  "order": 2170,
+  "quests": [
+    {
+      "id": "euphoria:alx_act02_q126",
+      "title": "За знакомой дверью",
+      "subtitle": "Behind the Familiar Door",
+      "icon": "minecraft:oak_door",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Игрок и Алексия впервые входят в дом её родителей. Полноценная сцена возвращения: личные вещи, изображения, мебель, документы. Алексия узнаёт комнаты, дом можно свободно исследовать.",
+        "",
+        "Квест ALX_ACT02_Q126. Необязательная ветка «История Алексии».",
+        "Связь с другими этапами: ALX_ACT02_Q125."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q125"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Войти в родительский дом",
+          "icon": "minecraft:oak_door"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пройти с Алексией по знакомым комнатам",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Свободно осмотреть дом",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 624
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q127",
+      "title": "Комната, которая ждала",
+      "subtitle": "The Room That Waited",
+      "icon": "minecraft:purple_bed",
+      "x": 2.0,
+      "y": 0.0,
+      "description": [
+        "Игрок и Алексия заходят в её прежнюю комнату. Личные предметы, подарки и воспоминания; спокойная сцена, в которой Алексия осознаёт, что вернулась домой.",
+        "",
+        "Квест ALX_ACT02_Q127. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q126"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Войти в прежнюю комнату Алексии",
+          "icon": "minecraft:purple_bed"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть её личные вещи и подарки",
+          "icon": "minecraft:item_frame"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разделить с ней чувство возвращения",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 628
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q128",
+      "title": "Последнее послание",
+      "subtitle": "The Last Message",
+      "icon": "minecraft:written_book",
+      "x": 4.0,
+      "y": 0.0,
+      "description": [
+        "Игрок находит оставленное родителями письмо или магическую запись. Оно объясняет оставшиеся вопросы, и Алексия узнаёт историю старого магического кольца.",
+        "",
+        "Квест ALX_ACT02_Q128. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q127"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти последнее послание родителей",
+          "icon": "minecraft:written_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить магическое воспроизведение послания",
+          "icon": "minecraft:amethyst_cluster"
+        },
+        {
+          "type": "checkmark",
+          "title": "Узнать историю старого кольца",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 632
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q129",
+      "title": "Старое магическое кольцо",
+      "subtitle": "The Ancient Magic Ring",
+      "icon": "minecraft:gold_ingot",
+      "x": 6.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Игрок и Алексия находят старое магическое кольцо в обоснованном месте - семейной шкатулке или хранилище кабинета. Полноценная сцена получения: кто создал кольцо, кому оно принадлежало и почему Алексия передаёт его игроку. Носить его можно без знания магии.",
+        "",
+        "Квест ALX_ACT02_Q129. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q128"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти семейное хранилище с кольцом",
+          "icon": "minecraft:ender_chest"
+        },
+        {
+          "type": "item",
+          "title": "Получить старое магическое кольцо",
+          "item": "euphoria:ancient_magic_ring",
+          "count": 1,
+          "consume": false,
+          "icon": "euphoria:ancient_magic_ring"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать, почему Алексия отдаёт кольцо игроку",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 886
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q130",
+      "title": "Там, где наш дом",
+      "subtitle": "Where Our Home Is",
+      "icon": "minecraft:amethyst_cluster",
+      "x": 8.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Финал всей истории. Алексия принимает своё прошлое, но понимает, что её жизнь не обязана повторять прежнюю. Она сама решает продолжить путешествие с игроком; после прощаний Нем Арун возвращает их в Overworld. Сообщения: «История Алексии. Акт II - Дорога домой - завершён», «История Алексии - завершена», «Выполнено 130 из 130 сюжетных заданий».",
+        "",
+        "Квест ALX_ACT02_Q130. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q129"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выслушать итоговые размышления Алексии",
+          "icon": "minecraft:amethyst_cluster"
+        },
+        {
+          "type": "checkmark",
+          "title": "Увидеть её решение продолжить путь с игроком",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вернуться с Немом Аруном в Overworld",
+          "icon": "minecraft:ender_eye"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 890
+        }
+      ]
+    }
+  ]
+}

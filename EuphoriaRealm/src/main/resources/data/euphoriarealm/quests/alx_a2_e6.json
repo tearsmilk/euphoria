@@ -1,0 +1,410 @@
+{
+  "id": "alx_a2_e6",
+  "group": "Сюжет. История Алексии. Акт II «Дорога домой»",
+  "title": "VI. Наследие семьи",
+  "icon": "minecraft:chest",
+  "order": 2160,
+  "quests": [
+    {
+      "id": "euphoria:alx_act02_q116",
+      "title": "Семейный архив",
+      "subtitle": "The Family Archive",
+      "icon": "minecraft:chest",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Игрок получает доступ к закрытым семейным документам. Полноценная система поиска, изучения и сопоставления записей.",
+        "",
+        "Квест ALX_ACT02_Q116. Необязательная ветка «История Алексии».",
+        "Связь с другими этапами: ALX_ACT02_Q115."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q115"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Открыть доступ к семейному архиву",
+          "icon": "minecraft:chest"
+        },
+        {
+          "type": "item",
+          "title": "Собрать ключевые документы",
+          "item": "minecraft:paper",
+          "count": 4,
+          "consume": false,
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сопоставить записи между собой",
+          "icon": "minecraft:book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 584
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q117",
+      "title": "Работа родителей",
+      "subtitle": "The Parents' Work",
+      "icon": "minecraft:lectern",
+      "x": 2.0,
+      "y": 0.0,
+      "description": [
+        "Раскрывается профессиональная деятельность родителей и её значение для семьи и дальнейших событий. Родители - не всесильные маги.",
+        "",
+        "Квест ALX_ACT02_Q117. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q116"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Изучить труды родителей",
+          "icon": "minecraft:lectern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Понять значение их работы",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать роль их занятий",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 588
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q118",
+      "title": "Тайна исчезновения",
+      "subtitle": "The Mystery of the Vanishing",
+      "icon": "minecraft:written_book",
+      "x": 4.0,
+      "y": 0.0,
+      "description": [
+        "Игрок устанавливает основные обстоятельства исчезновения Алексии из Нифльхейма. Все выводы опираются на ранее найденные сведения.",
+        "",
+        "Квест ALX_ACT02_Q118. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q117"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Свести сведения об исчезновении",
+          "icon": "minecraft:written_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить выводы вместе с Алексией",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать установленные обстоятельства",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 592
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q119",
+      "title": "Последний день",
+      "subtitle": "The Last Day",
+      "icon": "minecraft:soul_lantern",
+      "x": 6.0,
+      "y": 0.0,
+      "description": [
+        "Большое интерактивное воспоминание о событиях прямо перед исчезновением Алексии. Информация раскрывается через саму сцену, не через монолог.",
+        "",
+        "Квест ALX_ACT02_Q119. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q118"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Войти в воспоминание о последнем дне",
+          "icon": "minecraft:soul_lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Прожить события перед исчезновением",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать пережитое",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 596
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q120",
+      "title": "Потерянная память",
+      "subtitle": "The Lost Memory",
+      "icon": "minecraft:amethyst_cluster",
+      "x": 8.0,
+      "y": 0.0,
+      "description": [
+        "Раскрывается основная причина потери памяти Алексии: почему часть воспоминаний уцелела и почему память начала возвращаться только рядом с игроком.",
+        "",
+        "Квест ALX_ACT02_Q120. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q119"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Узнать причину потери памяти",
+          "icon": "minecraft:amethyst_cluster"
+        },
+        {
+          "type": "checkmark",
+          "title": "Понять, почему память вернулась рядом с игроком",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать объяснение амнезии",
+          "icon": "minecraft:written_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 600
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q121",
+      "title": "Дорога в обычный мир",
+      "subtitle": "The Road to the Ordinary World",
+      "icon": "minecraft:ender_pearl",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Игрок узнаёт, как Алексия оказалась в Overworld, именно в том подземелье, где игрок нашёл её в первой главе. Без противоречий первоначальному сценарию.",
+        "",
+        "Квест ALX_ACT02_Q121. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q120"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Узнать, как Алексия попала в Overworld",
+          "icon": "minecraft:ender_pearl"
+        },
+        {
+          "type": "checkmark",
+          "title": "Связать путь с подземельем первой встречи",
+          "icon": "minecraft:torch"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать хронологию появления",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 604
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q122",
+      "title": "Судьба семьи",
+      "subtitle": "The Family's Fate",
+      "icon": "minecraft:soul_lantern",
+      "x": 12.0,
+      "y": 0.0,
+      "description": [
+        "Раскрывается достоверная информация о судьбе родителей. Решение обосновано и соответствует предыдущим материалам; трагедия не ради эффекта.",
+        "",
+        "Квест ALX_ACT02_Q122. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q121"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Узнать судьбу родителей",
+          "icon": "minecraft:soul_lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить это вместе с Алексией",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать подтверждённую судьбу семьи",
+          "icon": "minecraft:written_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 608
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q123",
+      "title": "То, что они оставили",
+      "subtitle": "What They Left Behind",
+      "icon": "minecraft:chest",
+      "x": 14.0,
+      "y": 0.0,
+      "description": [
+        "Игрок узнаёт о семейном наследии, оставленном в родительском доме. Допускается первое прямое упоминание старого магического кольца, но само кольцо не выдаётся.",
+        "",
+        "Квест ALX_ACT02_Q123. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q122"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Узнать о семейном наследии",
+          "icon": "minecraft:chest"
+        },
+        {
+          "type": "checkmark",
+          "title": "Впервые услышать о старом кольце",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать упоминание наследия",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 612
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q124",
+      "title": "Право вернуться",
+      "subtitle": "The Right to Return",
+      "icon": "minecraft:paper",
+      "x": 16.0,
+      "y": 0.0,
+      "description": [
+        "Игрок получает законный или обоснованный доступ к родительскому дому. Без бессмысленной бюрократической цепочки.",
+        "",
+        "Квест ALX_ACT02_Q124. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q123"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Обратиться к городскому управлению",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "item",
+          "title": "Получить право на вход в дом",
+          "item": "minecraft:paper",
+          "count": 1,
+          "consume": false,
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сообщить Алексии, что дом открыт",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 616
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q125",
+      "title": "Последняя улица",
+      "subtitle": "The Last Street",
+      "icon": "minecraft:dirt_path",
+      "x": 18.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Игрок и Алексия идут в семейный район. Алексия сама узнаёт дорогу. Атмосферная прогулка с постепенным возвращением воспоминаний. Заканчивается перед дверью дома.",
+        "",
+        "Квест ALX_ACT02_Q125. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q124"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Идти по семейному району",
+          "icon": "minecraft:dirt_path"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дать Алексии вести по памяти",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Остановиться перед дверью дома",
+          "icon": "minecraft:oak_door"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 870
+        }
+      ]
+    }
+  ]
+}
