@@ -1,0 +1,68 @@
+name: Euphoria release
+
+# Собирает все три мода и выкладывает их jar одним GitHub Release.
+# Моды связаны системой целостности (каждый требует остальных),
+# поэтому релизятся только вместе.
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Тег релиза (например v0.1.0)'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+
+      - name: Проверка системы целостности модов
+        run: python3 suite/patch.py --check
+
+      - name: Build EuphoriaRealm
+        working-directory: EuphoriaRealm
+        run: chmod +x gradlew && ./gradlew build --stacktrace --no-daemon
+
+      - name: Build EuphoriaEx
+        working-directory: EuphoriaEx
+        run: chmod +x gradlew && ./gradlew build --stacktrace --no-daemon
+
+      - name: Build EuphoriaClient
+        working-directory: EuphoriaClient
+        run: chmod +x gradlew && ./gradlew build --stacktrace --no-daemon
+
+      - name: Собрать jar-ы релиза
+        run: |
+          mkdir -p dist
+          for m in EuphoriaRealm EuphoriaEx EuphoriaClient; do
+            find "$m/build/libs" -maxdepth 1 -name '*.jar' ! -name '*-sources.jar' -exec cp {} dist/ \;
+          done
+          echo "Файлы релиза:"
+          ls -l dist
+          count=$(find dist -name '*.jar' | wc -l)
+          if [ "$count" -ne 3 ]; then
+            echo "Ожидалось 3 jar, найдено $count" >&2
+            exit 1
+          fi
+
+      - name: Создать GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.event.inputs.tag || github.ref_name }}
+          name: Euphoria ${{ github.event.inputs.tag || github.ref_name }}
+          generate_release_notes: true
+          files: dist/*.jar
