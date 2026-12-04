@@ -1,0 +1,778 @@
+{
+  "id": "ch1_p2",
+  "group": "Глава I. Пробуждение",
+  "title": "Акт II. Освоение земель",
+  "icon": "minecraft:filled_map",
+  "order": 20,
+  "quests": [
+    {
+      "id": "euphoria:ch1_p2_q11_road_onward",
+      "title": "Продолжение путешествия",
+      "subtitle": "The Road Onward",
+      "icon": "minecraft:writable_book",
+      "shape": "circle",
+      "size": 1.25,
+      "x": 0,
+      "y": 0,
+      "description": [
+        "Пора в путь. Илен написал письмо старой знакомой в Торжке, Сольвейг, что собирает карты и диковины. Если кто и знает про знак трёх дуг, то она. Нужно получить письмо и уйти за старый мост.",
+        "",
+        "После рассвета у моста стало ясно, что знак из трёх дуг ведёт за реку. Илен не спал всю ночь и решил, что в одиночку загадку не одолеть, а Торн хочет дать с собой зарисовку странной кладки, чтобы было с чем сравнивать.",
+        "",
+        "Награда по сюжету: письмо Илена и зарисовка кладки Торна (сюжетные предметы), еда на дорогу, достижение \"За мост\"."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Иленом у трактира",
+          "icon": "minecraft:candle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Забрать письмо для Сольвейг",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Торном и забрать зарисовку кладки",
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "(Необязательно) Осмотреть знак на мосту напоследок",
+          "icon": "minecraft:chiseled_stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Уйти за старый мост по тракту",
+          "icon": "minecraft:dirt_path"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 25
+        }
+      ],
+      "dependencies": [
+        "euphoria:ch1_p1_q10_first_dawn"
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p2_q12_road_between",
+      "title": "Дорога между поселениями",
+      "subtitle": "The Road Between",
+      "icon": "minecraft:minecart",
+      "x": 2,
+      "y": 0,
+      "dependencies": [
+        "euphoria:ch1_p2_q11_road_onward"
+      ],
+      "description": [
+        "По старому тракту два дня до Торжка. На полпути застрял обоз возницы Хравна. Если помочь, можно добраться до города вместе.",
+        "",
+        "Тракт зарос, столбы-указатели старые. У придорожного камня у обоза лопнуло колесо, лошади беспокоятся. Хравн и его люди не хотят чиниться именно здесь: говорят, у этого камня колёса ломаются чаще, чем где-либо.",
+        "",
+        "Награда по сюжету: немного монет от Хравна, достижение \"Попутчик\"."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Идти по тракту от моста, держась столбов-указателей",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти застрявший обоз",
+          "icon": "minecraft:chest_minecart"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с возницей Хравном",
+          "icon": "minecraft:lead"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отвести испуганных лошадей от камня или успокоить их",
+          "icon": "minecraft:saddle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти у обочины подходящий брус и починить колесо",
+          "icon": "minecraft:stripped_oak_log"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть придорожный камень, которого боятся лошади",
+          "icon": "minecraft:mossy_cobblestone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сделать выбор в разговоре с Хравном о месте",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дойти с обозом до ворот Торжка",
+          "icon": "minecraft:oak_fence_gate"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 30
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p2_q13_new_faces",
+      "title": "Новые лица",
+      "subtitle": "New Faces",
+      "icon": "minecraft:emerald",
+      "x": 4,
+      "y": 0,
+      "dependencies": [
+        "euphoria:ch1_p2_q12_road_between"
+      ],
+      "description": [
+        "Вот и Торжок. Нужно представиться старшине, отдать письмо Илена собирательнице Сольвейг и осмотреться. Город чем-то встревожен.",
+        "",
+        "Торжок - торговый городок на перекрёстке трактов, крупнее Тихого Брода. Старшина Эгиль встречает чужака с осторожностью: в городе и без того неладно. Письмо Илена и слово Хравна открывают дорогу.",
+        "",
+        "Награда по сюжету: ключ от комнаты в гостинице (точка возрождения переносится туда), репутация в Торжке, достижение \"Гость Торжка\"."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить со старшиной Эгилем и узнать правила города",
+          "icon": "minecraft:iron_sword"
+        },
+        {
+          "type": "checkmark",
+          "title": "Зайти в гостиницу, поговорить с хозяйкой Ингрид и занять комнату",
+          "icon": "minecraft:red_bed"
+        },
+        {
+          "type": "checkmark",
+          "title": "Прочитать объявление на рыночной площади",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с кузнецом Стейном у колодца о бедах города",
+          "icon": "minecraft:anvil"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти лавку Сольвейг и доставить ей письмо Илена",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать Сольвейг после чтения письма",
+          "icon": "minecraft:filled_map"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 35
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p2_q14_other_troubles",
+      "title": "Чужие заботы",
+      "subtitle": "Other People's Troubles",
+      "icon": "minecraft:bundle",
+      "x": 6,
+      "y": 0,
+      "dependencies": [
+        "euphoria:ch1_p2_q13_new_faces"
+      ],
+      "description": [
+        "Йорунн просит отнести посылку и лекарство старику Вересу на хутор. Простое дело. Надо найти старика и передать ему вещи.",
+        "",
+        "Старик Верес давно не показывался в городе, а он стар и болеет. Хутор оказывается полузаброшенным: Верес ушёл, а в его записях - странные заметки о том, что он ходил к старой постройке и слышал оттуда гул.",
+        "",
+        "Награда по сюжету: записки Вереса и его оберег (улики), посылка Вереса остаётся у игрока, немного монет от Йорунн, достижение \"Простое дело\"."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Йорунн",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Забрать посылку для Вереса",
+          "icon": "minecraft:bundle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дойти до хутора Вереса",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть пустой дом и двор",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти и прочитать записки Вереса",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Забрать оставленный оберег Вереса как улику",
+          "icon": "minecraft:string"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вернуться к Йорунн и рассказать, что нашли",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 35
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p2_q15_stories_disagree",
+      "title": "Несовпадающие истории",
+      "subtitle": "Stories That Don't Agree",
+      "icon": "minecraft:book",
+      "x": 8,
+      "y": 0,
+      "dependencies": [
+        "euphoria:ch1_p2_q14_other_troubles"
+      ],
+      "description": [
+        "Верес писал про гул у старой постройки. Прежде чем идти туда, стоит расспросить троих свидетелей: возчика Тови, хозяйку Ингрид и охранника Лейва. Их рассказы надо сопоставить.",
+        "",
+        "Каждый, кто бывал на том отрезке тракта, говорит своё, и истории не сходятся. Выбор версии для проверки определяет, с чего начнутся поиски на дороге.",
+        "",
+        "Награда по сюжету: достижение \"Три правды\"."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Расспросить возчика Тови на складах",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Расспросить хозяйку Ингрид в гостинице",
+          "icon": "minecraft:red_bed"
+        },
+        {
+          "type": "checkmark",
+          "title": "Расспросить охранника Лейва у ворот",
+          "icon": "minecraft:shield"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сопоставить три показания у Сольвейг",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выбрать, с какой версии начать проверку",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p2_q16_tracks_on_road",
+      "title": "Следы на дороге",
+      "subtitle": "Tracks on the Road",
+      "icon": "minecraft:leather_boots",
+      "x": 10,
+      "y": 0,
+      "dependencies": [
+        "euphoria:ch1_p2_q15_stories_disagree"
+      ],
+      "description": [
+        "Свидетели сходятся в одном: старая развилка. Надо выйти туда, осмотреть местность и найти следы. Осколок подскажет, когда будет теплее.",
+        "",
+        "Все сведения ведут к старой развилке на тракте, где тропа уходит к приземистой постройке. Нужно проверить, что правда, а что страх.",
+        "",
+        "Награда по сюжету: достижение \"Чтец земли\"; при осторожном подходе - улика \"обронённая бирка\"."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выйти из Торжка к старой развилке",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть местность у развилки",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти три улики: сворачивающий след повозок, остывшее кострище, отпечаток одного пешего",
+          "icon": "minecraft:campfire"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проследить отпечаток пешего к постройке",
+          "icon": "minecraft:leather_boots"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заметить отклик тёплого осколка",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти вход в заброшенную постройку",
+          "icon": "minecraft:mossy_stone_bricks"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p2_q17_forgotten_place",
+      "title": "Забытое место",
+      "subtitle": "A Forgotten Place",
+      "icon": "minecraft:mossy_stone_bricks",
+      "x": 12,
+      "y": 0,
+      "dependencies": [
+        "euphoria:ch1_p2_q16_tracks_on_road"
+      ],
+      "description": [
+        "Эта постройка не похожа ни на что в округе. Надо осмотреть всё: кладку, очаг, надпись, следы. Где-то здесь был Верес.",
+        "",
+        "Это не древние руины, а небольшой путевой дом, поставленный той же рукой, что и стена в карьере Тихого Брода. Внутри всё неправильно: кладка ровнее возможного, камень светлый и тёплый, очаг холодный на вид, но тёплый на ощупь.",
+        "",
+        "Награда по сюжету: фонарь Вереса (улика), достижение \"Чужая рука\", скрытое достижение \"Два места, одна рука\" за сравнение кладки."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Войти в главный зал Путевого дома",
+          "icon": "minecraft:stone_brick_stairs"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть кладку и сравнить с зарисовкой Торна",
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть холодный очаг, тёплый на ощупь",
+          "icon": "minecraft:furnace"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти фонарь Вереса - след его недавнего присутствия",
+          "icon": "minecraft:lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть надпись, которую никто не может прочесть",
+          "icon": "minecraft:chiseled_stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти спуск в нижнее помещение",
+          "icon": "minecraft:ladder"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 45
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p2_q18_should_not_be",
+      "title": "То, чего здесь быть не должно",
+      "subtitle": "What Should Not Be Here",
+      "icon": "minecraft:echo_shard",
+      "x": 14,
+      "y": 0,
+      "dependencies": [
+        "euphoria:ch1_p2_q17_forgotten_place"
+      ],
+      "description": [
+        "Внизу вмурован диск, который гудит в такт осколку. В нём что-то вставлено. Надо понять, как снять, не сломав.",
+        "",
+        "В тесной каменной камере в стену вмурован диск из того же светлого камня, что и кладка. Он слабо гудит в такт тёплому осколку, а в него вставлен маленький созвучный осколок - улика, которую нужно снять.",
+        "",
+        "Награда по сюжету: созвучный осколок (ключевая улика, переходит в акт III), достижение \"Созвучие\", скрытое достижение \"Не как Торн\" за осторожный путь."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Спуститься в нижнее помещение",
+          "icon": "minecraft:ladder"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть вмурованный диск",
+          "icon": "minecraft:chiseled_stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Решить, действовать осторожно или силой",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Снять осколок: повернуть три кольца по отклику осколка (осторожно) или выломать его инструментом (силой)",
+          "icon": "minecraft:iron_pickaxe"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить созвучный осколок",
+          "icon": "minecraft:echo_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заметить, как два осколка откликаются друг на друга",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подняться наверх и выйти из Путевого дома",
+          "icon": "minecraft:oak_door"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 55
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p2_q19_locals_answers",
+      "title": "Ответы местных",
+      "subtitle": "The Locals' Answers",
+      "icon": "minecraft:bell",
+      "x": 16,
+      "y": 0,
+      "dependencies": [
+        "euphoria:ch1_p2_q18_should_not_be"
+      ],
+      "description": [
+        "Надо показать находки горожанам и послушать, что каждый скажет. Сольвейг знает больше всех.",
+        "",
+        "Вы возвращаетесь в Торжок с созвучным осколком и уликами. Каждый объясняет находки по-своему, а Сольвейг узнаёт почерк строителей и впервые говорит о Старых сводах.",
+        "",
+        "Награда по сюжету: достижение \"Четыре ответа\"."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Вернуться в Торжок",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать находки старшине Эгилю",
+          "icon": "minecraft:iron_sword"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать находки хозяйке Ингрид",
+          "icon": "minecraft:red_bed"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать находки кузнецу Стейну",
+          "icon": "minecraft:anvil"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать находки Сольвейг",
+          "icon": "minecraft:filled_map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Решить, рассказать ли городу правду открыто или придержать",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать Сольвейг про Старые своды",
+          "icon": "minecraft:book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p2_q20_road_unknown",
+      "title": "Дорога в неизвестность",
+      "subtitle": "The Road into the Unknown",
+      "icon": "minecraft:filled_map",
+      "shape": "diamond",
+      "size": 1.25,
+      "x": 18,
+      "y": 0,
+      "dependencies": [
+        "euphoria:ch1_p2_q19_locals_answers"
+      ],
+      "description": [
+        "Сольвейг обещала карту к утру. Надо забрать путь к Старым сводам, собраться в дорогу и выйти на старый тракт за мостом.",
+        "",
+        "Сольвейг всю ночь сводила старые карты. Вы прощаетесь с теми, кого узнали, и выходите на старый тракт. Акт заканчивается на пороге неизвестного: сами своды ждут впереди.",
+        "",
+        "Награда по сюжету: карта к Старым сводам (или её часть), письмо Сольвейг, дорожные припасы, достижение \"Освоение земель\"."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Сольвейг и получить карту и письмо",
+          "icon": "minecraft:filled_map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Прочитать письмо Сольвейг",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать припасы в дорогу у Ингрид",
+          "icon": "minecraft:bundle"
+        },
+        {
+          "type": "checkmark",
+          "title": "(Необязательно) Проститься с теми, кого узнал в Торжке",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выйти за мост на старый тракт",
+          "icon": "minecraft:dirt_path"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дойти до первого ориентира на старом тракте и осмотреть дорогу впереди",
+          "icon": "minecraft:spyglass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p2_s01_hravn_wheel",
+      "title": "Колесо Хравна",
+      "subtitle": "Hravn's Wheel",
+      "icon": "minecraft:iron_ingot",
+      "shape": "square",
+      "x": 2,
+      "y": 2,
+      "dependencies": [
+        "euphoria:ch1_p2_q12_road_between"
+      ],
+      "description": [
+        "У Хравна снова треснула ось, но теперь не хватает кованой скобы. Он просит занести заказ кузнецу Стейну и принести готовую скобу.",
+        "",
+        "Необязательное поручение. Открывается после знакомства с Хравном, когда вы в Торжке. Записка Хравна: \"Стейну. Скобу под заднюю ось, как в прошлый раз, только толще на палец. Расплачусь солониной. Хравн.\"",
+        "",
+        "Награда по сюжету: отношения с Хравном +2; Хравн потом подвозит по тракту быстрее."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Хравном у двора гостиницы",
+          "icon": "minecraft:lead"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отнести заказ кузнецу Стейну",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подождать и забрать готовую скобу",
+          "icon": "minecraft:anvil"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вернуть скобу Хравну",
+          "icon": "minecraft:iron_ingot"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p2_s02_lost_sign",
+      "title": "Пропавшая вывеска",
+      "subtitle": "The Missing Sign",
+      "icon": "minecraft:oak_sign",
+      "shape": "square",
+      "x": 4,
+      "y": 2,
+      "dependencies": [
+        "euphoria:ch1_p2_q13_new_faces"
+      ],
+      "description": [
+        "С развилки у Торжка пропал дорожный указатель, и обозы путаются. Ингрид просит найти его и поставить обратно.",
+        "",
+        "Необязательное поручение. На деле указатель унесло ветром в кусты, но на его обороте кто-то подновил старую резьбу - тот же знак трёх дуг. Надпись: \"Торжок - прямо. Брод и Тихий Брод - налево. Старый тракт - не ходить.\"",
+        "",
+        "Награда по сюжету: репутация в Торжке +1."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть пустой столб у развилки",
+          "icon": "minecraft:oak_fence"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти упавшую вывеску в кустах",
+          "icon": "minecraft:oak_sign"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть резьбу на обороте вывески",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вернуть вывеску на место",
+          "icon": "minecraft:oak_sign"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p2_s03_tovi_debt",
+      "title": "Долг Тови",
+      "subtitle": "Tovi's Debt",
+      "icon": "minecraft:bundle",
+      "shape": "square",
+      "x": 8,
+      "y": 2,
+      "dependencies": [
+        "euphoria:ch1_p2_q15_stories_disagree"
+      ],
+      "description": [
+        "Тови признаётся, что в ту ночь у развилки бросил чужую поклажу и ушёл, испугавшись \"огонька\". Он просит отнести оставленный тюк владелице, Йорунн, и не рассказывать, как всё было - или рассказать правду.",
+        "",
+        "Необязательное поручение. Открывается, когда выслушаны все три свидетеля. Накладная в тюке: \"Йорунн, ферма у брода. Семена, гвозди, моток бечевы. Оплачено. Доставить до дождей.\"",
+        "",
+        "Награда по сюжету: отношения с Тови или Йорунн в зависимости от выбора; исход определяет, насколько откровенен Тови в акте III."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Тови в гостинице",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Забрать брошенный тюк у развилки",
+          "icon": "minecraft:bundle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отнести тюк Йорунн",
+          "icon": "minecraft:chest"
+        },
+        {
+          "type": "checkmark",
+          "title": "Решить: прикрыть Тови или сказать правду",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p2_h01_green_armband",
+      "title": "Человек с зелёной повязкой",
+      "subtitle": "The Man with the Green Armband",
+      "icon": "minecraft:lime_dye",
+      "shape": "square",
+      "x": 10,
+      "y": 2,
+      "dependencies": [
+        "euphoria:ch1_p2_q16_tracks_on_road"
+      ],
+      "description": [
+        "Скрытый квест. Свидетели и следы раз за разом указывают на одного и того же незнакомца, который тайком ходит вдоль старого тракта. Нужно выяснить, кто он.",
+        "",
+        "Это Дрого, племянник Бренна из Тихого Брода. Он прибился к артели сборщиков и подбирает \"светлые камни\" на продажу. Он не злодей, но боится, что его примут за вора, и прячется.",
+        "",
+        "Открывается, когда в журнале собраны три намёка: показание Лейва, след одиночных шагов и обронённая бирка-метка.",
+        "",
+        "Награда по сюжету: осколок-образец от Дрого (при мирном исходе), достижение \"Тень на тракте\"."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать три улики о незнакомце",
+          "icon": "minecraft:lime_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сопоставить бирку с артельной меткой у Стейна",
+          "icon": "minecraft:name_tag"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выследить стоянку незнакомца в стороне от тракта",
+          "icon": "minecraft:leather_boots"
+        },
+        {
+          "type": "checkmark",
+          "title": "Решить, как поступить с Дрого",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 40
+        }
+      ]
+    }
+  ]
+}
