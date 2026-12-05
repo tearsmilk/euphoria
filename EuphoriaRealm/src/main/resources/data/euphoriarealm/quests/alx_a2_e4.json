@@ -42,8 +42,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 504
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -81,8 +81,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 508
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -123,8 +123,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 512
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -162,8 +162,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 516
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -201,8 +201,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 520
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -240,8 +240,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 524
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -279,8 +279,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 528
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -321,8 +321,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 532
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -360,8 +360,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 536
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -401,8 +401,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 790
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     }

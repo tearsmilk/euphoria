@@ -6,29 +6,16 @@
   "order": 70,
   "quests": [
     {
-      "id": "euphoria:ch1_p7_q61_man_and_machine",
-      "title": "Человек и машина",
-      "subtitle": "Man and Machine",
-      "icon": "minecraft:clock",
-      "shape": "circle",
-      "size": 1.25,
-      "x": 0,
-      "y": 0,
-      "description": [
-        "Варден, мастер-механик из Кузнецкой Пади, двенадцать лет собирает Большую Машину и не верит словам. «Пусть ваш человек привезёт то, что светится, и покажет мне сам». Лиора отдаёт письмо и предупреждает: Варден верит только тому, что можно взвесить.",
-        "",
-        "Большая Машина стоит: сбит ход маятников. Варден разрешает помочь, но только по его указаниям. Когда машина снова пойдёт ровно, стабилизированный фрагмент на станине начнёт отзываться на её ритм.",
-        "",
-        "Линия Вардена (направление «Механизм»), первая из двух. Открывается одновременно с линиями Селены, Рейнара и Ориона, порядок линий свободный.",
-        "",
-        "Награда по сюжету: отношения с Варденом +1 (+2, если чинить по его указаниям), мерный циркуль Вардена для следующего квеста."
+      "id": "euphoria:ch1_p7_q61_man_and_machine_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Человек и машина",
+      "icon": "minecraft:stone_bricks",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q60_four_directions"
       ],
       "tasks": [
-        {
-          "type": "checkmark",
-          "title": "Получить у Лиоры письмо для Вардена",
-          "icon": "minecraft:paper"
-        },
         {
           "type": "checkmark",
           "title": "Добраться до Кузнецкой Пади (маркер у Каменного моста)",
@@ -42,11 +29,58 @@
         {
           "type": "checkmark",
           "title": "Поговорить с Варденом"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": -4.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q61_man_and_machine_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Человек и машина",
+      "icon": "minecraft:piston",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q61_man_and_machine_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Осмотреть Большую Машину и найти три сбитых узла (головоломка «Сбитый ход», часть А)",
           "icon": "minecraft:piston"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 3.0,
+      "y": -3.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q61_man_and_machine_craft1",
+      "title": "Работа",
+      "subtitle": "Человек и машина",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q61_man_and_machine_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить у Лиоры письмо для Вардена",
+          "icon": "minecraft:paper"
         },
         {
           "type": "checkmark",
@@ -57,7 +91,36 @@
           "type": "checkmark",
           "title": "Запустить машину рычагом и дождаться ровного хода (30 секунд без сбоя)",
           "icon": "minecraft:lever"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": -3.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q61_man_and_machine",
+      "title": "Человек и машина",
+      "subtitle": "Man and Machine",
+      "icon": "minecraft:clock",
+      "shape": "circle",
+      "size": 1.25,
+      "x": 9.0,
+      "y": -3.0,
+      "description": [
+        "Варден, мастер-механик из Кузнецкой Пади, двенадцать лет собирает Большую Машину и не верит словам. «Пусть ваш человек привезёт то, что светится, и покажет мне сам». Лиора отдаёт письмо и предупреждает: Варден верит только тому, что можно взвесить.",
+        "",
+        "Большая Машина стоит: сбит ход маятников. Варден разрешает помочь, но только по его указаниям. Когда машина снова пойдёт ровно, стабилизированный фрагмент на станине начнёт отзываться на её ритм.",
+        "",
+        "Линия Вардена (направление «Механизм»), первая из двух. Открывается одновременно с линиями Селены, Рейнара и Ориона, порядок линий свободный.",
+        "",
+        "Награда по сюжету: отношения с Варденом +1 (+2, если чинить по его указаниям), мерный циркуль Вардена для следующего квеста."
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Показать Вардену стабилизированный фрагмент",
@@ -71,8 +134,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 120
+          "type": "zlotie",
+          "amount": 10
         },
         {
           "type": "item",
@@ -81,27 +144,81 @@
         }
       ],
       "dependencies": [
-        "euphoria:ch1_p6_q60_four_directions"
+        "euphoria:ch1_p7_q61_man_and_machine_craft1"
       ]
     },
     {
-      "id": "euphoria:ch1_p7_q62_purposeless_mechanism",
-      "title": "Механизм без назначения",
-      "subtitle": "A Mechanism Without Purpose",
+      "id": "euphoria:ch1_p7_q62_purposeless_mechanism_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Механизм без назначения",
       "icon": "minecraft:comparator",
-      "x": 2,
-      "y": 0,
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p7_q61_man_and_machine"
       ],
-      "description": [
-        "Дед Вардена нашёл в старой штольне под посадом «железку без назначения»: ни привода, ни вала. Кузнецы сломали о неё три зубила и бросили. Увидев фрагмент, Варден хочет вернуться к ней.",
-        "",
-        "В зале Механизма на корпусе есть знак E34 и узкий паз. Пробные пластины не подходят, но на стенах выбиты контуры пластин. По отпечатку Варден куёт болванку, и механизм проворачивает внутренний диск ровно на четверть оборота.",
-        "",
-        "Вывод Вардена: это не замок, а пропуск. У Элиари была общая система доступа, и где-то есть место, куда она пропускает. Итог линии - «форма пластины» для сведения в квесте «Четыре части одного целого».",
-        "",
-        "Награда по сюжету: отношения с Варденом +1, болванка-пластина, лист с отпечатками, запись «Направление: Механизм» в журнале."
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть механизм и найти знак E34 (сравнить с записью в журнале)",
+          "icon": "minecraft:comparator"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти паз на корпусе"
+        },
+        {
+          "type": "checkmark",
+          "title": "Наблюдать, как Варден пробует три пробные пластины"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 12.0,
+      "y": -4.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q62_purposeless_mechanism_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Механизм без назначения",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q62_purposeless_mechanism_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти на стенах зала три отпечатка пластин"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вставить болванку в паз и наблюдать реакцию"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 15.0,
+      "y": -5.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q62_purposeless_mechanism_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Механизм без назначения",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q62_purposeless_mechanism_intel2"
       ],
       "tasks": [
         {
@@ -117,24 +234,28 @@
           "type": "checkmark",
           "title": "Зажечь четыре старых держателя для факелов в зале",
           "icon": "minecraft:torch"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Осмотреть механизм и найти знак E34 (сравнить с записью в журнале)",
-          "icon": "minecraft:comparator"
-        },
-        {
-          "type": "checkmark",
-          "title": "Найти паз на корпусе"
-        },
-        {
-          "type": "checkmark",
-          "title": "Наблюдать, как Варден пробует три пробные пластины"
-        },
-        {
-          "type": "checkmark",
-          "title": "Найти на стенах зала три отпечатка пластин"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 18.0,
+      "y": -4.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q62_purposeless_mechanism_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Механизм без назначения",
+      "icon": "minecraft:compass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q62_purposeless_mechanism_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Снять отпечаток мерным циркулем Вардена (головоломка «Три контура», часть А)",
@@ -144,6 +265,40 @@
           "type": "checkmark",
           "title": "Выбрать, какой из трёх отпечатков подходит к пазу (часть Б)"
         },
+        {
+          "type": "checkmark",
+          "title": "Обсудить с Варденом вывод"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 21.0,
+      "y": -3.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q62_purposeless_mechanism",
+      "title": "Механизм без назначения",
+      "subtitle": "A Mechanism Without Purpose",
+      "icon": "minecraft:comparator",
+      "x": 24.0,
+      "y": -3.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q62_purposeless_mechanism_craft2"
+      ],
+      "description": [
+        "Дед Вардена нашёл в старой штольне под посадом «железку без назначения»: ни привода, ни вала. Кузнецы сломали о неё три зубила и бросили. Увидев фрагмент, Варден хочет вернуться к ней.",
+        "",
+        "В зале Механизма на корпусе есть знак E34 и узкий паз. Пробные пластины не подходят, но на стенах выбиты контуры пластин. По отпечатку Варден куёт болванку, и механизм проворачивает внутренний диск ровно на четверть оборота.",
+        "",
+        "Вывод Вардена: это не замок, а пропуск. У Элиари была общая система доступа, и где-то есть место, куда она пропускает. Итог линии - «форма пластины» для сведения в квесте «Четыре части одного целого».",
+        "",
+        "Награда по сюжету: отношения с Варденом +1, болванка-пластина, лист с отпечатками, запись «Направление: Механизм» в журнале."
+      ],
+      "tasks": [
         {
           "type": "item",
           "item": "minecraft:iron_ingot",
@@ -157,30 +312,121 @@
           "count": 1,
           "consume": true,
           "title": "Принести Вардену 1 медный слиток для болванки"
-        },
-        {
-          "type": "checkmark",
-          "title": "Вставить болванку в паз и наблюдать реакцию"
-        },
-        {
-          "type": "checkmark",
-          "title": "Обсудить с Варденом вывод"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 180
+          "type": "zlotie",
+          "amount": 15
         }
       ]
+    },
+    {
+      "id": "euphoria:ch1_p7_q63_beyond_explanation_intel1",
+      "title": "Разведка",
+      "subtitle": "За гранью объяснимого",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q60_four_directions"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Добраться до Мшистой Пади (маркер у Сухого брода)"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти лагерь Селены"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дождаться рассвета у костра и поговорить с Селеной",
+          "icon": "minecraft:campfire"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": -2.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q63_beyond_explanation_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "За гранью объяснимого",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q63_beyond_explanation_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить у Лиоры письмо для Селены",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дождаться заката (можно поспать в палатке)",
+          "icon": "minecraft:white_bed"
+        },
+        {
+          "type": "checkmark",
+          "title": "Коснуться знака на третьем камне"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q63_beyond_explanation_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "За гранью объяснимого",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q63_beyond_explanation_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Повторить касание на трёх других знаках и записать отклики (головоломка «Отклики», часть А)"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить свои записи с тетрадью Селены за прошлый сезон",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": -1.0
     },
     {
       "id": "euphoria:ch1_p7_q63_beyond_explanation",
       "title": "За гранью объяснимого",
       "subtitle": "Beyond the Explicable",
       "icon": "minecraft:glow_lichen",
-      "x": 4,
-      "y": 0,
+      "x": 9.0,
+      "y": -1.0,
       "description": [
         "Селена пишет, что в Мшистой Пади начался Сезон Тихого Света: мох на камнях древнего святилища светится раз в семь лет и всего несколько ночей. Над ней смеялись в Торжке. Лиора просит не спорить с ней, а просто смотреть.",
         "",
@@ -193,54 +439,18 @@
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Получить у Лиоры письмо для Селены",
-          "icon": "minecraft:paper"
-        },
-        {
-          "type": "checkmark",
-          "title": "Добраться до Мшистой Пади (маркер у Сухого брода)"
-        },
-        {
-          "type": "checkmark",
-          "title": "Найти лагерь Селены"
-        },
-        {
-          "type": "checkmark",
           "title": "Передать письмо и поговорить"
-        },
-        {
-          "type": "checkmark",
-          "title": "Дождаться заката (можно поспать в палатке)",
-          "icon": "minecraft:white_bed"
         },
         {
           "type": "checkmark",
           "title": "Снять показания светомером у пяти камней",
           "icon": "minecraft:glow_lichen"
-        },
-        {
-          "type": "checkmark",
-          "title": "Коснуться знака на третьем камне"
-        },
-        {
-          "type": "checkmark",
-          "title": "Повторить касание на трёх других знаках и записать отклики (головоломка «Отклики», часть А)"
-        },
-        {
-          "type": "checkmark",
-          "title": "Сравнить свои записи с тетрадью Селены за прошлый сезон",
-          "icon": "minecraft:writable_book"
-        },
-        {
-          "type": "checkmark",
-          "title": "Дождаться рассвета у костра и поговорить с Селеной",
-          "icon": "minecraft:campfire"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 120
+          "type": "zlotie",
+          "amount": 10
         },
         {
           "type": "item",
@@ -249,27 +459,18 @@
         }
       ],
       "dependencies": [
-        "euphoria:ch1_p6_q60_four_directions"
+        "euphoria:ch1_p7_q63_beyond_explanation_craft2"
       ]
     },
     {
-      "id": "euphoria:ch1_p7_q64_silence_of_runes",
-      "title": "Молчание рун",
-      "subtitle": "Silence of the Runes",
-      "icon": "minecraft:chiseled_tuff",
-      "x": 6,
-      "y": 0,
+      "id": "euphoria:ch1_p7_q64_silence_of_runes_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Молчание рун",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p7_q63_beyond_explanation"
-      ],
-      "description": [
-        "Селена давно знает про нижний ярус святилища, но вход затоплен, а одна она не решалась. Игрок отводит воду, и они спускаются в Зал Рядов, где на стенах три ряда символов и знак E35.",
-        "",
-        "Руны здесь «молчат» по одной и отвечают только тройками: «источник + направление + форма». Правильная тройка даёт тепло, свет или гул. Три тройки открывают Круглую камеру с надписью, и вместе с Селеной игрок её переводит.",
-        "",
-        "Символы - не украшения, а инструкция: порядок символов управляет реакцией. Откуда берётся сама реакция, неизвестно. Итог линии - «порядок символов» для квеста «Четыре части одного целого».",
-        "",
-        "Награда по сюжету: отношения с Селеной +1, копия надписи и перевод Селены, светомер в подарок, запись «Направление: Знак»."
       ],
       "tasks": [
         {
@@ -283,18 +484,55 @@
         },
         {
           "type": "checkmark",
-          "title": "Дождаться, пока уйдёт вода, и спуститься в Затопленный проход",
-          "icon": "minecraft:water_bucket"
-        },
-        {
-          "type": "checkmark",
           "title": "Пройти проход и войти в Зал Рядов"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 12.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q64_silence_of_runes_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Молчание рун",
+      "icon": "minecraft:chiseled_tuff",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q64_silence_of_runes_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Осмотреть три ряда символов и найти знак E35",
           "icon": "minecraft:chiseled_tuff"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 15.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q64_silence_of_runes_gather1",
+      "title": "Сбор материалов 1/2",
+      "subtitle": "Молчание рун",
+      "icon": "minecraft:blaze_powder",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q63_beyond_explanation"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Собрать первую тройку: тепло (головоломка «Отклики», часть Б)",
@@ -309,11 +547,28 @@
           "type": "checkmark",
           "title": "Собрать третью тройку: гул",
           "icon": "minecraft:note_block"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Войти в Круглую камеру"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 12.0,
+      "y": -2.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q64_silence_of_runes_gather2",
+      "title": "Сбор материалов 2/2",
+      "subtitle": "Молчание рун",
+      "icon": "minecraft:chest",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q64_silence_of_runes_gather1"
+      ],
+      "tasks": [
         {
           "type": "item",
           "item": "minecraft:paper",
@@ -327,12 +582,73 @@
           "count": 1,
           "consume": true,
           "title": "Скопировать надпись на чистый лист: уголь"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 15.0,
+      "y": -3.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q64_silence_of_runes_craft1",
+      "title": "Работа",
+      "subtitle": "Молчание рун",
+      "icon": "minecraft:water_bucket",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q64_silence_of_runes_intel2",
+        "euphoria:ch1_p7_q64_silence_of_runes_gather2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Дождаться, пока уйдёт вода, и спуститься в Затопленный проход",
+          "icon": "minecraft:water_bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Войти в Круглую камеру"
         },
         {
           "type": "checkmark",
           "title": "Перевести надпись вместе с Селеной (головоломка «Перевод ДТ-2»)",
           "icon": "minecraft:writable_book"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 18.0,
+      "y": -2.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q64_silence_of_runes",
+      "title": "Молчание рун",
+      "subtitle": "Silence of the Runes",
+      "icon": "minecraft:chiseled_tuff",
+      "x": 21.0,
+      "y": -1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q64_silence_of_runes_craft1"
+      ],
+      "description": [
+        "Селена давно знает про нижний ярус святилища, но вход затоплен, а одна она не решалась. Игрок отводит воду, и они спускаются в Зал Рядов, где на стенах три ряда символов и знак E35.",
+        "",
+        "Руны здесь «молчат» по одной и отвечают только тройками: «источник + направление + форма». Правильная тройка даёт тепло, свет или гул. Три тройки открывают Круглую камеру с надписью, и вместе с Селеной игрок её переводит.",
+        "",
+        "Символы - не украшения, а инструкция: порядок символов управляет реакцией. Откуда берётся сама реакция, неизвестно. Итог линии - «порядок символов» для квеста «Четыре части одного целого».",
+        "",
+        "Награда по сюжету: отношения с Селеной +1, копия надписи и перевод Селены, светомер в подарок, запись «Направление: Знак»."
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Вернуться в лагерь и обсудить вывод"
@@ -340,18 +656,172 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 180
+          "type": "zlotie",
+          "amount": 15
         }
       ]
+    },
+    {
+      "id": "euphoria:ch1_p7_q65_nameless_roads_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Дороги без названий",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q60_four_directions"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Добраться до Торжка"
+        },
+        {
+          "type": "checkmark",
+          "title": "Добраться до постоялого двора «Три вяза»",
+          "icon": "minecraft:oak_door"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти начало тропы за конюшней (камень с зарубкой)"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q65_nameless_roads_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Дороги без названий",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q65_nameless_roads_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Пройти брод через Холодную речку"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 3.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q65_nameless_roads_craft1",
+      "title": "Работа 1/3",
+      "subtitle": "Дороги без названий",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q65_nameless_roads_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить у Лиоры письмо для Рейнара",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Спросить Ингрид или Хравна дорогу к «Трём вязам» (необязательно)"
+        },
+        {
+          "type": "checkmark",
+          "title": "Назвать Грете имя Эйнара и получить записку Рейнара",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q65_nameless_roads_craft2",
+      "title": "Работа 2/3",
+      "subtitle": "Дороги без названий",
+      "icon": "minecraft:lead",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q65_nameless_roads_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Разобрать записку: сопоставить четыре дорожных знака с записью Берда в журнале",
+          "icon": "minecraft:lead"
+        },
+        {
+          "type": "checkmark",
+          "title": "Первая развилка: выбрать ветку по узлу на ветке (головоломка «Дорога по узлам», часть А)"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вторая развилка: выбрать ветку по пирамидке из камней (часть Б)",
+          "icon": "minecraft:cobblestone"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 9.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q65_nameless_roads_craft3",
+      "title": "Работа 3/3",
+      "subtitle": "Дороги без названий",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q65_nameless_roads_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Спуститься в Распадок Вороньих Скал"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 12.0,
+      "y": 2.0
     },
     {
       "id": "euphoria:ch1_p7_q65_nameless_roads",
       "title": "Дороги без названий",
       "subtitle": "Nameless Roads",
       "icon": "minecraft:lead",
-      "x": 8,
-      "y": 0,
+      "x": 15.0,
+      "y": 1.0,
       "description": [
         "Рейнар на письмо Лиоры не ответил: оно вернулось с отметкой постоялого двора «Три вяза». Хозяйка Грета отдаст записку Рейнара только тому, кто назовёт имя Эйнара.",
         "",
@@ -364,112 +834,30 @@
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Получить у Лиоры письмо для Рейнара",
-          "icon": "minecraft:paper"
-        },
-        {
-          "type": "checkmark",
-          "title": "Добраться до Торжка"
-        },
-        {
-          "type": "checkmark",
-          "title": "Спросить Ингрид или Хравна дорогу к «Трём вязам» (необязательно)"
-        },
-        {
-          "type": "checkmark",
-          "title": "Добраться до постоялого двора «Три вяза»",
-          "icon": "minecraft:oak_door"
-        },
-        {
-          "type": "checkmark",
-          "title": "Назвать Грете имя Эйнара и получить записку Рейнара",
-          "icon": "minecraft:paper"
-        },
-        {
-          "type": "checkmark",
-          "title": "Разобрать записку: сопоставить четыре дорожных знака с записью Берда в журнале",
-          "icon": "minecraft:lead"
-        },
-        {
-          "type": "checkmark",
-          "title": "Найти начало тропы за конюшней (камень с зарубкой)"
-        },
-        {
-          "type": "checkmark",
-          "title": "Первая развилка: выбрать ветку по узлу на ветке (головоломка «Дорога по узлам», часть А)"
-        },
-        {
-          "type": "checkmark",
-          "title": "Пройти брод через Холодную речку"
-        },
-        {
-          "type": "checkmark",
-          "title": "Вторая развилка: выбрать ветку по пирамидке из камней (часть Б)",
-          "icon": "minecraft:cobblestone"
-        },
-        {
-          "type": "checkmark",
-          "title": "Спуститься в Распадок Вороньих Скал"
-        },
-        {
-          "type": "checkmark",
           "title": "Найти лагерь Рейнара и передать письмо"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 140
+          "type": "zlotie",
+          "amount": 12
         }
       ],
       "dependencies": [
-        "euphoria:ch1_p6_q60_four_directions"
+        "euphoria:ch1_p7_q65_nameless_roads_craft3"
       ]
     },
     {
-      "id": "euphoria:ch1_p7_q66_where_nature_remembers",
-      "title": "Там, где природа помнит",
-      "subtitle": "Where Nature Remembers",
-      "icon": "minecraft:oak_leaves",
-      "x": 10,
-      "y": 0,
+      "id": "euphoria:ch1_p7_q66_where_nature_remembers_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Там, где природа помнит",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p7_q65_nameless_roads"
       ],
-      "description": [
-        "Рейнар сорок лет описывает растения и давно заметил, что в старых местах они ведут себя иначе. В Зелёном Своде кольца на пнях идут спиралью, а листья поворачиваются не к солнцу, а на северо-восток.",
-        "",
-        "В центре Свода стоит Каменное дерево: старый дуб, наполовину ставший камнем, с живой кроной. В его корнях плита со знаком E36, а рядом углубление с сухой землёй, в котором ничего не растёт. Вывод: Эйфория меняет живое, и Элиари это изучали.",
-        "",
-        "Вечером у костра Рейнар рассказывает о своём пропавшем спутнике Эйнаре. Итог линии - «рисунок роста» (направления листьев) для квеста «Четыре части одного целого».",
-        "",
-        "Награда по сюжету: 4 саженца спирального дуба, отношения с Рейнаром +1, листовой компас, карта направлений, запись «Направление: Жизнь»."
-      ],
       "tasks": [
-        {
-          "type": "checkmark",
-          "title": "Пойти с Рейнаром к Зелёному Своду"
-        },
-        {
-          "type": "checkmark",
-          "title": "Срезать три образца спиральной древесины в Спиральной роще",
-          "icon": "minecraft:iron_axe"
-        },
-        {
-          "type": "checkmark",
-          "title": "Сравнить с обычным срезом (показать Рейнару)",
-          "icon": "minecraft:stripped_oak_log"
-        },
-        {
-          "type": "checkmark",
-          "title": "На Поляне Вывернутых Листьев снять направление листьев в трёх точках компасом Рейнара",
-          "icon": "minecraft:compass"
-        },
-        {
-          "type": "checkmark",
-          "title": "Собрать 5 вывернутых листьев для гербария",
-          "icon": "minecraft:oak_leaves"
-        },
         {
           "type": "checkmark",
           "title": "Дойти до Каменного дерева"
@@ -483,16 +871,32 @@
           "type": "checkmark",
           "title": "Осмотреть пустое углубление с сухой землёй",
           "icon": "minecraft:coarse_dirt"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 18.0,
+      "y": 2.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q66_where_nature_remembers_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Там, где природа помнит",
+      "icon": "minecraft:oak_sapling",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q66_where_nature_remembers_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Посадить в углубление саженец из рощи и наблюдать",
           "icon": "minecraft:oak_sapling"
-        },
-        {
-          "type": "checkmark",
-          "title": "Вернуться в лагерь и нанести направления листьев на карту Рейнара",
-          "icon": "minecraft:map"
         },
         {
           "type": "checkmark",
@@ -502,68 +906,127 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 180
+          "type": "zlotie",
+          "amount": 2
         }
-      ]
+      ],
+      "x": 21.0,
+      "y": 1.0
     },
     {
-      "id": "euphoria:ch1_p7_q67_star_watcher",
-      "title": "Наблюдатель звёзд",
-      "subtitle": "The Star Watcher",
-      "icon": "minecraft:spyglass",
-      "x": 12,
-      "y": 0,
-      "description": [
-        "Орион молчит: у него окно наблюдения, сорок ночей ясного неба. Его помощница Мира пишет, что гостей примут, если они умеют молчать до рассвета.",
-        "",
-        "На горе Ясной Мира берёт письмо на хранение. До заката нужно помочь ей в обсерватории, а ночью найти в малый телескоп три созвездия из атласа Ориона: Ладью, Прялку и Кузнечные Клещи. Только после третьего Орион впервые оборачивается.",
-        "",
-        "На рассвете Орион показывает свой атлас: сорок лет наблюдений. Звёзды стоят не там, где на старых картах из Торжка, и сдвиг не объясняется ни временем, ни ошибками картографов. Линия Ориона (направление «Небо»), первая из двух.",
-        "",
-        "Награда по сюжету: отношения с Орионом +1 и с Мирой +1, заполненный наблюдательный лист, выписки из атласа Ориона в журнале."
+      "id": "euphoria:ch1_p7_q66_where_nature_remembers_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Там, где природа помнит",
+      "icon": "minecraft:oak_leaves",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q65_nameless_roads"
       ],
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Получить у Лиоры письмо для Ориона",
-          "icon": "minecraft:paper"
+          "title": "Собрать 5 вывернутых листьев для гербария",
+          "icon": "minecraft:oak_leaves"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 18.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q66_where_nature_remembers_craft1",
+      "title": "Работа",
+      "subtitle": "Там, где природа помнит",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q66_where_nature_remembers_intel2",
+        "euphoria:ch1_p7_q66_where_nature_remembers_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Пойти с Рейнаром к Зелёному Своду"
         },
+        {
+          "type": "checkmark",
+          "title": "Срезать три образца спиральной древесины в Спиральной роще",
+          "icon": "minecraft:iron_axe"
+        },
+        {
+          "type": "checkmark",
+          "title": "На Поляне Вывернутых Листьев снять направление листьев в трёх точках компасом Рейнара",
+          "icon": "minecraft:compass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 24.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q66_where_nature_remembers",
+      "title": "Там, где природа помнит",
+      "subtitle": "Where Nature Remembers",
+      "icon": "minecraft:oak_leaves",
+      "x": 27.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q66_where_nature_remembers_craft1"
+      ],
+      "description": [
+        "Рейнар сорок лет описывает растения и давно заметил, что в старых местах они ведут себя иначе. В Зелёном Своде кольца на пнях идут спиралью, а листья поворачиваются не к солнцу, а на северо-восток.",
+        "",
+        "В центре Свода стоит Каменное дерево: старый дуб, наполовину ставший камнем, с живой кроной. В его корнях плита со знаком E36, а рядом углубление с сухой землёй, в котором ничего не растёт. Вывод: Эйфория меняет живое, и Элиари это изучали.",
+        "",
+        "Вечером у костра Рейнар рассказывает о своём пропавшем спутнике Эйнаре. Итог линии - «рисунок роста» (направления листьев) для квеста «Четыре части одного целого».",
+        "",
+        "Награда по сюжету: 4 саженца спирального дуба, отношения с Рейнаром +1, листовой компас, карта направлений, запись «Направление: Жизнь»."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сравнить с обычным срезом (показать Рейнару)",
+          "icon": "minecraft:stripped_oak_log"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вернуться в лагерь и нанести направления листьев на карту Рейнара",
+          "icon": "minecraft:map"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p7_q67_star_watcher_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Наблюдатель звёзд",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q60_four_directions"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Добраться до подножия горы Ясной"
-        },
-        {
-          "type": "checkmark",
-          "title": "Подняться по серпантину до обсерватории"
-        },
-        {
-          "type": "checkmark",
-          "title": "Поговорить с Мирой и отдать ей письмо на хранение"
-        },
-        {
-          "type": "item",
-          "item": "minecraft:oak_log",
-          "count": 16,
-          "consume": true,
-          "title": "Принести 16 поленьев для печи в кабинете"
-        },
-        {
-          "type": "item",
-          "item": "minecraft:white_wool",
-          "count": 1,
-          "consume": true,
-          "title": "Протереть две линзы шерстью"
-        },
-        {
-          "type": "checkmark",
-          "title": "Выставить малый телескоп по отвесу",
-          "icon": "minecraft:spyglass"
-        },
-        {
-          "type": "checkmark",
-          "title": "Дождаться ночи (в обсерватории во время окна не спят)",
-          "icon": "minecraft:clock"
         },
         {
           "type": "checkmark",
@@ -572,7 +1035,28 @@
         {
           "type": "checkmark",
           "title": "Найти созвездие Прялка"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 4.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q67_star_watcher_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Наблюдатель звёзд",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q67_star_watcher_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Найти созвездие Кузнечные Клещи"
@@ -590,8 +1074,136 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 130
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 3.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q67_star_watcher_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Наблюдатель звёзд",
+      "icon": "minecraft:chest",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q60_four_directions"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "minecraft:white_wool",
+          "count": 1,
+          "consume": true,
+          "title": "Протереть две линзы шерстью"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 0.0,
+      "y": 2.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q67_star_watcher_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Наблюдатель звёзд",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q67_star_watcher_intel2",
+        "euphoria:ch1_p7_q67_star_watcher_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить у Лиоры письмо для Ориона",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подняться по серпантину до обсерватории"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выставить малый телескоп по отвесу",
+          "icon": "minecraft:spyglass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 3.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q67_star_watcher_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Наблюдатель звёзд",
+      "icon": "minecraft:clock",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q67_star_watcher_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Дождаться ночи (в обсерватории во время окна не спят)",
+          "icon": "minecraft:clock"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 9.0,
+      "y": 3.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q67_star_watcher",
+      "title": "Наблюдатель звёзд",
+      "subtitle": "The Star Watcher",
+      "icon": "minecraft:spyglass",
+      "x": 12.0,
+      "y": 4.0,
+      "description": [
+        "Орион молчит: у него окно наблюдения, сорок ночей ясного неба. Его помощница Мира пишет, что гостей примут, если они умеют молчать до рассвета.",
+        "",
+        "На горе Ясной Мира берёт письмо на хранение. До заката нужно помочь ей в обсерватории, а ночью найти в малый телескоп три созвездия из атласа Ориона: Ладью, Прялку и Кузнечные Клещи. Только после третьего Орион впервые оборачивается.",
+        "",
+        "На рассвете Орион показывает свой атлас: сорок лет наблюдений. Звёзды стоят не там, где на старых картах из Торжка, и сдвиг не объясняется ни временем, ни ошибками картографов. Линия Ориона (направление «Небо»), первая из двух.",
+        "",
+        "Награда по сюжету: отношения с Орионом +1 и с Мирой +1, заполненный наблюдательный лист, выписки из атласа Ориона в журнале."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Мирой и отдать ей письмо на хранение"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:oak_log",
+          "count": 16,
+          "consume": true,
+          "title": "Принести 16 поленьев для печи в кабинете"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 11
         },
         {
           "type": "item",
@@ -600,27 +1212,18 @@
         }
       ],
       "dependencies": [
-        "euphoria:ch1_p6_q60_four_directions"
+        "euphoria:ch1_p7_q67_star_watcher_craft2"
       ]
     },
     {
-      "id": "euphoria:ch1_p7_q68_wrong_sky",
-      "title": "Неправильное небо",
-      "subtitle": "The Wrong Sky",
-      "icon": "minecraft:recovery_compass",
-      "x": 14,
-      "y": 0,
+      "id": "euphoria:ch1_p7_q68_wrong_sky_intel1",
+      "title": "Разведка 1/3",
+      "subtitle": "Неправильное небо",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p7_q67_star_watcher"
-      ],
-      "description": [
-        "Учитель Ориона нашёл на Восточном плече горы каменную плиту: точки, линии и знак E37 в углу. «Небо, которого нет». Орион давно догадывался, что это звёздная карта, но не мог совместить её с небом.",
-        "",
-        "Рисунок не совпадает с небом над Ясной, но совмещается, если смотреть из другой точки. По сдвигу четырёх созвездий и камню-визиру Элиари Орион вычисляет азимут и склонение места, откуда снята карта: северо-восток, высоко в горах Венца.",
-        "",
-        "На плите есть ещё одна метка, похожая на неразобранный знак E27. Она не совпадает ни с одной звездой. Итог линии - «звёздный азимут» для квеста «Четыре части одного целого».",
-        "",
-        "Награда по сюжету: линза Ориона, отношения с Орионом +1, калька звёздной плиты и расчёт Ориона, запись «Направление: Небо»."
       ],
       "tasks": [
         {
@@ -632,22 +1235,31 @@
           "title": "Найти на плите знак E37"
         },
         {
-          "type": "item",
-          "item": "minecraft:paper",
-          "count": 1,
-          "consume": true,
-          "title": "Снять с плиты копию на кальку"
-        },
-        {
-          "type": "checkmark",
-          "title": "Дождаться ночи",
-          "icon": "minecraft:clock"
-        },
-        {
           "type": "checkmark",
           "title": "Найти в большой телескоп созвездие Олений Рог",
           "icon": "minecraft:spyglass"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 15.0,
+      "y": 5.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q68_wrong_sky_intel2",
+      "title": "Разведка 2/3",
+      "subtitle": "Неправильное небо",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q68_wrong_sky_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Найти созвездие Соколица",
@@ -662,6 +1274,90 @@
           "type": "checkmark",
           "title": "Найти созвездие Вдовий Фонарь",
           "icon": "minecraft:spyglass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 18.0,
+      "y": 4.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q68_wrong_sky_intel3",
+      "title": "Разведка 3/3",
+      "subtitle": "Неправильное небо",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q68_wrong_sky_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Дойти до Восточного плеча до рассвета"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти камень-визир и посмотреть сквозь прорезь"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 21.0,
+      "y": 3.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q68_wrong_sky_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Неправильное небо",
+      "icon": "minecraft:chest",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q67_star_watcher"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "minecraft:paper",
+          "count": 1,
+          "consume": true,
+          "title": "Снять с плиты копию на кальку"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 15.0,
+      "y": 3.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q68_wrong_sky_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Неправильное небо",
+      "icon": "minecraft:clock",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q68_wrong_sky_intel3",
+        "euphoria:ch1_p7_q68_wrong_sky_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Дождаться ночи",
+          "icon": "minecraft:clock"
         },
         {
           "type": "checkmark",
@@ -670,25 +1366,30 @@
         },
         {
           "type": "checkmark",
-          "title": "Отдать записи Ориону"
-        },
-        {
-          "type": "checkmark",
-          "title": "Дойти до Восточного плеча до рассвета"
-        },
-        {
-          "type": "checkmark",
-          "title": "Найти камень-визир и посмотреть сквозь прорезь"
-        },
-        {
-          "type": "checkmark",
           "title": "Дождаться, пока в прорези появится звезда Сторож",
           "icon": "minecraft:nether_star"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Вернуться к Ориону и сообщить, над какой вершиной встала звезда"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 24.0,
+      "y": 3.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q68_wrong_sky_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Неправильное небо",
+      "icon": "minecraft:map",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q68_wrong_sky_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Получить от Ориона расчёт",
@@ -697,23 +1398,194 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 200
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 27.0,
+      "y": 2.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q68_wrong_sky",
+      "title": "Неправильное небо",
+      "subtitle": "The Wrong Sky",
+      "icon": "minecraft:recovery_compass",
+      "x": 30.0,
+      "y": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q68_wrong_sky_craft2"
+      ],
+      "description": [
+        "Учитель Ориона нашёл на Восточном плече горы каменную плиту: точки, линии и знак E37 в углу. «Небо, которого нет». Орион давно догадывался, что это звёздная карта, но не мог совместить её с небом.",
+        "",
+        "Рисунок не совпадает с небом над Ясной, но совмещается, если смотреть из другой точки. По сдвигу четырёх созвездий и камню-визиру Элиари Орион вычисляет азимут и склонение места, откуда снята карта: северо-восток, высоко в горах Венца.",
+        "",
+        "На плите есть ещё одна метка, похожая на неразобранный знак E27. Она не совпадает ни с одной звездой. Итог линии - «звёздный азимут» для квеста «Четыре части одного целого».",
+        "",
+        "Награда по сюжету: линза Ориона, отношения с Орионом +1, калька звёздной плиты и расчёт Ориона, запись «Направление: Небо»."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Отдать записи Ориону"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вернуться к Ориону и сообщить, над какой вершиной встала звезда"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 17
         }
       ]
+    },
+    {
+      "id": "euphoria:ch1_p7_q69_four_parts_one_whole_intel1",
+      "title": "Разведка",
+      "subtitle": "Четыре части одного целого",
+      "icon": "minecraft:written_book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q62_purposeless_mechanism",
+        "euphoria:ch1_p7_q64_silence_of_runes",
+        "euphoria:ch1_p7_q66_where_nature_remembers",
+        "euphoria:ch1_p7_q68_wrong_sky"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Лиорой и прочитать четыре ответа специалистов",
+          "icon": "minecraft:written_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Приложить пластину Вардена и найти гребень совпадающего контура (головоломка «Четыре слоя»)",
+          "icon": "minecraft:iron_ingot"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 33.0,
+      "y": -2.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q69_four_parts_one_whole_craft1",
+      "title": "Работа 1/3",
+      "subtitle": "Четыре части одного целого",
+      "icon": "minecraft:cartography_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q69_four_parts_one_whole_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Пойти в картографическую комнату к Ивару",
+          "icon": "minecraft:cartography_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Наложить на карту азимут Ориона",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Наложить карту направлений Рейнара",
+          "icon": "minecraft:oak_leaves"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 36.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q69_four_parts_one_whole_craft2",
+      "title": "Работа 2/3",
+      "subtitle": "Четыре части одного целого",
+      "icon": "minecraft:writable_book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q69_four_parts_one_whole_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Применить перевод Селены и выбрать одну из трёх долин",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить точку на карте",
+          "icon": "minecraft:filled_map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подняться на сторожевую вышку и сверить точку с детектором",
+          "icon": "minecraft:compass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 39.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q69_four_parts_one_whole_craft3",
+      "title": "Работа 3/3",
+      "subtitle": "Четыре части одного целого",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q69_four_parts_one_whole_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Рассказать Лиоре результат и помочь составить общий отчёт"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подготовиться к выходу: взять у Гуннара кошки и верёвки",
+          "icon": "minecraft:lead"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 42.0,
+      "y": 0.0
     },
     {
       "id": "euphoria:ch1_p7_q69_four_parts_one_whole",
       "title": "Четыре части одного целого",
       "subtitle": "Four Parts of One Whole",
       "icon": "minecraft:cartography_table",
-      "x": 16,
-      "y": 0,
+      "x": 45.0,
+      "y": 0.0,
       "dependencies": [
-        "euphoria:ch1_p7_q62_purposeless_mechanism",
-        "euphoria:ch1_p7_q64_silence_of_runes",
-        "euphoria:ch1_p7_q66_where_nature_remembers",
-        "euphoria:ch1_p7_q68_wrong_sky"
+        "euphoria:ch1_p7_q69_four_parts_one_whole_craft3"
       ],
       "description": [
         "Когда все четыре линии закрыты, Лиора зовёт игрока в Яр. Каждый специалист прислал ей свой вывод, и каждый уверен, что его кусок главный.",
@@ -729,84 +1601,24 @@
           "type": "checkmark",
           "title": "Прочитать записку Лиоры и вернуться в Яр",
           "icon": "minecraft:paper"
-        },
-        {
-          "type": "checkmark",
-          "title": "Поговорить с Лиорой и прочитать четыре ответа специалистов",
-          "icon": "minecraft:written_book"
-        },
-        {
-          "type": "checkmark",
-          "title": "Пойти в картографическую комнату к Ивару",
-          "icon": "minecraft:cartography_table"
-        },
-        {
-          "type": "checkmark",
-          "title": "Наложить на карту азимут Ориона",
-          "icon": "minecraft:spyglass"
-        },
-        {
-          "type": "checkmark",
-          "title": "Наложить карту направлений Рейнара",
-          "icon": "minecraft:oak_leaves"
-        },
-        {
-          "type": "checkmark",
-          "title": "Применить перевод Селены и выбрать одну из трёх долин",
-          "icon": "minecraft:writable_book"
-        },
-        {
-          "type": "checkmark",
-          "title": "Приложить пластину Вардена и найти гребень совпадающего контура (головоломка «Четыре слоя»)",
-          "icon": "minecraft:iron_ingot"
-        },
-        {
-          "type": "checkmark",
-          "title": "Отметить точку на карте",
-          "icon": "minecraft:filled_map"
-        },
-        {
-          "type": "checkmark",
-          "title": "Подняться на сторожевую вышку и сверить точку с детектором",
-          "icon": "minecraft:compass"
-        },
-        {
-          "type": "checkmark",
-          "title": "Рассказать Лиоре результат и помочь составить общий отчёт"
-        },
-        {
-          "type": "checkmark",
-          "title": "Подготовиться к выходу: взять у Гуннара кошки и верёвки",
-          "icon": "minecraft:lead"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 250
+          "type": "zlotie",
+          "amount": 21
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p7_q70_observatory",
-      "title": "Обсерватория",
-      "subtitle": "The Observatory",
-      "icon": "minecraft:chiseled_stone_bricks",
-      "shape": "diamond",
-      "size": 1.25,
-      "x": 18,
-      "y": 0,
+      "id": "euphoria:ch1_p7_q70_observatory_intel1",
+      "title": "Разведка 1/3",
+      "subtitle": "Обсерватория",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p7_q69_four_parts_one_whole"
-      ],
-      "description": [
-        "Игрок, Ивар и второй спутник выходят из Яра к найденной точке. Подъём идёт по Старому карнизу: древней дороге, высеченной в скале, со стёртыми знаками E34-E37 на мильных камнях. Ночь они проводят в Седле Венца, в тумане.",
-        "",
-        "На рассвете из скалы проступает купол древней обсерватории. У входа четыре механизма доступа, по одному на каждое направление: пластинчатый затвор, рунная панель, живая печать и звёздный указатель. Каждый даёт пробный отклик и останавливается. «Каждый замок ждёт своего человека. И мы знаем, кого».",
-        "",
-        "В Яре Лиора уже держит четыре письма: специалисты, прочитав отчёт, сами согласились приехать. Финал Акта VII, открывается Акт VIII.",
-        "",
-        "Награда по сюжету: титул «Тот, кто собрал четверых», диск «Те, кто помнит», зарисовка фасада, запись «Древняя обсерватория: местоположение известно»."
       ],
       "tasks": [
         {
@@ -822,7 +1634,28 @@
           "type": "checkmark",
           "title": "Пройти карниз: два обвала с кошками",
           "icon": "minecraft:lead"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 48.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q70_observatory_intel2",
+      "title": "Разведка 2/3",
+      "subtitle": "Обсерватория",
+      "icon": "minecraft:chiseled_stone_bricks",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q70_observatory_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Осмотреть три мильных камня со знаками",
@@ -836,22 +1669,30 @@
         },
         {
           "type": "checkmark",
-          "title": "Переночевать в лагере",
-          "icon": "minecraft:white_bed"
-        },
-        {
-          "type": "checkmark",
-          "title": "На рассвете увидеть обсерваторию"
-        },
-        {
-          "type": "checkmark",
-          "title": "Перейти по старому каменному мосту к передней площадке"
-        },
-        {
-          "type": "checkmark",
           "title": "Осмотреть пластинчатый затвор (E34) и попробовать пластину",
           "icon": "minecraft:iron_ingot"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 51.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q70_observatory_intel3",
+      "title": "Разведка 3/3",
+      "subtitle": "Обсерватория",
+      "icon": "minecraft:chiseled_tuff",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q70_observatory_intel2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Осмотреть рунную панель (E35) и попробовать тройку",
@@ -864,25 +1705,93 @@
         },
         {
           "type": "checkmark",
-          "title": "Осмотреть звёздный указатель (E37) и попробовать повернуть кольца",
-          "icon": "minecraft:clock"
-        },
+          "title": "Прочитать четыре письма-согласия",
+          "icon": "minecraft:written_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 54.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q70_observatory_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Обсерватория",
+      "icon": "minecraft:chest",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q69_four_parts_one_whole"
+      ],
+      "tasks": [
         {
           "type": "item",
           "item": "minecraft:paper",
           "count": 1,
           "consume": true,
           "title": "Зарисовать фасад и механизмы"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 48.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q70_observatory_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Обсерватория",
+      "icon": "minecraft:white_bed",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q70_observatory_intel3",
+        "euphoria:ch1_p7_q70_observatory_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Переночевать в лагере",
+          "icon": "minecraft:white_bed"
         },
         {
           "type": "checkmark",
-          "title": "Вернуться в Яр и поговорить с Лиорой"
+          "title": "На рассвете увидеть обсерваторию"
         },
         {
           "type": "checkmark",
-          "title": "Прочитать четыре письма-согласия",
-          "icon": "minecraft:written_book"
-        },
+          "title": "Перейти по старому каменному мосту к передней площадке"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 57.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q70_observatory_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Обсерватория",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q70_observatory_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Ночью подняться на вышку"
@@ -890,8 +1799,49 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 400
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 60.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p7_q70_observatory",
+      "title": "Обсерватория",
+      "subtitle": "The Observatory",
+      "icon": "minecraft:chiseled_stone_bricks",
+      "shape": "diamond",
+      "size": 1.25,
+      "x": 63.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q70_observatory_craft2"
+      ],
+      "description": [
+        "Игрок, Ивар и второй спутник выходят из Яра к найденной точке. Подъём идёт по Старому карнизу: древней дороге, высеченной в скале, со стёртыми знаками E34-E37 на мильных камнях. Ночь они проводят в Седле Венца, в тумане.",
+        "",
+        "На рассвете из скалы проступает купол древней обсерватории. У входа четыре механизма доступа, по одному на каждое направление: пластинчатый затвор, рунная панель, живая печать и звёздный указатель. Каждый даёт пробный отклик и останавливается. «Каждый замок ждёт своего человека. И мы знаем, кого».",
+        "",
+        "В Яре Лиора уже держит четыре письма: специалисты, прочитав отчёт, сами согласились приехать. Финал Акта VII, открывается Акт VIII.",
+        "",
+        "Награда по сюжету: титул «Тот, кто собрал четверых», диск «Те, кто помнит», зарисовка фасада, запись «Древняя обсерватория: местоположение известно»."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть звёздный указатель (E37) и попробовать повернуть кольца",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вернуться в Яр и поговорить с Лиорой"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 33
         }
       ]
     },
@@ -901,8 +1851,8 @@
       "subtitle": "Varden's Apprentice",
       "icon": "minecraft:grindstone",
       "shape": "square",
-      "x": 2,
-      "y": 2,
+      "x": 27.0,
+      "y": -2.0,
       "dependencies": [
         "euphoria:ch1_p7_q62_purposeless_mechanism"
       ],
@@ -942,8 +1892,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 90
+          "type": "zlotie",
+          "amount": 8
         }
       ]
     },
@@ -953,8 +1903,8 @@
       "subtitle": "Letters to Nowhere",
       "icon": "minecraft:writable_book",
       "shape": "square",
-      "x": 6,
-      "y": 2,
+      "x": 24.0,
+      "y": -1.0,
       "dependencies": [
         "euphoria:ch1_p7_q64_silence_of_runes"
       ],
@@ -990,8 +1940,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 90
+          "type": "zlotie",
+          "amount": 8
         }
       ]
     },
@@ -1001,8 +1951,8 @@
       "subtitle": "Einar's Diary",
       "icon": "minecraft:written_book",
       "shape": "square",
-      "x": 10,
-      "y": 2,
+      "x": 30.0,
+      "y": -1.0,
       "dependencies": [
         "euphoria:ch1_p7_q66_where_nature_remembers"
       ],
@@ -1041,8 +1991,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 110
+          "type": "zlotie",
+          "amount": 9
         }
       ]
     },
@@ -1052,8 +2002,8 @@
       "subtitle": "The Comet No One Saw",
       "icon": "minecraft:firework_rocket",
       "shape": "square",
-      "x": 14,
-      "y": 2,
+      "x": 33.0,
+      "y": 2.0,
       "dependencies": [
         "euphoria:ch1_p7_q68_wrong_sky"
       ],
@@ -1088,8 +2038,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 90
+          "type": "zlotie",
+          "amount": 8
         }
       ]
     },
@@ -1099,8 +2049,8 @@
       "subtitle": "The Wrong Star",
       "icon": "minecraft:nether_star",
       "shape": "square",
-      "x": 14,
-      "y": 3,
+      "x": 33.0,
+      "y": 0.0,
       "dependencies": [
         "euphoria:ch1_p7_q68_wrong_sky"
       ],
@@ -1137,8 +2087,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 150
+          "type": "zlotie",
+          "amount": 12
         }
       ]
     }

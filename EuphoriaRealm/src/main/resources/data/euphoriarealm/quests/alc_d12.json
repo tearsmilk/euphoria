@@ -49,8 +49,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 882
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -59,7 +59,7 @@
       "title": "Двадцать напитков",
       "subtitle": "Twenty Drinks",
       "icon": "minecraft:item_frame",
-      "x": 2.0,
+      "x": 3.0,
       "y": 0.0,
       "description": [
         "Первая полка витрины. Елисей просит двадцать разных напитков, неважно какого качества, лишь бы разные.",
@@ -93,8 +93,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 888
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -103,7 +103,7 @@
       "title": "Все категории",
       "subtitle": "Every Category",
       "icon": "minecraft:item_frame",
-      "x": 4.0,
+      "x": 6.0,
       "y": 0.0,
       "description": [
         "Вторая полка - по одному напитку каждой из девяти категорий: пиво, вино, сидр, медовуха, крепкий, ликёр, купаж, региональный, легендарный. Легендарную полку Елисей пока держит пустой.",
@@ -147,8 +147,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 894
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -157,7 +157,7 @@
       "title": "Редкий экземпляр",
       "subtitle": "Rare Specimen",
       "icon": "minecraft:amethyst_shard",
-      "x": 6.0,
+      "x": 9.0,
       "y": 0.0,
       "description": [
         "Елисею нужен первый напиток редкой ступени. Он подскажет, какие из известных игроку напитков редкие.",
@@ -191,23 +191,18 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 900
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
     {
-      "id": "euphoria:alc_q141",
-      "title": "Шесть мест",
-      "subtitle": "Six Places",
-      "icon": "minecraft:map",
-      "x": 8.0,
-      "y": 0.0,
-      "description": [
-        "Елисей знает: в каждом из шести мест Пади есть свой напиток, который делают только из местного сырья. Его нужно найти, понять и повторить.",
-        "",
-        "Требуется: завершённый Акт IV Главы II."
-      ],
+      "id": "euphoria:alc_q141_e1",
+      "title": "Работа 1/3",
+      "subtitle": "Шесть мест",
+      "icon": "minecraft:barrel",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:alc_q140"
       ],
@@ -226,7 +221,28 @@
           "type": "checkmark",
           "title": "Солнечная терраса: напиток Веры",
           "icon": "minecraft:vine"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 12.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:alc_q141_e2",
+      "title": "Работа 2/3",
+      "subtitle": "Шесть мест",
+      "icon": "minecraft:deepslate_bricks",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:alc_q141_e1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Погреба Пади: напиток Платона",
@@ -241,7 +257,33 @@
           "type": "checkmark",
           "title": "Заводская площадка: напиток Аркадия",
           "icon": "minecraft:hopper"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 15.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:alc_q141",
+      "title": "Шесть мест",
+      "subtitle": "Six Places",
+      "icon": "minecraft:map",
+      "x": 18.0,
+      "y": 0.0,
+      "description": [
+        "Елисей знает: в каждом из шести мест Пади есть свой напиток, который делают только из местного сырья. Его нужно найти, понять и повторить.",
+        "",
+        "Требуется: завершённый Акт IV Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q141_e2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Сдать все шесть в витрину",
@@ -250,8 +292,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 906
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -260,7 +302,7 @@
       "title": "Региональные напитки",
       "subtitle": "Regional Drinks",
       "icon": "minecraft:filled_map",
-      "x": 10.0,
+      "x": 21.0,
       "y": 0.0,
       "description": [
         "За пределами Пади растёт тлеющее зерно - тёплое на ощупь даже зимой. Из него и местных культур выходят региональные напитки.",
@@ -299,8 +341,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 912
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -309,7 +351,7 @@
       "title": "Лунная ягода",
       "subtitle": "Moonberry",
       "icon": "minecraft:glow_berries",
-      "x": 12.0,
+      "x": 24.0,
       "y": 0.0,
       "description": [
         "Елисей рассказывает о ягоде, что спеет только в лунную ночь. Её нужно найти, пересадить и собрать до рассвета.",
@@ -348,8 +390,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 918
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -358,7 +400,7 @@
       "title": "Эпическая партия",
       "subtitle": "Epic Batch",
       "icon": "minecraft:diamond",
-      "x": 14.0,
+      "x": 27.0,
       "y": 0.0,
       "description": [
         "Эпический напиток требует всего, чему игрок научился: сортового сырья, нужной культуры, бочки, купажа и чистого анализа.",
@@ -399,8 +441,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 924
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -409,7 +451,7 @@
       "title": "Сто напитков",
       "subtitle": "Hundred Drinks",
       "icon": "minecraft:item_frame",
-      "x": 16.0,
+      "x": 30.0,
       "y": 0.0,
       "description": [
         "Витрина таверны заполнена. Елисей переносит коллекцию в отдельный зал и просит сотню разных напитков.",
@@ -438,8 +480,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 930
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -448,7 +490,7 @@
       "title": "Легендарные рецепты",
       "subtitle": "Legendary Recipes",
       "icon": "minecraft:enchanted_book",
-      "x": 18.0,
+      "x": 33.0,
       "y": 0.0,
       "description": [
         "У Елисея хранятся три легендарных рецепта Пади. Он отдаст их только хранителю погреба: легендарный напиток требует бочки и времени.",
@@ -494,8 +536,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 936
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -504,7 +546,7 @@
       "title": "Шедевр",
       "subtitle": "Masterpiece",
       "icon": "minecraft:nether_star",
-      "x": 20.0,
+      "x": 36.0,
       "y": 0.0,
       "description": [
         "Высшая ступень качества. Ни одной ошибки от поля до бутылки: сортовое сырьё, своя культура, верное окно брожения, чистое сердце, выдержка, купаж, анализ.",
@@ -545,8 +587,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 942
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -555,7 +597,7 @@
       "title": "Двести двадцать",
       "subtitle": "Two Hundred Twenty",
       "icon": "minecraft:item_frame",
-      "x": 22.0,
+      "x": 39.0,
       "y": 0.0,
       "description": [
         "Вся коллекция Пади. Каждый из 220 напитков в зале витрины.",
@@ -579,8 +621,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 948
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -589,7 +631,7 @@
       "title": "Совет дегустаторов",
       "subtitle": "Tasting Council",
       "icon": "minecraft:lectern",
-      "x": 24.0,
+      "x": 42.0,
       "y": 0.0,
       "description": [
         "Ульяна собирает совет мастеров: Мирон, Вера, Тихон и Ксения. Они смотрят журнал, витрину и завод. Оценка идёт по виду, аромату и записям, никто ничего не пьёт.",
@@ -630,8 +672,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 954
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -640,7 +682,7 @@
       "title": "Легенда ремесла",
       "subtitle": "Legend of the Craft",
       "icon": "minecraft:nether_star",
-      "x": 26.0,
+      "x": 45.0,
       "y": 0.0,
       "shape": "circle",
       "size": 1.25,
@@ -678,8 +720,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 1160
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     }

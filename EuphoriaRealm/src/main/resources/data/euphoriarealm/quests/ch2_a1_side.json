@@ -6,30 +6,46 @@
   "order": 520,
   "quests": [
     {
-      "id": "euphoria:ch2_a1_s01_old_tools",
-      "title": "Старые инструменты",
-      "subtitle": "Old Tools",
-      "icon": "minecraft:iron_axe",
-      "x": 0.0,
-      "y": -8.0,
-      "description": [
-        "У Тимофея на стойке висят три отцовских инструмента: пила с выкрошенными зубьями, рубанок с треснувшей колодкой и киянка с болтающейся рукоятью. Он учит менять не инструмент целиком, а только изношенную часть.",
-        "",
-        "Квест CH02_ACT01_S001. Глава II «Эпоха машин», Акт I «Основы ремесла»."
-      ],
+      "id": "euphoria:ch2_a1_s01_old_tools_intel1",
+      "title": "Разведка",
+      "subtitle": "Старые инструменты",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch2_a1_q02_carpenter_s_craft"
       ],
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Возьмите старые инструменты у Тимофея",
-          "icon": "minecraft:book"
-        },
-        {
-          "type": "checkmark",
           "title": "Осмотрите инструменты (0/3)",
           "icon": "minecraft:spyglass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 0.0,
+      "y": -10.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s01_old_tools_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Старые инструменты",
+      "icon": "minecraft:book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a1_s01_old_tools_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Возьмите старые инструменты у Тимофея",
+          "icon": "minecraft:book"
         },
         {
           "type": "checkmark",
@@ -40,7 +56,28 @@
           "type": "checkmark",
           "title": "Изготовьте колодку для рубанка",
           "icon": "minecraft:crafting_table"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": -6.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s01_old_tools_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Старые инструменты",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a1_s01_old_tools_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Изготовьте рукоять и клин для киянки",
@@ -59,25 +96,75 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 44
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": -6.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s01_old_tools",
+      "title": "Старые инструменты",
+      "subtitle": "Old Tools",
+      "icon": "minecraft:iron_axe",
+      "x": 9.0,
+      "y": -4.0,
+      "description": [
+        "У Тимофея на стойке висят три отцовских инструмента: пила с выкрошенными зубьями, рубанок с треснувшей колодкой и киянка с болтающейся рукоятью. Он учит менять не инструмент целиком, а только изношенную часть.",
+        "",
+        "Квест CH02_ACT01_S001. Глава II «Эпоха машин», Акт I «Основы ремесла»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a1_s01_old_tools_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог: «Старые инструменты»",
+          "icon": "minecraft:iron_axe"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 4
         }
       ]
     },
     {
-      "id": "euphoria:ch2_a1_s02_mason_s_order",
-      "title": "Заказ каменщика",
-      "subtitle": "The Mason's Order",
-      "icon": "minecraft:stone_bricks",
-      "x": 0.0,
-      "y": -6.0,
-      "description": [
-        "Гордей ставит амбар на каменном цоколе, и Агнии одной не успеть до осени. Нужна партия разного камня — тёсаный для стен, гранит для углов, плиты для пола и основания под столбы.",
-        "",
-        "Каждый камень делается по-своему, и Агния объясняет, почему порода решает, где он встанет.",
-        "",
-        "Квест CH02_ACT01_S002. Глава II «Эпоха машин», Акт I «Основы ремесла»."
+      "id": "euphoria:ch2_a1_s02_mason_s_order_intel1",
+      "title": "Разведка",
+      "subtitle": "Заказ каменщика",
+      "icon": "minecraft:player_head",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a1_q03_stone_tool"
       ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорите с Агнией",
+          "icon": "minecraft:player_head"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 0.0,
+      "y": -6.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s02_mason_s_order_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Заказ каменщика",
+      "icon": "minecraft:oak_sign",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch2_a1_q03_stone_tool"
       ],
@@ -86,16 +173,6 @@
           "type": "checkmark",
           "title": "Наколите каменные заготовки",
           "icon": "minecraft:oak_sign"
-        },
-        {
-          "type": "checkmark",
-          "title": "Обтешите камень для стен (0/16)",
-          "icon": "minecraft:stone_bricks"
-        },
-        {
-          "type": "checkmark",
-          "title": "Обтешите гранит для углов (0/4)",
-          "icon": "minecraft:stone_bricks"
         },
         {
           "type": "item",
@@ -112,39 +189,150 @@
           "count": 2,
           "consume": false,
           "icon": "minecraft:stone_bricks"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": -8.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s02_mason_s_order_craft1",
+      "title": "Работа",
+      "subtitle": "Заказ каменщика",
+      "icon": "minecraft:stone_bricks",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a1_s02_mason_s_order_intel1",
+        "euphoria:ch2_a1_s02_mason_s_order_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Обтешите камень для стен (0/16)",
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обтешите гранит для углов (0/4)",
+          "icon": "minecraft:stone_bricks"
         },
         {
           "type": "checkmark",
           "title": "Сложите камень у колышков амбара",
           "icon": "minecraft:stone_bricks"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": -4.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s02_mason_s_order",
+      "title": "Заказ каменщика",
+      "subtitle": "The Mason's Order",
+      "icon": "minecraft:stone_bricks",
+      "x": 6.0,
+      "y": -4.0,
+      "description": [
+        "Гордей ставит амбар на каменном цоколе, и Агнии одной не успеть до осени. Нужна партия разного камня — тёсаный для стен, гранит для углов, плиты для пола и основания под столбы.",
+        "",
+        "Каждый камень делается по-своему, и Агния объясняет, почему порода решает, где он встанет.",
+        "",
+        "Квест CH02_ACT01_S002. Глава II «Эпоха машин», Акт I «Основы ремесла»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a1_s02_mason_s_order_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
-          "title": "Поговорите с Агнией",
+          "title": "Подвести итог: «Заказ каменщика»",
+          "icon": "minecraft:stone_bricks"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch2_a1_s03_nothing_goes_waste_intel1",
+      "title": "Разведка",
+      "subtitle": "Древесина не пропадает",
+      "icon": "minecraft:player_head",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a1_q02_carpenter_s_craft"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорите с Тимофеем",
           "icon": "minecraft:player_head"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 48
+          "type": "zlotie",
+          "amount": 1
         }
-      ]
+      ],
+      "x": 0.0,
+      "y": -2.0
     },
     {
-      "id": "euphoria:ch2_a1_s03_nothing_goes_waste",
-      "title": "Древесина не пропадает",
-      "subtitle": "Nothing Goes to Waste",
-      "icon": "minecraft:charcoal",
-      "x": 0.0,
-      "y": -4.0,
-      "description": [
-        "За сараем Тимофея годами растёт гора опилок, которую он считал мусором. Вместе с игроком он разбирается, что из отходов выходит уголь, топливные брикеты, кора для Нины и компост для огорода.",
-        "",
-        "Квест CH02_ACT01_S003. Глава II «Эпоха машин», Акт I «Основы ремесла»."
-      ],
+      "id": "euphoria:ch2_a1_s03_nothing_goes_waste_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Древесина не пропадает",
+      "icon": "minecraft:raw_iron",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch2_a1_q02_carpenter_s_craft"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Переработайте кору в компостере",
+          "item": "minecraft:raw_iron",
+          "count": 4,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 0.0,
+      "y": -4.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s03_nothing_goes_waste_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Древесина не пропадает",
+      "icon": "minecraft:oak_sign",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a1_s03_nothing_goes_waste_intel1",
+        "euphoria:ch2_a1_s03_nothing_goes_waste_gather1"
       ],
       "tasks": [
         {
@@ -161,35 +349,69 @@
           "type": "checkmark",
           "title": "Сделайте топливные брикеты (0/2)",
           "icon": "minecraft:crafting_table"
-        },
-        {
-          "type": "checkmark",
-          "title": "Отнесите кору Нине (0/8)",
-          "icon": "minecraft:item_frame"
-        },
-        {
-          "type": "item",
-          "title": "Переработайте кору в компостере",
-          "item": "minecraft:raw_iron",
-          "count": 4,
-          "consume": false,
-          "icon": "minecraft:raw_iron"
-        },
-        {
-          "type": "checkmark",
-          "title": "Сравните брикет и уголь в печи (0/2)",
-          "icon": "minecraft:spyglass"
-        },
-        {
-          "type": "checkmark",
-          "title": "Поговорите с Тимофеем",
-          "icon": "minecraft:player_head"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 52
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": -2.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s03_nothing_goes_waste_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Древесина не пропадает",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a1_s03_nothing_goes_waste_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сравните брикет и уголь в печи (0/2)",
+          "icon": "minecraft:spyglass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 6.0,
+      "y": -2.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s03_nothing_goes_waste",
+      "title": "Древесина не пропадает",
+      "subtitle": "Nothing Goes to Waste",
+      "icon": "minecraft:charcoal",
+      "x": 9.0,
+      "y": -2.0,
+      "description": [
+        "За сараем Тимофея годами растёт гора опилок, которую он считал мусором. Вместе с игроком он разбирается, что из отходов выходит уголь, топливные брикеты, кора для Нины и компост для огорода.",
+        "",
+        "Квест CH02_ACT01_S003. Глава II «Эпоха машин», Акт I «Основы ремесла»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a1_s03_nothing_goes_waste_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Отнесите кору Нине (0/8)",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 4
         }
       ]
     },
@@ -199,7 +421,7 @@
       "subtitle": "The Smith's Trouble",
       "icon": "minecraft:flint_and_steel",
       "x": 0.0,
-      "y": -2.0,
+      "y": 0.0,
       "description": [
         "У Остапа в один день встала вся кузня: порвались мехи, прогорел колосник, развалились клещи. Починить замкнутый круг может только игрок со своим горном — найти сломанное и заменить лишь его.",
         "",
@@ -242,23 +464,18 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 56
+          "type": "zlotie",
+          "amount": 5
         }
       ]
     },
     {
-      "id": "euphoria:ch2_a1_s05_heavy_order",
-      "title": "Тяжёлый заказ",
-      "subtitle": "The Heavy Order",
-      "icon": "minecraft:iron_nugget",
-      "x": 0.0,
-      "y": 0.0,
-      "description": [
-        "К зиме деревня перекрывает общий амбар, и Тимофею нужен крепёж, много. Остап даёт половину железа и берёт половину работы, но подсказывает думать не как ковать больше, а как ковать быстрее — гвоздильней.",
-        "",
-        "Квест CH02_ACT01_S005. Глава II «Эпоха машин», Акт I «Основы ремесла»."
-      ],
+      "id": "euphoria:ch2_a1_s05_heavy_order_e1",
+      "title": "Работа 1/3",
+      "subtitle": "Тяжёлый заказ",
+      "icon": "minecraft:book",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch2_a1_q06_small_parts"
       ],
@@ -277,7 +494,28 @@
           "type": "checkmark",
           "title": "Выкуйте гвозди (0/60)",
           "icon": "minecraft:oak_sign"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 2.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s05_heavy_order_e2",
+      "title": "Работа 2/3",
+      "subtitle": "Тяжёлый заказ",
+      "icon": "minecraft:item_frame",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a1_s05_heavy_order_e1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Отнесите гвозди Тимофею к амбару",
@@ -292,7 +530,33 @@
           "type": "checkmark",
           "title": "Отнесите остальной крепёж Тимофею",
           "icon": "minecraft:item_frame"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s05_heavy_order",
+      "title": "Тяжёлый заказ",
+      "subtitle": "The Heavy Order",
+      "icon": "minecraft:iron_nugget",
+      "x": 6.0,
+      "y": 0.0,
+      "description": [
+        "К зиме деревня перекрывает общий амбар, и Тимофею нужен крепёж, много. Остап даёт половину железа и берёт половину работы, но подсказывает думать не как ковать больше, а как ковать быстрее — гвоздильней.",
+        "",
+        "Квест CH02_ACT01_S005. Глава II «Эпоха машин», Акт I «Основы ремесла»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a1_s05_heavy_order_e2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Расскажите Остапу, как всё прошло",
@@ -301,8 +565,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 60
+          "type": "zlotie",
+          "amount": 5
         }
       ]
     },
@@ -312,7 +576,7 @@
       "subtitle": "The Creaking Gear Train",
       "icon": "minecraft:iron_ingot",
       "x": 0.0,
-      "y": 2.0,
+      "y": 4.0,
       "description": [
         "После демонстрации паромный ворот Луки начал скрипеть, и Лука готов выбросить большую шестерню как самую старую. На деле сломано другое — разбитая втулка, сколотые зубья малой шестерни, треснувший вал и ослабший крепёж; нужно найти и заменить только повреждённое.",
         "",
@@ -358,23 +622,18 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 64
+          "type": "zlotie",
+          "amount": 5
         }
       ]
     },
     {
-      "id": "euphoria:ch2_a1_s07_water_finds_its",
-      "title": "Вода найдёт дорогу",
-      "subtitle": "Water Finds Its Way",
-      "icon": "minecraft:oak_fence_gate",
-      "x": 0.0,
-      "y": 4.0,
-      "description": [
-        "Огородный канал Варвары пересох: затвор у плотины сгнил, русло занесло илом, береговую стенку размыло. Еремей помнит устройство затвора — вдвоём можно расчистить русло, укрепить стенку камнем и снова пустить воду.",
-        "",
-        "Квест CH02_ACT01_S007. Глава II «Эпоха машин», Акт I «Основы ремесла»."
-      ],
+      "id": "euphoria:ch2_a1_s07_water_finds_its_intel1",
+      "title": "Разведка",
+      "subtitle": "Вода найдёт дорогу",
+      "icon": "minecraft:player_head",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch2_a1_q12_power_water"
       ],
@@ -388,7 +647,28 @@
           "type": "checkmark",
           "title": "Осмотреть плотину и канал с Еремеем",
           "icon": "minecraft:spyglass"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 6.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s07_water_finds_its_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Вода найдёт дорогу",
+      "icon": "minecraft:oak_sign",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a1_s07_water_finds_its_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Расчистить русло канала от ила и веток",
@@ -403,7 +683,28 @@
           "type": "checkmark",
           "title": "Изготовить дубовый затвор на скобах",
           "icon": "minecraft:crafting_table"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 2.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s07_water_finds_its_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Вода найдёт дорогу",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a1_s07_water_finds_its_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Изготовить брус-рычаг для затвора",
@@ -418,7 +719,33 @@
           "type": "checkmark",
           "title": "Пустить воду в канал",
           "icon": "minecraft:water_bucket"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 2.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s07_water_finds_its",
+      "title": "Вода найдёт дорогу",
+      "subtitle": "Water Finds Its Way",
+      "icon": "minecraft:oak_fence_gate",
+      "x": 9.0,
+      "y": 0.0,
+      "description": [
+        "Огородный канал Варвары пересох: затвор у плотины сгнил, русло занесло илом, береговую стенку размыло. Еремей помнит устройство затвора — вдвоём можно расчистить русло, укрепить стенку камнем и снова пустить воду.",
+        "",
+        "Квест CH02_ACT01_S007. Глава II «Эпоха машин», Акт I «Основы ремесла»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a1_s07_water_finds_its_craft2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Показать Варваре наполненный канал",
@@ -427,23 +754,18 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 68
+          "type": "zlotie",
+          "amount": 6
         }
       ]
     },
     {
-      "id": "euphoria:ch2_a1_s08_master_s_helper",
-      "title": "Помощница мастера",
-      "subtitle": "The Master's Helper",
-      "icon": "minecraft:leather",
-      "x": 0.0,
-      "y": 6.0,
-      "description": [
-        "Алексия хочет научиться помогать по-настоящему, а не только подсказывать. Нина берётся учить их вдвоём: Алексия размечает и считает стежки, игрок режет и шьёт — вместе они сошьют инструментальную скатку.",
-        "",
-        "Квест CH02_ACT01_S008. Глава II «Эпоха машин», Акт I «Основы ремесла»."
-      ],
+      "id": "euphoria:ch2_a1_s08_master_s_helper_intel1",
+      "title": "Разведка",
+      "subtitle": "Помощница мастера",
+      "icon": "minecraft:compass",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch2_a1_q13_transmission"
       ],
@@ -457,7 +779,28 @@
           "type": "checkmark",
           "title": "Выслушать урок разметки и счёта стежков",
           "icon": "minecraft:player_head"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 8.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s08_master_s_helper_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Помощница мастера",
+      "icon": "minecraft:oak_sign",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a1_s08_master_s_helper_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Подготовить свою кожу для скатки",
@@ -472,12 +815,59 @@
           "type": "checkmark",
           "title": "Раскроить кожу",
           "icon": "minecraft:oak_sign"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 4.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s08_master_s_helper_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Помощница мастера",
+      "icon": "minecraft:oak_sign",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a1_s08_master_s_helper_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Прошить инструментальную скатку",
           "icon": "minecraft:oak_sign"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 6.0,
+      "y": 4.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s08_master_s_helper",
+      "title": "Помощница мастера",
+      "subtitle": "The Master's Helper",
+      "icon": "minecraft:leather",
+      "x": 9.0,
+      "y": 2.0,
+      "description": [
+        "Алексия хочет научиться помогать по-настоящему, а не только подсказывать. Нина берётся учить их вдвоём: Алексия размечает и считает стежки, игрок режет и шьёт — вместе они сошьют инструментальную скатку.",
+        "",
+        "Квест CH02_ACT01_S008. Глава II «Эпоха машин», Акт I «Основы ремесла»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a1_s08_master_s_helper_craft2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Проверить шов вместе с Алексией",
@@ -491,32 +881,22 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 72
+          "type": "zlotie",
+          "amount": 6
         }
       ]
     },
     {
-      "id": "euphoria:ch2_a1_s09_old_mill",
-      "title": "Старая мельница",
-      "subtitle": "The Old Mill",
-      "icon": "minecraft:wheat",
-      "x": 0.0,
-      "y": 8.0,
-      "description": [
-        "Игрок уже сам сделал вал, шестерню и колесо и теперь понимает, что сломано на старой мельнице. Еремей просит честно осмотреть её и составить опись повреждений: главный вал и втулки не сделать без стали, которой в деревне нет — это дорога в Акт II.",
-        "",
-        "Квест CH02_ACT01_S009. Глава II «Эпоха машин», Акт I «Основы ремесла»."
-      ],
+      "id": "euphoria:ch2_a1_s09_old_mill_intel1",
+      "title": "Разведка",
+      "subtitle": "Старая мельница",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch2_a1_q12_power_water"
       ],
       "tasks": [
-        {
-          "type": "checkmark",
-          "title": "Получить ключ от мельницы у Еремея",
-          "icon": "minecraft:book"
-        },
         {
           "type": "checkmark",
           "title": "Осмотреть узлы мельницы (0/6)",
@@ -531,6 +911,32 @@
           "type": "checkmark",
           "title": "Расспросить Остапа о стали для вала и втулок",
           "icon": "minecraft:player_head"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 10.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s09_old_mill_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Старая мельница",
+      "icon": "minecraft:book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a1_s09_old_mill_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить ключ от мельницы у Еремея",
+          "icon": "minecraft:book"
         },
         {
           "type": "checkmark",
@@ -541,12 +947,59 @@
           "type": "checkmark",
           "title": "Составить список будущих работ",
           "icon": "minecraft:paper"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 6.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s09_old_mill_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Старая мельница",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a1_s09_old_mill_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Поставить у старосты печать на опись",
           "icon": "minecraft:paper"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 6.0,
+      "y": 6.0
+    },
+    {
+      "id": "euphoria:ch2_a1_s09_old_mill",
+      "title": "Старая мельница",
+      "subtitle": "The Old Mill",
+      "icon": "minecraft:wheat",
+      "x": 9.0,
+      "y": 4.0,
+      "description": [
+        "Игрок уже сам сделал вал, шестерню и колесо и теперь понимает, что сломано на старой мельнице. Еремей просит честно осмотреть её и составить опись повреждений: главный вал и втулки не сделать без стали, которой в деревне нет — это дорога в Акт II.",
+        "",
+        "Квест CH02_ACT01_S009. Глава II «Эпоха машин», Акт I «Основы ремесла»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a1_s09_old_mill_craft2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Передать опись Еремею",
@@ -555,8 +1008,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 76
+          "type": "zlotie",
+          "amount": 6
         }
       ]
     }

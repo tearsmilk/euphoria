@@ -6,19 +6,12 @@
   "order": 540,
   "quests": [
     {
-      "id": "euphoria:ch2_a2_q16_riches_underfoot",
-      "title": "Богатства под ногами",
-      "subtitle": "Riches Underfoot",
-      "icon": "minecraft:map",
-      "x": 0.0,
-      "y": 0.0,
-      "shape": "circle",
-      "size": 1.25,
-      "description": [
-        "Мастерская растёт быстрее, чем ей хватает железа, и жить случайными находками больше нельзя. Варден отправляет игрока в предгорья, в посёлок Горная Падь, к геологу Ирине, которая знает недра округа лучше всех.",
-        "",
-        "Квест CH02_ACT02_Q016. Глава II «Эпоха машин», Акт II «Горное дело»."
-      ],
+      "id": "euphoria:ch2_a2_q16_riches_underfoot_intel1",
+      "title": "Разведка 1/3",
+      "subtitle": "Богатства под ногами",
+      "icon": "minecraft:player_head",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch2_a1_q15_birth_industry"
       ],
@@ -37,21 +30,32 @@
           "type": "checkmark",
           "title": "Прочитать список сырья",
           "icon": "minecraft:paper"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Взять письмо для Ирины и набросок дороги",
-          "icon": "minecraft:paper"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q16_riches_underfoot_intel2",
+      "title": "Разведка 2/3",
+      "subtitle": "Богатства под ногами",
+      "icon": "minecraft:compass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q16_riches_underfoot_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Добраться до Горной Пади",
           "icon": "minecraft:compass"
-        },
-        {
-          "type": "checkmark",
-          "title": "Передать письмо Ирине",
-          "icon": "minecraft:paper"
         },
         {
           "type": "checkmark",
@@ -62,7 +66,28 @@
           "type": "checkmark",
           "title": "Выслушать Ирину",
           "icon": "minecraft:player_head"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q16_riches_underfoot_intel3",
+      "title": "Разведка 3/3",
+      "subtitle": "Богатства под ногами",
+      "icon": "minecraft:player_head",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q16_riches_underfoot_intel2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Познакомиться с Савелием",
@@ -76,23 +101,77 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 264
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q16_riches_underfoot_craft1",
+      "title": "Работа",
+      "subtitle": "Богатства под ногами",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q16_riches_underfoot_intel3"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Взять письмо для Ирины и набросок дороги",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 9.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q16_riches_underfoot",
+      "title": "Богатства под ногами",
+      "subtitle": "Riches Underfoot",
+      "icon": "minecraft:map",
+      "x": 12.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Мастерская растёт быстрее, чем ей хватает железа, и жить случайными находками больше нельзя. Варден отправляет игрока в предгорья, в посёлок Горная Падь, к геологу Ирине, которая знает недра округа лучше всех.",
+        "",
+        "Квест CH02_ACT02_Q016. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q16_riches_underfoot_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Передать письмо Ирине",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 22
         }
       ]
     },
     {
-      "id": "euphoria:ch2_a2_q17_language_stone",
-      "title": "Язык камня",
-      "subtitle": "The Language of Stone",
-      "icon": "minecraft:iron_axe",
-      "x": 2.0,
-      "y": 0.0,
-      "description": [
-        "Ирина не возьмёт в поле человека, который не отличает один камень от другого. Изучите её коллекцию и признаки залежей, сделайте инструменты геолога и принесите шесть разных образцов.",
-        "",
-        "Квест CH02_ACT02_Q017. Глава II «Эпоха машин», Акт II «Горное дело»."
-      ],
+      "id": "euphoria:ch2_a2_q17_language_stone_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Язык камня",
+      "icon": "minecraft:player_head",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch2_a2_q16_riches_underfoot"
       ],
@@ -111,12 +190,97 @@
           "type": "checkmark",
           "title": "Прочитать «Признаки залежей»",
           "icon": "minecraft:paper"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 15.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q17_language_stone_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Язык камня",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q17_language_stone_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Изучить чертежи молотка и набора проб (0/2)",
           "icon": "minecraft:spyglass"
         },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть молотком руды в учебном карьере (0/2)",
+          "icon": "minecraft:spyglass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 18.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q17_language_stone_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Язык камня",
+      "icon": "minecraft:leather",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q16_riches_underfoot"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Изготовить мешки для образцов",
+          "item": "minecraft:leather",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:leather"
+        },
+        {
+          "type": "item",
+          "title": "Отобрать образцы пород",
+          "item": "minecraft:raw_iron",
+          "count": 6,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 15.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q17_language_stone_craft1",
+      "title": "Работа",
+      "subtitle": "Язык камня",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q17_language_stone_intel2",
+        "euphoria:ch2_a2_q17_language_stone_gather1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Изготовить геологический молоток",
@@ -128,32 +292,6 @@
           "icon": "minecraft:crafting_table"
         },
         {
-          "type": "item",
-          "title": "Изготовить мешки для образцов",
-          "item": "minecraft:leather",
-          "count": 2,
-          "consume": false,
-          "icon": "minecraft:leather"
-        },
-        {
-          "type": "checkmark",
-          "title": "Осмотреть молотком руды в учебном карьере (0/2)",
-          "icon": "minecraft:spyglass"
-        },
-        {
-          "type": "item",
-          "title": "Отобрать образцы пород",
-          "item": "minecraft:raw_iron",
-          "count": 6,
-          "consume": false,
-          "icon": "minecraft:raw_iron"
-        },
-        {
-          "type": "checkmark",
-          "title": "Вернуться к Ирине",
-          "icon": "minecraft:compass"
-        },
-        {
           "type": "checkmark",
           "title": "Классифицировать образцы (0/6)",
           "icon": "minecraft:spyglass"
@@ -161,25 +299,112 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 148
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 21.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q17_language_stone",
+      "title": "Язык камня",
+      "subtitle": "The Language of Stone",
+      "icon": "minecraft:iron_axe",
+      "x": 24.0,
+      "y": 0.0,
+      "description": [
+        "Ирина не возьмёт в поле человека, который не отличает один камень от другого. Изучите её коллекцию и признаки залежей, сделайте инструменты геолога и принесите шесть разных образцов.",
+        "",
+        "Квест CH02_ACT02_Q017. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q17_language_stone_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Вернуться к Ирине",
+          "icon": "minecraft:compass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 12
         }
       ]
     },
     {
-      "id": "euphoria:ch2_a2_q18_on_trail_deposits",
-      "title": "По следам месторождений",
-      "subtitle": "On the Trail of Deposits",
-      "icon": "minecraft:filled_map",
-      "x": 4.0,
-      "y": 0.0,
-      "description": [
-        "Савелий отметил на полевой карте три зоны, где когда-то видели признаки руды. Пройдите их, осмотрите обнажения, соберите образцы и заложите шурфы - из ваших записей Савелий составит первую геологическую карту округа.",
-        "",
-        "Квест CH02_ACT02_Q018. Глава II «Эпоха машин», Акт II «Горное дело»."
-      ],
+      "id": "euphoria:ch2_a2_q18_on_trail_deposits_intel1",
+      "title": "Разведка",
+      "subtitle": "По следам месторождений",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch2_a2_q17_language_stone"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть обнажения (0/6)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти признаки залежей (0/3)",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 27.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q18_on_trail_deposits_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "По следам месторождений",
+      "icon": "minecraft:raw_iron",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q17_language_stone"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Отобрать поверхностные образцы",
+          "item": "minecraft:raw_iron",
+          "count": 9,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 27.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q18_on_trail_deposits_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "По следам месторождений",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q18_on_trail_deposits_intel1",
+        "euphoria:ch2_a2_q18_on_trail_deposits_gather1"
       ],
       "tasks": [
         {
@@ -196,25 +421,28 @@
           "type": "checkmark",
           "title": "Посетить зоны разведки (0/3)",
           "icon": "minecraft:compass"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Осмотреть обнажения (0/6)",
-          "icon": "minecraft:spyglass"
-        },
-        {
-          "type": "checkmark",
-          "title": "Найти признаки залежей (0/3)",
-          "icon": "minecraft:paper"
-        },
-        {
-          "type": "item",
-          "title": "Отобрать поверхностные образцы",
-          "item": "minecraft:raw_iron",
-          "count": 9,
-          "consume": false,
-          "icon": "minecraft:raw_iron"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 30.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q18_on_trail_deposits_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "По следам месторождений",
+      "icon": "minecraft:raw_iron",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q18_on_trail_deposits_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Заложить шурфы (0/3)",
@@ -229,7 +457,33 @@
           "type": "checkmark",
           "title": "Составить геологическую карту",
           "icon": "minecraft:paper"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 33.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q18_on_trail_deposits",
+      "title": "По следам месторождений",
+      "subtitle": "On the Trail of Deposits",
+      "icon": "minecraft:filled_map",
+      "x": 36.0,
+      "y": 0.0,
+      "description": [
+        "Савелий отметил на полевой карте три зоны, где когда-то видели признаки руды. Пройдите их, осмотрите обнажения, соберите образцы и заложите шурфы - из ваших записей Савелий составит первую геологическую карту округа.",
+        "",
+        "Квест CH02_ACT02_Q018. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q18_on_trail_deposits_craft2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Передать карту и образцы Ирине",
@@ -238,27 +492,46 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 152
+          "type": "zlotie",
+          "amount": 13
         }
       ]
     },
     {
-      "id": "euphoria:ch2_a2_q19_proving_reserves",
-      "title": "Подтверждение запасов",
-      "subtitle": "Proving the Reserves",
-      "icon": "minecraft:raw_iron",
-      "x": 6.0,
-      "y": 0.0,
-      "description": [
-        "Крестик на карте - ещё не месторождение. Ирина научит делать ручной разведочный бур и пробирный стол: пробурите Ржавую гряду, изучите керн и оцените запасы и направление рудного тела.",
-        "",
-        "(ПП: игровые цели восстановлены по описанию квеста.)",
-        "",
-        "Квест CH02_ACT02_Q019. Глава II «Эпоха машин», Акт II «Горное дело»."
-      ],
+      "id": "euphoria:ch2_a2_q19_proving_reserves_intel1",
+      "title": "Разведка",
+      "subtitle": "Подтверждение запасов",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch2_a2_q18_on_trail_deposits"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Изучить образцы керна (0/4)",
+          "icon": "minecraft:spyglass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 39.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q19_proving_reserves_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Подтверждение запасов",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q19_proving_reserves_intel1"
       ],
       "tasks": [
         {
@@ -275,16 +548,32 @@
           "type": "checkmark",
           "title": "Изготовить пробирный стол",
           "icon": "minecraft:crafting_table"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 42.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q19_proving_reserves_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Подтверждение запасов",
+      "icon": "minecraft:raw_iron",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q19_proving_reserves_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Пробурить Ржавую гряду (0/4)",
           "icon": "minecraft:raw_iron"
-        },
-        {
-          "type": "checkmark",
-          "title": "Изучить образцы керна (0/4)",
-          "icon": "minecraft:spyglass"
         },
         {
           "type": "checkmark",
@@ -295,7 +584,35 @@
           "type": "checkmark",
           "title": "Составить отчёт о запасах",
           "icon": "minecraft:paper"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 45.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q19_proving_reserves",
+      "title": "Подтверждение запасов",
+      "subtitle": "Proving the Reserves",
+      "icon": "minecraft:raw_iron",
+      "x": 48.0,
+      "y": 0.0,
+      "description": [
+        "Крестик на карте - ещё не месторождение. Ирина научит делать ручной разведочный бур и пробирный стол: пробурите Ржавую гряду, изучите керн и оцените запасы и направление рудного тела.",
+        "",
+        "(ПП: игровые цели восстановлены по описанию квеста.)",
+        "",
+        "Квест CH02_ACT02_Q019. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q19_proving_reserves_craft2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Передать отчёт Ирине",
@@ -304,25 +621,18 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 156
+          "type": "zlotie",
+          "amount": 13
         }
       ]
     },
     {
-      "id": "euphoria:ch2_a2_q20_first_mine",
-      "title": "Первая шахта",
-      "subtitle": "The First Mine",
-      "icon": "minecraft:oak_log",
-      "x": 8.0,
-      "y": 0.0,
-      "shape": "circle",
-      "size": 1.25,
-      "description": [
-        "Месторождение найдено, но до руды ещё надо дойти. Горный инженер Аглая Стрельцова примет первую шахту по трём правилам надзора: человек входит и выходит, потолок держится, груз доходит до верха - форму шахты выбираете вы.",
-        "",
-        "Квест CH02_ACT02_Q020. Глава II «Эпоха машин», Акт II «Горное дело»."
-      ],
+      "id": "euphoria:ch2_a2_q20_first_mine_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Первая шахта",
+      "icon": "minecraft:player_head",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch2_a2_q19_proving_reserves"
       ],
@@ -341,17 +651,54 @@
           "type": "checkmark",
           "title": "Получить чертёж крепи",
           "icon": "minecraft:paper"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 51.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q20_first_mine_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Первая шахта",
+      "icon": "minecraft:oak_sign",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q20_first_mine_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Узнать у Прохора о местной породе",
           "icon": "minecraft:oak_sign"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Установить знак шахты",
-          "icon": "minecraft:paper"
-        },
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 54.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q20_first_mine_gather1",
+      "title": "Сбор материалов 1/3",
+      "subtitle": "Первая шахта",
+      "icon": "minecraft:oak_log",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q19_proving_reserves"
+      ],
+      "tasks": [
         {
           "type": "item",
           "title": "Заготовить брус",
@@ -375,7 +722,28 @@
           "count": 25,
           "consume": false,
           "icon": "minecraft:iron_nugget"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 51.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q20_first_mine_gather2",
+      "title": "Сбор материалов 2/3",
+      "subtitle": "Первая шахта",
+      "icon": "minecraft:iron_ingot",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q20_first_mine_gather1"
+      ],
+      "tasks": [
         {
           "type": "item",
           "title": "Выковать полосовое железо",
@@ -399,7 +767,28 @@
           "count": 15,
           "consume": false,
           "icon": "minecraft:oak_log"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 54.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q20_first_mine_gather3",
+      "title": "Сбор материалов 3/3",
+      "subtitle": "Первая шахта",
+      "icon": "minecraft:iron_nugget",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q20_first_mine_gather2"
+      ],
+      "tasks": [
         {
           "type": "item",
           "title": "Собрать скобы",
@@ -415,6 +804,33 @@
           "count": 5,
           "consume": false,
           "icon": "minecraft:oak_log"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 57.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q20_first_mine_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Первая шахта",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q20_first_mine_intel2",
+        "euphoria:ch2_a2_q20_first_mine_gather3"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Установить знак шахты",
+          "icon": "minecraft:paper"
         },
         {
           "type": "checkmark",
@@ -425,7 +841,28 @@
           "type": "checkmark",
           "title": "Построить вход в шахту",
           "icon": "minecraft:lever"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 60.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q20_first_mine_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Первая шахта",
+      "icon": "minecraft:raw_iron",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q20_first_mine_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Проложить проход к руде (0/12)",
@@ -440,7 +877,35 @@
           "type": "checkmark",
           "title": "Обеспечить доступ в шахту",
           "icon": "minecraft:oak_sign"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 63.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q20_first_mine",
+      "title": "Первая шахта",
+      "subtitle": "The First Mine",
+      "icon": "minecraft:oak_log",
+      "x": 66.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Месторождение найдено, но до руды ещё надо дойти. Горный инженер Аглая Стрельцова примет первую шахту по трём правилам надзора: человек входит и выходит, потолок держится, груз доходит до верха - форму шахты выбираете вы.",
+        "",
+        "Квест CH02_ACT02_Q020. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q20_first_mine_craft2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Сдать шахту Аглае",
@@ -449,23 +914,18 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 280
+          "type": "zlotie",
+          "amount": 23
         }
       ]
     },
     {
-      "id": "euphoria:ch2_a2_q21_hard_labour",
-      "title": "Тяжёлый труд",
-      "subtitle": "Hard Labour",
-      "icon": "minecraft:iron_pickaxe",
-      "x": 10.0,
-      "y": 0.0,
-      "description": [
-        "Прохор согласился научить настоящей горной работе. Изготовьте горняцкий инструмент, дойдите до жилы, добудьте контрольную партию руды, отделите пустую породу и поднимите всё наверх, ведя учёт времени и инструмента.",
-        "",
-        "Квест CH02_ACT02_Q021. Глава II «Эпоха машин», Акт II «Горное дело»."
-      ],
+      "id": "euphoria:ch2_a2_q21_hard_labour_intel1",
+      "title": "Разведка",
+      "subtitle": "Тяжёлый труд",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch2_a2_q20_first_mine"
       ],
@@ -476,17 +936,38 @@
           "icon": "minecraft:paper"
         },
         {
+          "type": "checkmark",
+          "title": "Добраться до жилы",
+          "icon": "minecraft:compass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 69.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q21_hard_labour_gather1",
+      "title": "Сбор материалов 1/2",
+      "subtitle": "Тяжёлый труд",
+      "icon": "minecraft:iron_nugget",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q20_first_mine"
+      ],
+      "tasks": [
+        {
           "type": "item",
           "title": "Выковать оковки кайла",
           "item": "minecraft:iron_nugget",
           "count": 3,
           "consume": false,
           "icon": "minecraft:iron_nugget"
-        },
-        {
-          "type": "checkmark",
-          "title": "Выковать боёк кувалды",
-          "icon": "minecraft:crafting_table"
         },
         {
           "type": "item",
@@ -497,23 +978,34 @@
           "icon": "minecraft:iron_pickaxe"
         },
         {
-          "type": "checkmark",
-          "title": "Изготовить кувалду",
-          "icon": "minecraft:crafting_table"
-        },
-        {
           "type": "item",
           "title": "Изготовить лампу",
           "item": "minecraft:raw_iron",
           "count": 6,
           "consume": false,
           "icon": "minecraft:raw_iron"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Добраться до жилы",
-          "icon": "minecraft:compass"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 69.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q21_hard_labour_gather2",
+      "title": "Сбор материалов 2/2",
+      "subtitle": "Тяжёлый труд",
+      "icon": "minecraft:raw_iron",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q21_hard_labour_gather1"
+      ],
+      "tasks": [
         {
           "type": "item",
           "title": "Добыть рудный камень",
@@ -521,11 +1013,6 @@
           "count": 192,
           "consume": false,
           "icon": "minecraft:raw_iron"
-        },
-        {
-          "type": "checkmark",
-          "title": "Вынести пустую породу в отвал (0/64)",
-          "icon": "minecraft:oak_sign"
         },
         {
           "type": "item",
@@ -537,21 +1024,71 @@
         },
         {
           "type": "checkmark",
-          "title": "Накопить 64 руды на складе",
-          "icon": "minecraft:raw_iron"
-        },
+          "title": "Подвести итог добычи",
+          "icon": "minecraft:spyglass"
+        }
+      ],
+      "rewards": [
         {
-          "type": "item",
-          "title": "Доставить руду наверх",
-          "item": "minecraft:raw_iron",
-          "count": 192,
-          "consume": false,
-          "icon": "minecraft:raw_iron"
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 72.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q21_hard_labour_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Тяжёлый труд",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q21_hard_labour_intel1",
+        "euphoria:ch2_a2_q21_hard_labour_gather2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выковать боёк кувалды",
+          "icon": "minecraft:crafting_table"
         },
         {
           "type": "checkmark",
-          "title": "Подвести итог добычи",
-          "icon": "minecraft:spyglass"
+          "title": "Изготовить кувалду",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вынести пустую породу в отвал (0/64)",
+          "icon": "minecraft:oak_sign"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 75.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q21_hard_labour_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Тяжёлый труд",
+      "icon": "minecraft:raw_iron",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q21_hard_labour_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Накопить 64 руды на складе",
+          "icon": "minecraft:raw_iron"
         },
         {
           "type": "checkmark",
@@ -561,23 +1098,52 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 164
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 78.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q21_hard_labour",
+      "title": "Тяжёлый труд",
+      "subtitle": "Hard Labour",
+      "icon": "minecraft:iron_pickaxe",
+      "x": 81.0,
+      "y": 0.0,
+      "description": [
+        "Прохор согласился научить настоящей горной работе. Изготовьте горняцкий инструмент, дойдите до жилы, добудьте контрольную партию руды, отделите пустую породу и поднимите всё наверх, ведя учёт времени и инструмента.",
+        "",
+        "Квест CH02_ACT02_Q021. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q21_hard_labour_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Доставить руду наверх",
+          "item": "minecraft:raw_iron",
+          "count": 192,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 14
         }
       ]
     },
     {
-      "id": "euphoria:ch2_a2_q22_birth_drill",
-      "title": "Рождение бура",
-      "subtitle": "Birth of the Drill",
-      "icon": "minecraft:comparator",
-      "x": 12.0,
-      "y": 0.0,
-      "description": [
-        "Тихон Шестак давно мечтает о механическом буре, но ему нечем его крутить. Покажите ему свою механическую сеть, изготовьте все части бура и проведите пробное бурение.",
-        "",
-        "Квест CH02_ACT02_Q022. Глава II «Эпоха машин», Акт II «Горное дело»."
-      ],
+      "id": "euphoria:ch2_a2_q22_birth_drill_intel1",
+      "title": "Разведка",
+      "subtitle": "Рождение бура",
+      "icon": "minecraft:player_head",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch2_a2_q21_hard_labour"
       ],
@@ -589,11 +1155,6 @@
         },
         {
           "type": "checkmark",
-          "title": "Показать механическую сеть (256 SU)",
-          "icon": "minecraft:item_frame"
-        },
-        {
-          "type": "checkmark",
           "title": "Изучить устройство бура (0/3)",
           "icon": "minecraft:spyglass"
         },
@@ -601,17 +1162,28 @@
           "type": "checkmark",
           "title": "Получить чертёж бура",
           "icon": "minecraft:paper"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Изготовить андезитовый корпус",
-          "icon": "minecraft:stone_bricks"
-        },
-        {
-          "type": "checkmark",
-          "title": "Изготовить усиленный вал",
-          "icon": "minecraft:crafting_table"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 84.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q22_birth_drill_gather1",
+      "title": "Сбор материалов 1/2",
+      "subtitle": "Рождение бура",
+      "icon": "minecraft:iron_ingot",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q21_hard_labour"
+      ],
+      "tasks": [
         {
           "type": "item",
           "title": "Изготовить зубья",
@@ -629,23 +1201,34 @@
           "icon": "minecraft:iron_ingot"
         },
         {
-          "type": "checkmark",
-          "title": "Изготовить режущую головку",
-          "icon": "minecraft:crafting_table"
-        },
-        {
           "type": "item",
           "title": "Изготовить направляющие",
           "item": "minecraft:iron_ingot",
           "count": 2,
           "consume": false,
           "icon": "minecraft:iron_ingot"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Изготовить шестерню",
-          "icon": "minecraft:crafting_table"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 84.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q22_birth_drill_gather2",
+      "title": "Сбор материалов 2/2",
+      "subtitle": "Рождение бура",
+      "icon": "minecraft:iron_nugget",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q22_birth_drill_gather1"
+      ],
+      "tasks": [
         {
           "type": "item",
           "title": "Изготовить втулки",
@@ -666,6 +1249,69 @@
           "type": "checkmark",
           "title": "Собрать бур",
           "icon": "minecraft:lever"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 87.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q22_birth_drill_craft1",
+      "title": "Работа 1/3",
+      "subtitle": "Рождение бура",
+      "icon": "minecraft:stone_bricks",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q22_birth_drill_intel1",
+        "euphoria:ch2_a2_q22_birth_drill_gather2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Изготовить андезитовый корпус",
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить усиленный вал",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить режущую головку",
+          "icon": "minecraft:crafting_table"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 90.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q22_birth_drill_craft2",
+      "title": "Работа 2/3",
+      "subtitle": "Рождение бура",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q22_birth_drill_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Изготовить шестерню",
+          "icon": "minecraft:crafting_table"
         },
         {
           "type": "checkmark",
@@ -676,7 +1322,28 @@
           "type": "checkmark",
           "title": "Подать вращение (16 об/мин)",
           "icon": "minecraft:lever"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 93.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q22_birth_drill_craft3",
+      "title": "Работа 3/3",
+      "subtitle": "Рождение бура",
+      "icon": "minecraft:raw_iron",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q22_birth_drill_craft2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Пробное бурение: руда (0/4)",
@@ -695,25 +1362,49 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 168
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 96.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q22_birth_drill",
+      "title": "Рождение бура",
+      "subtitle": "Birth of the Drill",
+      "icon": "minecraft:comparator",
+      "x": 99.0,
+      "y": 0.0,
+      "description": [
+        "Тихон Шестак давно мечтает о механическом буре, но ему нечем его крутить. Покажите ему свою механическую сеть, изготовьте все части бура и проведите пробное бурение.",
+        "",
+        "Квест CH02_ACT02_Q022. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q22_birth_drill_craft3"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Показать механическую сеть (256 SU)",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 14
         }
       ]
     },
     {
-      "id": "euphoria:ch2_a2_q23_machine_underground",
-      "title": "Машина под землёй",
-      "subtitle": "Machine Underground",
-      "icon": "minecraft:piston",
-      "x": 14.0,
-      "y": 0.0,
-      "description": [
-        "Бур работает, но его приходится носить на руках. Тихон предлагает буровую установку: буры на несущей раме, которую двигает механический поршень, и ящик для добытого.",
-        "",
-        "(ПП: игровые цели восстановлены по описанию квеста.)",
-        "",
-        "Квест CH02_ACT02_Q023. Глава II «Эпоха машин», Акт II «Горное дело»."
-      ],
+      "id": "euphoria:ch2_a2_q23_machine_underground_intel1",
+      "title": "Разведка",
+      "subtitle": "Машина под землёй",
+      "icon": "minecraft:player_head",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch2_a2_q22_birth_drill"
       ],
@@ -732,7 +1423,28 @@
           "type": "checkmark",
           "title": "Получить чертёж буровой установки",
           "icon": "minecraft:paper"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 102.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q23_machine_underground_gather1",
+      "title": "Сбор материалов 1/2",
+      "subtitle": "Машина под землёй",
+      "icon": "minecraft:raw_iron",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q22_birth_drill"
+      ],
+      "tasks": [
         {
           "type": "item",
           "title": "Изготовить буры",
@@ -741,6 +1453,64 @@
           "consume": false,
           "icon": "minecraft:raw_iron"
         },
+        {
+          "type": "checkmark",
+          "title": "Изготовить ящик для добытого",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать установку в шахте",
+          "icon": "minecraft:lever"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 102.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q23_machine_underground_gather2",
+      "title": "Сбор материалов 2/2",
+      "subtitle": "Машина под землёй",
+      "icon": "minecraft:oak_sign",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q23_machine_underground_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Провести пробную добычу",
+          "icon": "minecraft:oak_sign"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 105.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q23_machine_underground_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Машина под землёй",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q23_machine_underground_intel1",
+        "euphoria:ch2_a2_q23_machine_underground_gather2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Изготовить несущую раму",
@@ -755,22 +1525,28 @@
           "type": "checkmark",
           "title": "Изготовить механический поршень",
           "icon": "minecraft:crafting_table"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Изготовить ящик для добытого",
-          "icon": "minecraft:crafting_table"
-        },
-        {
-          "type": "checkmark",
-          "title": "Собрать установку в шахте",
-          "icon": "minecraft:lever"
-        },
-        {
-          "type": "checkmark",
-          "title": "Провести пробную добычу",
-          "icon": "minecraft:oak_sign"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 108.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q23_machine_underground_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Машина под землёй",
+      "icon": "minecraft:oak_sign",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q23_machine_underground_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Устранить замечания Аглаи",
@@ -779,37 +1555,81 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 172
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 111.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q23_machine_underground",
+      "title": "Машина под землёй",
+      "subtitle": "Machine Underground",
+      "icon": "minecraft:piston",
+      "x": 114.0,
+      "y": 0.0,
+      "description": [
+        "Бур работает, но его приходится носить на руках. Тихон предлагает буровую установку: буры на несущей раме, которую двигает механический поршень, и ящик для добытого.",
+        "",
+        "(ПП: игровые цели восстановлены по описанию квеста.)",
+        "",
+        "Квест CH02_ACT02_Q023. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q23_machine_underground_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог: «Машина под землёй»",
+          "icon": "minecraft:piston"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 14
         }
       ]
     },
     {
-      "id": "euphoria:ch2_a2_q24_between_depth_surface",
-      "title": "Между глубиной и поверхностью",
-      "subtitle": "Between Depth and Surface",
-      "icon": "minecraft:chain",
-      "x": 16.0,
-      "y": 0.0,
-      "description": [
-        "Руда поднимается наверх по-прежнему руками. Григорий Ладыгин с канатного двора учит ставить подъёмник: барабан, канат, ролики, крюк и грузовую платформу - сначала сделать всё самому, потом поднять первую партию руды.",
-        "",
-        "Квест CH02_ACT02_Q024. Глава II «Эпоха машин», Акт II «Горное дело»."
-      ],
+      "id": "euphoria:ch2_a2_q24_between_depth_surface_intel1",
+      "title": "Разведка",
+      "subtitle": "Между глубиной и поверхностью",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch2_a2_q23_machine_underground"
       ],
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Получить чертежи подъёмника",
-          "icon": "minecraft:paper"
-        },
-        {
-          "type": "checkmark",
           "title": "Изучить устройство подъёмника и платформы (0/2)",
           "icon": "minecraft:spyglass"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 117.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q24_between_depth_surface_gather1",
+      "title": "Сбор материалов 1/2",
+      "subtitle": "Между глубиной и поверхностью",
+      "icon": "minecraft:iron_bars",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q23_machine_underground"
+      ],
+      "tasks": [
         {
           "type": "item",
           "title": "Изготовить несущую раму",
@@ -817,11 +1637,6 @@
           "count": 2,
           "consume": false,
           "icon": "minecraft:iron_bars"
-        },
-        {
-          "type": "checkmark",
-          "title": "Изготовить барабан",
-          "icon": "minecraft:crafting_table"
         },
         {
           "type": "item",
@@ -838,12 +1653,94 @@
           "count": 4,
           "consume": false,
           "icon": "minecraft:lead"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 117.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q24_between_depth_surface_gather2",
+      "title": "Сбор материалов 2/2",
+      "subtitle": "Между глубиной и поверхностью",
+      "icon": "minecraft:raw_iron",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q24_between_depth_surface_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Поднять первую партию руды",
+          "item": "minecraft:raw_iron",
+          "count": 128,
+          "consume": false,
+          "icon": "minecraft:raw_iron"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 120.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q24_between_depth_surface_craft1",
+      "title": "Работа 1/3",
+      "subtitle": "Между глубиной и поверхностью",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q24_between_depth_surface_intel1",
+        "euphoria:ch2_a2_q24_between_depth_surface_gather2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить чертежи подъёмника",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изготовить барабан",
+          "icon": "minecraft:crafting_table"
         },
         {
           "type": "checkmark",
           "title": "Изготовить ролик",
           "icon": "minecraft:crafting_table"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 123.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q24_between_depth_surface_craft2",
+      "title": "Работа 2/3",
+      "subtitle": "Между глубиной и поверхностью",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q24_between_depth_surface_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Изготовить крюк",
@@ -858,7 +1755,28 @@
           "type": "checkmark",
           "title": "Изготовить шкив",
           "icon": "minecraft:crafting_table"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 126.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q24_between_depth_surface_craft3",
+      "title": "Работа 3/3",
+      "subtitle": "Между глубиной и поверхностью",
+      "icon": "minecraft:lever",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q24_between_depth_surface_craft2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Установить подъёмник над стволом",
@@ -868,19 +1786,37 @@
           "type": "checkmark",
           "title": "Подключить подъёмник к сети",
           "icon": "minecraft:lever"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 129.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q24_between_depth_surface",
+      "title": "Между глубиной и поверхностью",
+      "subtitle": "Between Depth and Surface",
+      "icon": "minecraft:chain",
+      "x": 132.0,
+      "y": 0.0,
+      "description": [
+        "Руда поднимается наверх по-прежнему руками. Григорий Ладыгин с канатного двора учит ставить подъёмник: барабан, канат, ролики, крюк и грузовую платформу - сначала сделать всё самому, потом поднять первую партию руды.",
+        "",
+        "Квест CH02_ACT02_Q024. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q24_between_depth_surface_craft3"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Проверить подъёмник циклами (0/3)",
           "icon": "minecraft:spyglass"
-        },
-        {
-          "type": "item",
-          "title": "Поднять первую партию руды",
-          "item": "minecraft:raw_iron",
-          "count": 128,
-          "consume": false,
-          "icon": "minecraft:raw_iron"
         },
         {
           "type": "checkmark",
@@ -890,23 +1826,18 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 176
+          "type": "zlotie",
+          "amount": 15
         }
       ]
     },
     {
-      "id": "euphoria:ch2_a2_q25_ore_road",
-      "title": "Дорога руды",
-      "subtitle": "The Ore Road",
-      "icon": "minecraft:minecart",
-      "x": 18.0,
-      "y": 0.0,
-      "description": [
-        "Руда поднимается наверх, но у устья растёт куча. Григорий предлагает строить дорогу для руды из ремней, желобов и воронок, которые сами ведут сырьё от подъёмника до рудного двора.",
-        "",
-        "Квест CH02_ACT02_Q025. Глава II «Эпоха машин», Акт II «Горное дело»."
-      ],
+      "id": "euphoria:ch2_a2_q25_ore_road_intel1",
+      "title": "Разведка",
+      "subtitle": "Дорога руды",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch2_a2_q24_between_depth_surface"
       ],
@@ -918,14 +1849,30 @@
         },
         {
           "type": "checkmark",
-          "title": "Рассказать Григорию, где встала линия",
-          "icon": "minecraft:oak_sign"
-        },
-        {
-          "type": "checkmark",
           "title": "Прочитать «Транспортные компоненты»",
           "icon": "minecraft:paper"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 135.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q25_ore_road_gather1",
+      "title": "Сбор материалов 1/2",
+      "subtitle": "Дорога руды",
+      "icon": "minecraft:leather",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q24_between_depth_surface"
+      ],
+      "tasks": [
         {
           "type": "item",
           "title": "Изготовить ремни",
@@ -949,7 +1896,28 @@
           "count": 4,
           "consume": false,
           "icon": "minecraft:hopper"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 135.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q25_ore_road_gather2",
+      "title": "Сбор материалов 2/2",
+      "subtitle": "Дорога руды",
+      "icon": "minecraft:chest",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q25_ore_road_gather1"
+      ],
+      "tasks": [
         {
           "type": "item",
           "title": "Изготовить контейнеры",
@@ -964,27 +1932,80 @@
           "icon": "minecraft:lever"
         },
         {
-          "type": "checkmark",
-          "title": "Запустить ремни (16 об/мин)",
-          "icon": "minecraft:lever"
-        },
-        {
           "type": "item",
           "title": "Перевезти руду по линии",
           "item": "minecraft:raw_iron",
           "count": 128,
           "consume": false,
           "icon": "minecraft:raw_iron"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 138.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q25_ore_road_craft1",
+      "title": "Работа",
+      "subtitle": "Дорога руды",
+      "icon": "minecraft:oak_sign",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch2_a2_q25_ore_road_intel1",
+        "euphoria:ch2_a2_q25_ore_road_gather2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Рассказать Григорию, где встала линия",
+          "icon": "minecraft:oak_sign"
         },
         {
           "type": "checkmark",
-          "title": "Проверить пропускную способность",
-          "icon": "minecraft:spyglass"
+          "title": "Запустить ремни (16 об/мин)",
+          "icon": "minecraft:lever"
         },
         {
           "type": "checkmark",
           "title": "Устранить затор",
           "icon": "minecraft:oak_sign"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 141.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch2_a2_q25_ore_road",
+      "title": "Дорога руды",
+      "subtitle": "The Ore Road",
+      "icon": "minecraft:minecart",
+      "x": 144.0,
+      "y": 0.0,
+      "description": [
+        "Руда поднимается наверх, но у устья растёт куча. Григорий предлагает строить дорогу для руды из ремней, желобов и воронок, которые сами ведут сырьё от подъёмника до рудного двора.",
+        "",
+        "Квест CH02_ACT02_Q025. Глава II «Эпоха машин», Акт II «Горное дело»."
+      ],
+      "dependencies": [
+        "euphoria:ch2_a2_q25_ore_road_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Проверить пропускную способность",
+          "icon": "minecraft:spyglass"
         },
         {
           "type": "checkmark",
@@ -994,8 +2015,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 180
+          "type": "zlotie",
+          "amount": 15
         }
       ]
     }

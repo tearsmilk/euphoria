@@ -39,10 +39,11 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 334
+          "type": "zlotie",
+          "amount": 28
         }
-      ]
+      ],
+      "dependencies": []
     },
     {
       "id": "euphoria:alx_act01_q002",
@@ -78,8 +79,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 88
+          "type": "zlotie",
+          "amount": 7
         }
       ]
     },
@@ -117,8 +118,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 92
+          "type": "zlotie",
+          "amount": 8
         }
       ]
     },
@@ -159,8 +160,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 96
+          "type": "zlotie",
+          "amount": 8
         }
       ]
     },
@@ -198,8 +199,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 100
+          "type": "zlotie",
+          "amount": 8
         }
       ]
     },
@@ -237,8 +238,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 104
+          "type": "zlotie",
+          "amount": 9
         }
       ]
     },
@@ -279,8 +280,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 108
+          "type": "zlotie",
+          "amount": 9
         }
       ]
     },
@@ -318,8 +319,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 112
+          "type": "zlotie",
+          "amount": 9
         }
       ]
     },
@@ -357,8 +358,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 116
+          "type": "zlotie",
+          "amount": 10
         }
       ]
     },
@@ -398,8 +399,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 370
+          "type": "zlotie",
+          "amount": 31
         }
       ]
     }

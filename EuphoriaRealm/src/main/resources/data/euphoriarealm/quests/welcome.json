@@ -22,11 +22,19 @@
         "Отметьте эту задачу, затем заберите награду кнопкой внизу окна."
       ],
       "tasks": [
-        { "type": "checkmark", "title": "Прочитать и отметить" }
+        {
+          "type": "checkmark",
+          "title": "Прочитать и отметить"
+        }
       ],
       "rewards": [
-        { "type": "item", "item": "minecraft:bread", "count": 2 }
-      ]
+        {
+          "type": "item",
+          "item": "minecraft:bread",
+          "count": 2
+        }
+      ],
+      "dependencies": []
     }
   ]
 }

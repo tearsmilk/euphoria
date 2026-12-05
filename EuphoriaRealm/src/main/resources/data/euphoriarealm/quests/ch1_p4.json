@@ -6,23 +6,14 @@
   "order": 40,
   "quests": [
     {
-      "id": "euphoria:ch1_p4_q31_search_knowledge",
-      "title": "Поиск знаний",
-      "subtitle": "In Search of Knowledge",
-      "icon": "minecraft:writable_book",
-      "shape": "circle",
-      "size": 1.25,
-      "x": 0,
-      "y": 0,
+      "id": "euphoria:ch1_p4_q31_search_knowledge_e1",
+      "title": "Разведка 1/3",
+      "subtitle": "Поиск знаний",
+      "icon": "minecraft:villager_spawn_egg",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p3_q30_questions"
-      ],
-      "description": [
-        "Сольвейг написала письмо к Рунгерд, исследовательнице древних знаков. Найди её и покажи то, что ты вынес из сводов. Говорят, она не любит гостей с находками.",
-        "",
-        "Игрок вернулся из Старых сводов с ядром стража, табличкой, копией надписей и фрагментом архива. Сольвейг не умеет читать знаки и дала письмо к старой подруге. Где её искать, пока неизвестно, как и то, что Рунгерд - это фамилия. Зовут исследовательницу Лиора, и живёт она в Ясном Яру, на восток по старому тракту.",
-        "",
-        "Награда по сюжету: ключ от комнаты над мастерской и точка возрождения в скриптории Ясного Яра, знакомство с Лиорой, достижение \"Письмо старой подруге\"."
       ],
       "tasks": [
         {
@@ -39,7 +30,28 @@
           "type": "checkmark",
           "title": "Найти Ясный Яр на карте",
           "icon": "minecraft:filled_map"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q31_search_knowledge_e2",
+      "title": "Разведка 2/3",
+      "subtitle": "Поиск знаний",
+      "icon": "minecraft:minecart",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q31_search_knowledge_e1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Найти возчика Хравна",
@@ -54,7 +66,37 @@
           "type": "checkmark",
           "title": "Найти восточное крыло скриптория",
           "icon": "minecraft:bookshelf"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q31_search_knowledge",
+      "title": "Поиск знаний",
+      "subtitle": "In Search of Knowledge",
+      "icon": "minecraft:writable_book",
+      "shape": "circle",
+      "size": 1.25,
+      "x": 6.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q31_search_knowledge_e2"
+      ],
+      "description": [
+        "Сольвейг написала письмо к Рунгерд, исследовательнице древних знаков. Найди её и покажи то, что ты вынес из сводов. Говорят, она не любит гостей с находками.",
+        "",
+        "Игрок вернулся из Старых сводов с ядром стража, табличкой, копией надписей и фрагментом архива. Сольвейг не умеет читать знаки и дала письмо к старой подруге. Где её искать, пока неизвестно, как и то, что Рунгерд - это фамилия. Зовут исследовательницу Лиора, и живёт она в Ясном Яру, на восток по старому тракту.",
+        "",
+        "Награда по сюжету: ключ от комнаты над мастерской и точка возрождения в скриптории Ясного Яра, знакомство с Лиорой, достижение \"Письмо старой подруге\"."
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Поговорить с помощником Рунгерд",
@@ -73,10 +115,137 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 40
+          "type": "zlotie",
+          "amount": 3
         }
       ]
+    },
+    {
+      "id": "euphoria:ch1_p4_q32_unknown_tongue_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Незнакомый язык",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q31_search_knowledge"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Лиорой"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть находки Лиоры (3)",
+          "icon": "minecraft:brick"
+        },
+        {
+          "type": "checkmark",
+          "title": "Прочитать журнал Лиоры (3)",
+          "icon": "minecraft:written_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 9.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q32_unknown_tongue_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Незнакомый язык",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q32_unknown_tongue_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти одинаковые знаки (4)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти повторяющиеся последовательности (2)",
+          "icon": "minecraft:repeater"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 12.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q32_unknown_tongue_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Незнакомый язык",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q32_unknown_tongue_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Положить копии надписей на стол",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Положить табличку на подложку",
+          "icon": "minecraft:item_frame"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обсудить совпадения с Лиорой"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 15.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q32_unknown_tongue_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Незнакомый язык",
+      "icon": "minecraft:writable_book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q32_unknown_tongue_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Записать первую гипотезу",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 18.0,
+      "y": 0.0
     },
     {
       "id": "euphoria:ch1_p4_q32_unknown_tongue",
@@ -85,10 +254,10 @@
       "icon": "minecraft:book",
       "shape": "square",
       "size": 1.0,
-      "x": 2,
-      "y": 0,
+      "x": 21.0,
+      "y": 0.0,
       "dependencies": [
-        "euphoria:ch1_p4_q31_search_knowledge"
+        "euphoria:ch1_p4_q32_unknown_tongue_craft2"
       ],
       "description": [
         "Лиора готова сравнить мои находки со своими. Она просит не ждать от неё готовых ответов: работать придётся вдвоём.",
@@ -102,73 +271,61 @@
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Поговорить с Лиорой"
-        },
-        {
-          "type": "checkmark",
-          "title": "Положить копии надписей на стол",
-          "icon": "minecraft:paper"
-        },
-        {
-          "type": "checkmark",
-          "title": "Положить табличку на подложку",
-          "icon": "minecraft:item_frame"
-        },
-        {
-          "type": "checkmark",
-          "title": "Осмотреть находки Лиоры (3)",
-          "icon": "minecraft:brick"
-        },
-        {
-          "type": "checkmark",
-          "title": "Прочитать журнал Лиоры (3)",
-          "icon": "minecraft:written_book"
-        },
-        {
-          "type": "checkmark",
-          "title": "Найти одинаковые знаки (4)",
-          "icon": "minecraft:spyglass"
-        },
-        {
-          "type": "checkmark",
-          "title": "Найти повторяющиеся последовательности (2)",
-          "icon": "minecraft:repeater"
-        },
-        {
-          "type": "checkmark",
-          "title": "Обсудить совпадения с Лиорой"
-        },
-        {
-          "type": "checkmark",
-          "title": "Записать первую гипотезу",
-          "icon": "minecraft:writable_book"
+          "title": "Подвести итог: «Незнакомый язык»",
+          "icon": "minecraft:book"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 40
+          "type": "zlotie",
+          "amount": 3
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p4_q33_tools",
-      "title": "Археологические инструменты",
-      "subtitle": "Tools of the Trade",
-      "icon": "minecraft:brush",
+      "id": "euphoria:ch1_p4_q33_tools_intel1",
+      "title": "Разведка",
+      "subtitle": "Археологические инструменты",
+      "icon": "minecraft:glass_pane",
       "shape": "square",
       "size": 1.0,
-      "x": 4,
-      "y": 0,
       "dependencies": [
         "euphoria:ch1_p4_q32_unknown_tongue"
       ],
-      "description": [
-        "Чтобы снять плёнку с таблички, нужен набор исследователя. Лиора даст список, а мастер Кольбейн, говорят, давно ждёт, когда она его заберёт.",
-        "",
-        "Старый набор Лиоры остался под обвалом в лагере у Сухой вехи двенадцать лет назад, а новый она так и не забрала. Мастер Кольбейн много лет хранит её оплаченный заказ. Не хватает одного - увеличительного стекла: единственное хорошее стекло в Яру - в старой лупе Берда, бывшего спутника Асгера.",
-        "",
-        "Награда по сюжету: археологический набор (постоянный предмет) и исследовательский журнал, достижение \"Двенадцать лет спустя\"."
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Узнать, где взять стекло для лупы",
+          "icon": "minecraft:glass_pane"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Бердом"
+        },
+        {
+          "type": "checkmark",
+          "title": "Прочитать инструкции к инструментам (3)",
+          "icon": "minecraft:written_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 24.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q33_tools_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Археологические инструменты",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q33_tools_intel1"
       ],
       "tasks": [
         {
@@ -185,7 +342,28 @@
           "type": "checkmark",
           "title": "Зайти в мастерскую Кольбейна",
           "icon": "minecraft:smithing_table"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 27.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q33_tools_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Археологические инструменты",
+      "icon": "minecraft:chest",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q33_tools_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Забрать заказ Лиоры",
@@ -193,31 +371,8 @@
         },
         {
           "type": "checkmark",
-          "title": "Узнать, где взять стекло для лупы",
-          "icon": "minecraft:glass_pane"
-        },
-        {
-          "type": "checkmark",
-          "title": "Поговорить с Бердом"
-        },
-        {
-          "type": "checkmark",
-          "title": "Отдать стекло Кольбейну",
-          "icon": "minecraft:glass_pane"
-        },
-        {
-          "type": "checkmark",
           "title": "Получить набор исследователя",
           "icon": "minecraft:brush"
-        },
-        {
-          "type": "checkmark",
-          "title": "Вернуться к Лиоре"
-        },
-        {
-          "type": "checkmark",
-          "title": "Прочитать инструкции к инструментам (3)",
-          "icon": "minecraft:written_book"
         },
         {
           "type": "checkmark",
@@ -227,40 +382,96 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 50
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 30.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q33_tools",
+      "title": "Археологические инструменты",
+      "subtitle": "Tools of the Trade",
+      "icon": "minecraft:brush",
+      "shape": "square",
+      "size": 1.0,
+      "x": 33.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q33_tools_craft2"
+      ],
+      "description": [
+        "Чтобы снять плёнку с таблички, нужен набор исследователя. Лиора даст список, а мастер Кольбейн, говорят, давно ждёт, когда она его заберёт.",
+        "",
+        "Старый набор Лиоры остался под обвалом в лагере у Сухой вехи двенадцать лет назад, а новый она так и не забрала. Мастер Кольбейн много лет хранит её оплаченный заказ. Не хватает одного - увеличительного стекла: единственное хорошее стекло в Яру - в старой лупе Берда, бывшего спутника Асгера.",
+        "",
+        "Награда по сюжету: археологический набор (постоянный предмет) и исследовательский журнал, достижение \"Двенадцать лет спустя\"."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Отдать стекло Кольбейну",
+          "icon": "minecraft:glass_pane"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вернуться к Лиоре"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 4
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p4_q34_careful_hand",
-      "title": "Осторожная работа",
-      "subtitle": "A Careful Hand",
-      "icon": "minecraft:suspicious_sand",
+      "id": "euphoria:ch1_p4_q34_careful_hand_intel1",
+      "title": "Разведка",
+      "subtitle": "Осторожная работа",
+      "icon": "minecraft:spyglass",
       "shape": "square",
       "size": 1.0,
-      "x": 6,
-      "y": 0,
       "dependencies": [
         "euphoria:ch1_p4_q33_tools"
       ],
-      "description": [
-        "Табличка покрыта плёнкой, под которой могут быть скрытые знаки. Очистить её нужно правильно: не тем инструментом и не в том порядке - и придётся начинать заново.",
-        "",
-        "Табличка строителей покрыта тонкой серо-зелёной минеральной плёнкой. В сводах был виден только верхний ряд знаков, остальное скрыто. Лиора уверена, что плёнка наросла за века из воды, сочившейся по стенам, и под ней сохранилось больше, чем видно.",
-        "",
-        "Награда по сюжету: очищенная табличка, первый лист набора копий, знак \"рамка-имя\" в словаре, достижение \"Под плёнкой\" и скрытое достижение \"Чистая работа\" (очистка без единой ошибки)."
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть табличку через лупу",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти такую же рамку на других предметах",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 36.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q34_careful_hand_craft1",
+      "title": "Работа 1/3",
+      "subtitle": "Осторожная работа",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q34_careful_hand_intel1"
       ],
       "tasks": [
         {
           "type": "checkmark",
           "title": "Подготовить стол в мастерской",
           "icon": "minecraft:crafting_table"
-        },
-        {
-          "type": "checkmark",
-          "title": "Осмотреть табличку через лупу",
-          "icon": "minecraft:spyglass"
         },
         {
           "type": "checkmark",
@@ -271,7 +482,28 @@
           "type": "checkmark",
           "title": "Укрепить трещину",
           "icon": "minecraft:slime_ball"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 39.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q34_careful_hand_craft2",
+      "title": "Работа 2/3",
+      "subtitle": "Осторожная работа",
+      "icon": "minecraft:brush",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q34_careful_hand_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Очистить табличку",
@@ -286,17 +518,63 @@
           "type": "checkmark",
           "title": "Восстановить повреждённую дугу",
           "icon": "minecraft:clay_ball"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 42.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q34_careful_hand_craft3",
+      "title": "Работа 3/3",
+      "subtitle": "Осторожная работа",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q34_careful_hand_craft2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Скопировать новую надпись",
           "icon": "minecraft:paper"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Найти такую же рамку на других предметах",
-          "icon": "minecraft:item_frame"
-        },
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 45.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q34_careful_hand",
+      "title": "Осторожная работа",
+      "subtitle": "A Careful Hand",
+      "icon": "minecraft:suspicious_sand",
+      "shape": "square",
+      "size": 1.0,
+      "x": 48.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q34_careful_hand_craft3"
+      ],
+      "description": [
+        "Табличка покрыта плёнкой, под которой могут быть скрытые знаки. Очистить её нужно правильно: не тем инструментом и не в том порядке - и придётся начинать заново.",
+        "",
+        "Табличка строителей покрыта тонкой серо-зелёной минеральной плёнкой. В сводах был виден только верхний ряд знаков, остальное скрыто. Лиора уверена, что плёнка наросла за века из воды, сочившейся по стенам, и под ней сохранилось больше, чем видно.",
+        "",
+        "Награда по сюжету: очищенная табличка, первый лист набора копий, знак \"рамка-имя\" в словаре, достижение \"Под плёнкой\" и скрытое достижение \"Чистая работа\" (очистка без единой ошибки)."
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Показать результат Лиоре"
@@ -304,29 +582,20 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 60
+          "type": "zlotie",
+          "amount": 5
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p4_q35_pieces",
-      "title": "Части единого целого",
-      "subtitle": "Pieces of a Whole",
-      "icon": "minecraft:decorated_pot",
+      "id": "euphoria:ch1_p4_q35_pieces_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Части единого целого",
+      "icon": "minecraft:filled_map",
       "shape": "square",
       "size": 1.0,
-      "x": 8,
-      "y": 0,
       "dependencies": [
         "euphoria:ch1_p4_q34_careful_hand"
-      ],
-      "description": [
-        "Четырёх знаков мало. Лиора и Хальвдан указали три места, где раньше находили похожие предметы. В каждом свой способ добычи: где-то копать, где-то разбирать механизм, где-то договариваться.",
-        "",
-        "В архиве скриптория хранится \"Реестр находок\" - тетради, куда монахи, а потом Хальвдан три века записывали, где находили странные камни. Выделяются три места: старый лагерь у Сухой вехи, где двенадцать лет назад работала сама Лиора с напарником Эйнаром; поле хуторянки Мальфрид у старого русла, где пахарь выворачивает \"тёплые черепки\"; лавка коллекционера Торвальда, который скупает всё подряд.",
-        "",
-        "Награда по сюжету: три фрагмента (из столба, из слоя и от Торвальда), запись в реестре находок с именем игрока, достижение \"Вещь с историей\" и скрытое достижение \"Не купился\"."
       ],
       "tasks": [
         {
@@ -342,7 +611,28 @@
           "type": "checkmark",
           "title": "Прочитать выписки из реестра (3)",
           "icon": "minecraft:written_book"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 51.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q35_pieces_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Части единого целого",
+      "icon": "minecraft:oak_fence",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q35_pieces_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Осмотреть дорожный столб у Сухой вехи",
@@ -350,13 +640,34 @@
         },
         {
           "type": "checkmark",
-          "title": "Извлечь фрагмент из столба",
-          "icon": "minecraft:iron_pickaxe"
-        },
-        {
-          "type": "checkmark",
           "title": "Найти культурный слой у старого русла",
           "icon": "minecraft:suspicious_gravel"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 54.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q35_pieces_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Части единого целого",
+      "icon": "minecraft:iron_pickaxe",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q35_pieces_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Извлечь фрагмент из столба",
+          "icon": "minecraft:iron_pickaxe"
         },
         {
           "type": "checkmark",
@@ -367,15 +678,32 @@
           "type": "checkmark",
           "title": "Получить пластину у Торвальда",
           "icon": "minecraft:emerald"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 57.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q35_pieces_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Части единого целого",
+      "icon": "minecraft:writable_book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q35_pieces_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Записать обстоятельства находок (3)",
           "icon": "minecraft:writable_book"
-        },
-        {
-          "type": "checkmark",
-          "title": "Вернуться в лабораторию"
         },
         {
           "type": "checkmark",
@@ -385,29 +713,54 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 80
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 60.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q35_pieces",
+      "title": "Части единого целого",
+      "subtitle": "Pieces of a Whole",
+      "icon": "minecraft:decorated_pot",
+      "shape": "square",
+      "size": 1.0,
+      "x": 63.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q35_pieces_craft2"
+      ],
+      "description": [
+        "Четырёх знаков мало. Лиора и Хальвдан указали три места, где раньше находили похожие предметы. В каждом свой способ добычи: где-то копать, где-то разбирать механизм, где-то договариваться.",
+        "",
+        "В архиве скриптория хранится \"Реестр находок\" - тетради, куда монахи, а потом Хальвдан три века записывали, где находили странные камни. Выделяются три места: старый лагерь у Сухой вехи, где двенадцать лет назад работала сама Лиора с напарником Эйнаром; поле хуторянки Мальфрид у старого русла, где пахарь выворачивает \"тёплые черепки\"; лавка коллекционера Торвальда, который скупает всё подряд.",
+        "",
+        "Награда по сюжету: три фрагмента (из столба, из слоя и от Торвальда), запись в реестре находок с именем игрока, достижение \"Вещь с историей\" и скрытое достижение \"Не купился\"."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Вернуться в лабораторию"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 7
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p4_q36_matching_signs",
-      "title": "Сравнение символов",
-      "subtitle": "Matching the Signs",
-      "icon": "minecraft:lectern",
+      "id": "euphoria:ch1_p4_q36_matching_signs_intel1",
+      "title": "Разведка",
+      "subtitle": "Сравнение символов",
+      "icon": "minecraft:painting",
       "shape": "square",
       "size": 1.0,
-      "x": 10,
-      "y": 0,
       "dependencies": [
         "euphoria:ch1_p4_q35_pieces"
-      ],
-      "description": [
-        "Все надписи на одной доске. Разложи знаки по группам, найди числа и определители, проверь догадки на другом документе. Ошибаться можно - для того и проверка.",
-        "",
-        "На руках шесть источников: копия надписей из сводов, очищенная табличка, три новых фрагмента и зарисовки Лиоры - всего 31 разный знак. Двадцать лет Лиора пыталась читать знаки по одному, и ничего не выходило. Теперь знаков достаточно, чтобы искать систему: какие стоят в начале, какие в конце, какие рядом с числами.",
-        "",
-        "Награда по сюжету: словарь Элиари (страница 1, знаки E01-E16), чтение изученных знаков лупой в мире, достижение \"Шестнадцать знаков\"."
       ],
       "tasks": [
         {
@@ -417,13 +770,34 @@
         },
         {
           "type": "checkmark",
-          "title": "Разложить знаки по группам",
-          "icon": "minecraft:bundle"
-        },
-        {
-          "type": "checkmark",
           "title": "Найти повторяющиеся связки (3)",
           "icon": "minecraft:string"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 66.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q36_matching_signs_craft1",
+      "title": "Работа 1/3",
+      "subtitle": "Сравнение символов",
+      "icon": "minecraft:bundle",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q36_matching_signs_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Разложить знаки по группам",
+          "icon": "minecraft:bundle"
         },
         {
           "type": "checkmark",
@@ -434,7 +808,28 @@
           "type": "checkmark",
           "title": "Предложить значения знаков (8)",
           "icon": "minecraft:writable_book"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 69.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q36_matching_signs_craft2",
+      "title": "Работа 2/3",
+      "subtitle": "Сравнение символов",
+      "icon": "minecraft:oak_sign",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q36_matching_signs_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Восстановить стёртый знак на указателе",
@@ -449,7 +844,28 @@
           "type": "checkmark",
           "title": "Исправить ошибочную догадку",
           "icon": "minecraft:feather"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 72.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q36_matching_signs_craft3",
+      "title": "Работа 3/3",
+      "subtitle": "Сравнение символов",
+      "icon": "minecraft:book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q36_matching_signs_craft2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Составить первую страницу словаря",
@@ -462,29 +878,81 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 70
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 75.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q36_matching_signs",
+      "title": "Сравнение символов",
+      "subtitle": "Matching the Signs",
+      "icon": "minecraft:lectern",
+      "shape": "square",
+      "size": 1.0,
+      "x": 78.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q36_matching_signs_craft3"
+      ],
+      "description": [
+        "Все надписи на одной доске. Разложи знаки по группам, найди числа и определители, проверь догадки на другом документе. Ошибаться можно - для того и проверка.",
+        "",
+        "На руках шесть источников: копия надписей из сводов, очищенная табличка, три новых фрагмента и зарисовки Лиоры - всего 31 разный знак. Двадцать лет Лиора пыталась читать знаки по одному, и ничего не выходило. Теперь знаков достаточно, чтобы искать систему: какие стоят в начале, какие в конце, какие рядом с числами.",
+        "",
+        "Награда по сюжету: словарь Элиари (страница 1, знаки E01-E16), чтение изученных знаков лупой в мире, достижение \"Шестнадцать знаков\"."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог: «Сравнение символов»",
+          "icon": "minecraft:lectern"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 6
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p4_q37_eliari_script",
-      "title": "Письмена Элиари",
-      "subtitle": "The Eliari Script",
-      "icon": "minecraft:note_block",
+      "id": "euphoria:ch1_p4_q37_eliari_script_intel1",
+      "title": "Разведка",
+      "subtitle": "Письмена Элиари",
+      "icon": "minecraft:spyglass",
       "shape": "square",
       "size": 1.0,
-      "x": 12,
-      "y": 0,
       "dependencies": [
         "euphoria:ch1_p4_q36_matching_signs"
       ],
-      "description": [
-        "Архивный фрагмент из сводов несёт и голос, и строки. Если восстановить порядок строк и сопоставить их со словарём, можно прочесть часть записи. И услышать, как звучит слово в рамке.",
-        "",
-        "В Акте III архивный фрагмент зазвучал незнакомым голосом, но имя народа, причина беды и направление исхода утонули в треске. На торце фрагмента есть письменная полоса из четырёх строк, но их порядок сбит. Лиора когда-то построила раму с медными струнами, чтобы \"слушать\" гул тёплых камней. Рама никогда не срабатывала - а с фрагментом архива срабатывает: запись звучит медленнее, и знаки подсвечиваются в такт слогам.",
-        "",
-        "Награда по сюжету: восстановленный фрагмент архива (запись можно слушать в раме сколько угодно), частично расшифрованная архивная запись, имя народа Элиари, достижение \"Имя\" и скрытое достижение \"Арфа для глухих\"."
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти это слово на других находках (3)",
+          "icon": "minecraft:spyglass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 81.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q37_eliari_script_craft1",
+      "title": "Работа 1/3",
+      "subtitle": "Письмена Элиари",
+      "icon": "minecraft:echo_shard",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q37_eliari_script_intel1"
       ],
       "tasks": [
         {
@@ -501,7 +969,28 @@
           "type": "checkmark",
           "title": "Расставить строки по порядку (4)",
           "icon": "minecraft:paper"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 84.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q37_eliari_script_craft2",
+      "title": "Работа 2/3",
+      "subtitle": "Письмена Элиари",
+      "icon": "minecraft:book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q37_eliari_script_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Прочесть строки по словарю (4)",
@@ -516,12 +1005,28 @@
           "type": "checkmark",
           "title": "Прочесть расшифрованную запись",
           "icon": "minecraft:written_book"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Найти это слово на других находках (3)",
-          "icon": "minecraft:spyglass"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 87.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q37_eliari_script_craft3",
+      "title": "Работа 3/3",
+      "subtitle": "Письмена Элиари",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q37_eliari_script_craft2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Обсудить с Лиорой, что означает слово"
@@ -534,29 +1039,55 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 80
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 90.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q37_eliari_script",
+      "title": "Письмена Элиари",
+      "subtitle": "The Eliari Script",
+      "icon": "minecraft:note_block",
+      "shape": "square",
+      "size": 1.0,
+      "x": 93.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q37_eliari_script_craft3"
+      ],
+      "description": [
+        "Архивный фрагмент из сводов несёт и голос, и строки. Если восстановить порядок строк и сопоставить их со словарём, можно прочесть часть записи. И услышать, как звучит слово в рамке.",
+        "",
+        "В Акте III архивный фрагмент зазвучал незнакомым голосом, но имя народа, причина беды и направление исхода утонули в треске. На торце фрагмента есть письменная полоса из четырёх строк, но их порядок сбит. Лиора когда-то построила раму с медными струнами, чтобы \"слушать\" гул тёплых камней. Рама никогда не срабатывала - а с фрагментом архива срабатывает: запись звучит медленнее, и знаки подсвечиваются в такт слогам.",
+        "",
+        "Награда по сюжету: восстановленный фрагмент архива (запись можно слушать в раме сколько угодно), частично расшифрованная архивная запись, имя народа Элиари, достижение \"Имя\" и скрытое достижение \"Арфа для глухих\"."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог: «Письмена Элиари»",
+          "icon": "minecraft:note_block"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 7
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p4_q38_lost_chronicle",
-      "title": "Потерянная история",
-      "subtitle": "The Lost Chronicle",
+      "id": "euphoria:ch1_p4_q38_lost_chronicle_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Потерянная история",
       "icon": "minecraft:bookshelf",
       "shape": "square",
       "size": 1.0,
-      "x": 14,
-      "y": 0,
       "dependencies": [
         "euphoria:ch1_p4_q37_eliari_script"
-      ],
-      "description": [
-        "Наши предки видели те же камни, что и мы. Надо прочесть, что они о них писали, и понять, где в старых рассказах правда, а где выдумка.",
-        "",
-        "Монахи скриптория три века вели летописи, торжковские писари сто пятьдесят лет назад составили свою хронику, а в деревнях до сих пор рассказывают сказки о \"Белых мастерах\". Ни один из этих источников не знает имени Элиари, но все они могут помнить места. Хальвдан хранит рукописи, к которым не подпускал Лиору: однажды она пролила на летопись отвар.",
-        "",
-        "Награда по сюжету: выписка из летописи Ансгара, копия карты землемера Хагена с пятью отметками, Глухое плато на карте, достижение \"Три вида правды\"."
       ],
       "tasks": [
         {
@@ -570,28 +1101,34 @@
         },
         {
           "type": "checkmark",
-          "title": "Получить доступ к старым рукописям",
-          "icon": "minecraft:tripwire_hook"
-        },
-        {
-          "type": "checkmark",
           "title": "Прочитать хроники (3)",
           "icon": "minecraft:written_book"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Отметить упоминания странных мест (5)",
-          "icon": "minecraft:feather"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 96.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q38_lost_chronicle_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Потерянная история",
+      "icon": "minecraft:map",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q38_lost_chronicle_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Изучить карту землемера Хагена",
           "icon": "minecraft:map"
-        },
-        {
-          "type": "checkmark",
-          "title": "Нанести отметки на старую карту (5)",
-          "icon": "minecraft:filled_map"
         },
         {
           "type": "checkmark",
@@ -601,7 +1138,64 @@
         {
           "type": "checkmark",
           "title": "Поговорить со сказительницей Унной"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 99.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q38_lost_chronicle_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Потерянная история",
+      "icon": "minecraft:tripwire_hook",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q38_lost_chronicle_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить доступ к старым рукописям",
+          "icon": "minecraft:tripwire_hook"
         },
+        {
+          "type": "checkmark",
+          "title": "Отметить упоминания странных мест (5)",
+          "icon": "minecraft:feather"
+        },
+        {
+          "type": "checkmark",
+          "title": "Нанести отметки на старую карту (5)",
+          "icon": "minecraft:filled_map"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 102.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q38_lost_chronicle_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Потерянная история",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q38_lost_chronicle_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Рассказать Лиоре о находках"
@@ -609,29 +1203,81 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 60
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 105.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q38_lost_chronicle",
+      "title": "Потерянная история",
+      "subtitle": "The Lost Chronicle",
+      "icon": "minecraft:bookshelf",
+      "shape": "square",
+      "size": 1.0,
+      "x": 108.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q38_lost_chronicle_craft2"
+      ],
+      "description": [
+        "Наши предки видели те же камни, что и мы. Надо прочесть, что они о них писали, и понять, где в старых рассказах правда, а где выдумка.",
+        "",
+        "Монахи скриптория три века вели летописи, торжковские писари сто пятьдесят лет назад составили свою хронику, а в деревнях до сих пор рассказывают сказки о \"Белых мастерах\". Ни один из этих источников не знает имени Элиари, но все они могут помнить места. Хальвдан хранит рукописи, к которым не подпускал Лиору: однажды она пролила на летопись отвар.",
+        "",
+        "Награда по сюжету: выписка из летописи Ансгара, копия карты землемера Хагена с пятью отметками, Глухое плато на карте, достижение \"Три вида правды\"."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог: «Потерянная история»",
+          "icon": "minecraft:bookshelf"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 5
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p4_q39_unknown_civ",
-      "title": "Неизвестная цивилизация",
-      "subtitle": "The Unknown Civilization",
-      "icon": "minecraft:cartography_table",
+      "id": "euphoria:ch1_p4_q39_unknown_civ_intel1",
+      "title": "Разведка",
+      "subtitle": "Неизвестная цивилизация",
+      "icon": "minecraft:stone_bricks",
       "shape": "square",
       "size": 1.0,
-      "x": 16,
-      "y": 0,
       "dependencies": [
         "euphoria:ch1_p4_q38_lost_chronicle"
       ],
-      "description": [
-        "Всё, что мы нашли, - на одной доске. Древняя схема, старая карта, новая карта. Если они совпадут, мы увидим, как велики были владения Элиари.",
-        "",
-        "Накопилось три вида данных: древние надписи с номерами узлов, старая карта Хагена с отметками из хроник и современная карта Сольвейг из Акта II. Фрагмент Торвальда оказался куском древней схемы: на нём точки с номерами и линии между ними. Если наложить схему на карту, можно увидеть сеть целиком.",
-        "",
-        "Награда по сюжету: схема древней сети, исследовательская справка об Элиари, метка \"Глухое плато (?)\" на карте, достижение \"Сеть\" и скрытое достижение \"Честная справка\"."
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти общие черты построек (3)",
+          "icon": "minecraft:stone_bricks"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 111.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q39_unknown_civ_craft1",
+      "title": "Работа 1/3",
+      "subtitle": "Неизвестная цивилизация",
+      "icon": "minecraft:painting",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q39_unknown_civ_intel1"
       ],
       "tasks": [
         {
@@ -648,12 +1294,28 @@
           "type": "checkmark",
           "title": "Подписать номера известных узлов (3)",
           "icon": "minecraft:name_tag"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Найти общие черты построек (3)",
-          "icon": "minecraft:stone_bricks"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 114.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q39_unknown_civ_craft2",
+      "title": "Работа 2/3",
+      "subtitle": "Неизвестная цивилизация",
+      "icon": "minecraft:map",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q39_unknown_civ_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Наложить древнюю схему на карту",
@@ -668,7 +1330,28 @@
           "type": "checkmark",
           "title": "Прочесть подпись неизвестного узла",
           "icon": "minecraft:book"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 117.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q39_unknown_civ_craft3",
+      "title": "Работа 3/3",
+      "subtitle": "Неизвестная цивилизация",
+      "icon": "minecraft:written_book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q39_unknown_civ_craft2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Сверить с архивной записью и хрониками",
@@ -686,45 +1369,124 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 80
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 120.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q39_unknown_civ",
+      "title": "Неизвестная цивилизация",
+      "subtitle": "The Unknown Civilization",
+      "icon": "minecraft:cartography_table",
+      "shape": "square",
+      "size": 1.0,
+      "x": 123.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q39_unknown_civ_craft3"
+      ],
+      "description": [
+        "Всё, что мы нашли, - на одной доске. Древняя схема, старая карта, новая карта. Если они совпадут, мы увидим, как велики были владения Элиари.",
+        "",
+        "Накопилось три вида данных: древние надписи с номерами узлов, старая карта Хагена с отметками из хроник и современная карта Сольвейг из Акта II. Фрагмент Торвальда оказался куском древней схемы: на нём точки с номерами и линии между ними. Если наложить схему на карту, можно увидеть сеть целиком.",
+        "",
+        "Награда по сюжету: схема древней сети, исследовательская справка об Элиари, метка \"Глухое плато (?)\" на карте, достижение \"Сеть\" и скрытое достижение \"Честная справка\"."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог: «Неизвестная цивилизация»",
+          "icon": "minecraft:cartography_table"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 7
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p4_q40_deep_signal",
-      "title": "Глубинный сигнал",
-      "subtitle": "The Signal from Below",
-      "icon": "minecraft:recovery_compass",
-      "shape": "diamond",
-      "size": 1.25,
-      "x": 18,
-      "y": 0,
+      "id": "euphoria:ch1_p4_q40_deep_signal_intel1",
+      "title": "Разведка",
+      "subtitle": "Глубинный сигнал",
+      "icon": "minecraft:clock",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p4_q39_unknown_civ"
       ],
-      "description": [
-        "Ядро стража отзывается на что-то ровными вспышками. Нужно собрать прибор, поймать сигнал в трёх точках, найти направление и понять, откуда он идёт. Догадка у нас уже есть. Нужны измерения.",
-        "",
-        "Ядро стража на полке раз в сорок секунд слабо вспыхивает. После того как на доске появилась сеть, Лиора замечает: вспышки идут в одном ритме - три коротких, один длинный. Тот же ритм звучал фоном в архивной записи. Чтобы понять, на что отвечает ядро, нужен прибор, показывающий направление: Кольбейн может собрать его из струн рамы, компасной картушки и тёплого осколка игрока.",
-        "",
-        "Награда по сюжету: прибор обнаружения сигнала (постоянный, показывает направление на ближайший активный объект Элиари), результаты измерений, карта подземного комплекса (ключ к Акту V), открытие Акта V, достижения \"Голос из глубины\" и \"Забытые письмена\"."
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Наблюдать за опытом",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дойти до точек наблюдения (3)",
+          "icon": "minecraft:leather_boots"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти место узла семь",
+          "icon": "minecraft:lodestone"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 126.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q40_deep_signal_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Глубинный сигнал",
+      "icon": "minecraft:compass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q39_unknown_civ"
       ],
       "tasks": [
         {
           "type": "checkmark",
           "title": "Собрать прибор у Кольбейна",
           "icon": "minecraft:compass"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 126.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q40_deep_signal_craft1",
+      "title": "Работа 1/3",
+      "subtitle": "Глубинный сигнал",
+      "icon": "minecraft:heart_of_the_sea",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q40_deep_signal_intel1",
+        "euphoria:ch1_p4_q40_deep_signal_gather1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Поместить ядро стража в раму",
           "icon": "minecraft:heart_of_the_sea"
-        },
-        {
-          "type": "checkmark",
-          "title": "Наблюдать за опытом",
-          "icon": "minecraft:clock"
         },
         {
           "type": "checkmark",
@@ -735,12 +1497,28 @@
           "type": "checkmark",
           "title": "Сравнить ритм с архивной записью",
           "icon": "minecraft:echo_shard"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Дойти до точек наблюдения (3)",
-          "icon": "minecraft:leather_boots"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 129.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q40_deep_signal_craft2",
+      "title": "Работа 2/3",
+      "subtitle": "Глубинный сигнал",
+      "icon": "minecraft:recovery_compass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q40_deep_signal_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Снять направление сигнала (3)",
@@ -755,16 +1533,28 @@
           "type": "checkmark",
           "title": "Сверить с древней схемой",
           "icon": "minecraft:map"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Найти место узла семь",
-          "icon": "minecraft:lodestone"
-        },
-        {
-          "type": "checkmark",
-          "title": "Вернуться к Лиоре"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 132.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q40_deep_signal_craft3",
+      "title": "Работа 3/3",
+      "subtitle": "Глубинный сигнал",
+      "icon": "minecraft:filled_map",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q40_deep_signal_craft2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Получить карту экспедиции",
@@ -773,8 +1563,42 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 120
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 135.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p4_q40_deep_signal",
+      "title": "Глубинный сигнал",
+      "subtitle": "The Signal from Below",
+      "icon": "minecraft:recovery_compass",
+      "shape": "diamond",
+      "size": 1.25,
+      "x": 138.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p4_q40_deep_signal_craft3"
+      ],
+      "description": [
+        "Ядро стража отзывается на что-то ровными вспышками. Нужно собрать прибор, поймать сигнал в трёх точках, найти направление и понять, откуда он идёт. Догадка у нас уже есть. Нужны измерения.",
+        "",
+        "Ядро стража на полке раз в сорок секунд слабо вспыхивает. После того как на доске появилась сеть, Лиора замечает: вспышки идут в одном ритме - три коротких, один длинный. Тот же ритм звучал фоном в архивной записи. Чтобы понять, на что отвечает ядро, нужен прибор, показывающий направление: Кольбейн может собрать его из струн рамы, компасной картушки и тёплого осколка игрока.",
+        "",
+        "Награда по сюжету: прибор обнаружения сигнала (постоянный, показывает направление на ближайший активный объект Элиари), результаты измерений, карта подземного комплекса (ключ к Акту V), открытие Акта V, достижения \"Голос из глубины\" и \"Забытые письмена\"."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Вернуться к Лиоре"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 10
         }
       ]
     },
@@ -785,8 +1609,8 @@
       "icon": "minecraft:gold_nugget",
       "shape": "square",
       "size": 1.0,
-      "x": 10,
-      "y": 2,
+      "x": 81.0,
+      "y": 1.0,
       "dependencies": [
         "euphoria:ch1_p4_q36_matching_signs"
       ],
@@ -825,8 +1649,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 30
+          "type": "zlotie",
+          "amount": 2
         }
       ]
     },
@@ -837,8 +1661,8 @@
       "icon": "minecraft:written_book",
       "shape": "square",
       "size": 1.0,
-      "x": 8,
-      "y": 2,
+      "x": 66.0,
+      "y": 1.0,
       "dependencies": [
         "euphoria:ch1_p4_q35_pieces"
       ],
@@ -882,8 +1706,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 40
+          "type": "zlotie",
+          "amount": 3
         }
       ]
     },
@@ -894,8 +1718,8 @@
       "icon": "minecraft:charcoal",
       "shape": "square",
       "size": 1.0,
-      "x": 14,
-      "y": 2,
+      "x": 111.0,
+      "y": 1.0,
       "dependencies": [
         "euphoria:ch1_p4_q38_lost_chronicle"
       ],
@@ -934,8 +1758,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 30
+          "type": "zlotie",
+          "amount": 2
         }
       ]
     },
@@ -946,8 +1770,8 @@
       "icon": "minecraft:arrow",
       "shape": "square",
       "size": 1.0,
-      "x": 18,
-      "y": 2,
+      "x": 141.0,
+      "y": 0.0,
       "dependencies": [
         "euphoria:ch1_p4_q40_deep_signal"
       ],
@@ -982,8 +1806,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 25
+          "type": "zlotie",
+          "amount": 2
         }
       ]
     }

@@ -42,8 +42,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 324
+          "type": "zlotie",
+          "amount": 27
         }
       ]
     },
@@ -81,8 +81,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 328
+          "type": "zlotie",
+          "amount": 27
         }
       ]
     },
@@ -120,8 +120,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 332
+          "type": "zlotie",
+          "amount": 28
         }
       ]
     },
@@ -159,8 +159,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 336
+          "type": "zlotie",
+          "amount": 28
         }
       ]
     },
@@ -200,8 +200,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 590
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     }

@@ -6,22 +6,14 @@
   "order": 90,
   "quests": [
     {
-      "id": "euphoria:ch1_p9_q81_beyond_threshold",
-      "title": "За порогом",
-      "subtitle": "Beyond the Threshold",
-      "icon": "minecraft:iron_door",
-      "shape": "circle",
-      "size": 1.25,
-      "x": 0,
-      "y": 0,
-      "description": [
-        "Внутренняя дверь обсерватории открывается изнутри. Нужно найти обходной путь, открыть её вручную и осмотреть первый уровень комплекса.",
-        "",
-        "Утром Селена дочитывает надпись на двери: «Тот, кто войдёт сюда, должен помнить: эта дверь открывается изнутри». Варден находит за нишей N-17 служебный лаз. За дверью - центральный вестибюль: мёртвые лампы, панели, которые на миг вспыхивают при шагах, и один тяжёлый удар где-то глубоко внизу.",
-        "",
-        "Экспедиция находит схему комплекса, следы аварийной блокировки и первый документ. Подъёмники мертвы, вниз ведёт только лестница, перекрытая аварийной решёткой.",
-        "",
-        "Награда по сюжету: внутренняя схема комплекса, документ D9-01, запись в журнале «За дверью»."
+      "id": "euphoria:ch1_p9_q81_beyond_threshold_intel1",
+      "title": "Разведка 1/3",
+      "subtitle": "За порогом",
+      "icon": "minecraft:writable_book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q80_seal_of_the_past"
       ],
       "tasks": [
         {
@@ -36,33 +28,34 @@
         },
         {
           "type": "checkmark",
-          "title": "Пролезть через лаз во внутреннюю галерею",
-          "icon": "minecraft:ladder"
-        },
-        {
-          "type": "checkmark",
           "title": "Найти и потянуть рычаг противовеса",
           "icon": "minecraft:lever"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Войти в центральный вестибюль",
-          "icon": "minecraft:iron_door"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q81_beyond_threshold_intel2",
+      "title": "Разведка 2/3",
+      "subtitle": "За порогом",
+      "icon": "minecraft:item_frame",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q81_beyond_threshold_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Осмотреть информационную панель у входа",
           "icon": "minecraft:item_frame"
-        },
-        {
-          "type": "checkmark",
-          "title": "Помочь Вардену с повреждённым терминалом у стойки: заменить треснувшую пластину",
-          "icon": "minecraft:iron_nugget"
-        },
-        {
-          "type": "checkmark",
-          "title": "Получить внутреннюю схему комплекса",
-          "icon": "minecraft:map"
         },
         {
           "type": "checkmark",
@@ -73,7 +66,28 @@
           "type": "checkmark",
           "title": "Найти комнату охраны",
           "icon": "minecraft:shield"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q81_beyond_threshold_intel3",
+      "title": "Разведка 3/3",
+      "subtitle": "За порогом",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q81_beyond_threshold_intel2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Прочитать первый внутренний документ в кабинетах",
@@ -83,6 +97,68 @@
           "type": "checkmark",
           "title": "Осмотреть станцию подъёмников",
           "icon": "minecraft:rail"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q81_beyond_threshold_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "За порогом",
+      "icon": "minecraft:ladder",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q81_beyond_threshold_intel3"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Пролезть через лаз во внутреннюю галерею",
+          "icon": "minecraft:ladder"
+        },
+        {
+          "type": "checkmark",
+          "title": "Войти в центральный вестибюль",
+          "icon": "minecraft:iron_door"
+        },
+        {
+          "type": "checkmark",
+          "title": "Помочь Вардену с повреждённым терминалом у стойки: заменить треснувшую пластину",
+          "icon": "minecraft:iron_nugget"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 9.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q81_beyond_threshold_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "За порогом",
+      "icon": "minecraft:map",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q81_beyond_threshold_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить внутреннюю схему комплекса",
+          "icon": "minecraft:map"
         },
         {
           "type": "checkmark",
@@ -93,7 +169,36 @@
           "type": "checkmark",
           "title": "Поднять аварийную решётку на центральной лестнице",
           "icon": "minecraft:chain"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 12.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q81_beyond_threshold",
+      "title": "За порогом",
+      "subtitle": "Beyond the Threshold",
+      "icon": "minecraft:iron_door",
+      "shape": "circle",
+      "size": 1.25,
+      "x": 15.0,
+      "y": 0.0,
+      "description": [
+        "Внутренняя дверь обсерватории открывается изнутри. Нужно найти обходной путь, открыть её вручную и осмотреть первый уровень комплекса.",
+        "",
+        "Утром Селена дочитывает надпись на двери: «Тот, кто войдёт сюда, должен помнить: эта дверь открывается изнутри». Варден находит за нишей N-17 служебный лаз. За дверью - центральный вестибюль: мёртвые лампы, панели, которые на миг вспыхивают при шагах, и один тяжёлый удар где-то глубоко внизу.",
+        "",
+        "Экспедиция находит схему комплекса, следы аварийной блокировки и первый документ. Подъёмники мертвы, вниз ведёт только лестница, перекрытая аварийной решёткой.",
+        "",
+        "Награда по сюжету: внутренняя схема комплекса, документ D9-01, запись в журнале «За дверью»."
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Вернуться к Лиоре",
@@ -102,39 +207,25 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 350
+          "type": "zlotie",
+          "amount": 29
         }
       ],
       "dependencies": [
-        "euphoria:ch1_p8_q80_seal_of_the_past"
+        "euphoria:ch1_p9_q81_beyond_threshold_craft2"
       ]
     },
     {
-      "id": "euphoria:ch1_p9_q82_forgotten_labs",
-      "title": "Забытые лаборатории",
-      "subtitle": "The Forgotten Laboratories",
-      "icon": "minecraft:brewing_stand",
-      "x": 2,
-      "y": 0,
+      "id": "euphoria:ch1_p9_q82_forgotten_labs_intel1",
+      "title": "Разведка 1/3",
+      "subtitle": "Забытые лаборатории",
+      "icon": "minecraft:piston",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p9_q81_beyond_threshold"
       ],
-      "description": [
-        "На исследовательском уровне четыре лаборатории: материи, энергии, жизни и пространства. В каждой остался отчёт руководителя, и каждый отчёт нужно передать специалисту своего направления.",
-        "",
-        "Треснувший пресс, звенящий кристалл, зелёная колба среди высохшей оранжереи, карта неба с лишними звёздами. Все четыре отчёта обрываются в один и тот же день.",
-        "",
-        "Лиора раскладывает отчёты на полу коридора: «Четыре разных почерка. Четыре разных дела. И одна дата в конце каждого». Решите судьбу нестабильного образца и выберите, какую версию событий поддержать.",
-        "",
-        "Награда по сюжету: копии отчётов D9-04 - D9-07 в журнале, запись «Четыре дела»."
-      ],
       "tasks": [
-        {
-          "type": "checkmark",
-          "title": "Войти на исследовательский уровень",
-          "icon": "minecraft:stone_stairs"
-        },
         {
           "type": "checkmark",
           "title": "Осмотреть лабораторию материи и треснувший пресс",
@@ -147,23 +238,34 @@
         },
         {
           "type": "checkmark",
-          "title": "Отдать отчёт Вардену",
-          "icon": "minecraft:anvil"
-        },
-        {
-          "type": "checkmark",
           "title": "Осмотреть лабораторию энергии и звенящий кристалл",
           "icon": "minecraft:amethyst_shard"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 18.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q82_forgotten_labs_intel2",
+      "title": "Разведка 2/3",
+      "subtitle": "Забытые лаборатории",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q82_forgotten_labs_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Найти отчёт лаборатории энергии",
           "icon": "minecraft:paper"
-        },
-        {
-          "type": "checkmark",
-          "title": "Отдать отчёт Селене",
-          "icon": "minecraft:writable_book"
         },
         {
           "type": "checkmark",
@@ -174,12 +276,28 @@
           "type": "checkmark",
           "title": "Найти отчёт лаборатории жизни",
           "icon": "minecraft:paper"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Отдать отчёт Рейнару",
-          "icon": "minecraft:bow"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 21.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q82_forgotten_labs_intel3",
+      "title": "Разведка 3/3",
+      "subtitle": "Забытые лаборатории",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q82_forgotten_labs_intel2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Осмотреть лабораторию пространства и карту неба",
@@ -189,11 +307,32 @@
           "type": "checkmark",
           "title": "Найти отчёт лаборатории пространства",
           "icon": "minecraft:paper"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 24.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q82_forgotten_labs_craft1",
+      "title": "Работа",
+      "subtitle": "Забытые лаборатории",
+      "icon": "minecraft:stone_stairs",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q82_forgotten_labs_intel3"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
-          "title": "Отдать отчёт Ориону",
-          "icon": "minecraft:compass"
+          "title": "Войти на исследовательский уровень",
+          "icon": "minecraft:stone_stairs"
         },
         {
           "type": "checkmark",
@@ -208,29 +347,70 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 450
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 27.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q82_forgotten_labs",
+      "title": "Забытые лаборатории",
+      "subtitle": "The Forgotten Laboratories",
+      "icon": "minecraft:brewing_stand",
+      "x": 30.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q82_forgotten_labs_craft1"
+      ],
+      "description": [
+        "На исследовательском уровне четыре лаборатории: материи, энергии, жизни и пространства. В каждой остался отчёт руководителя, и каждый отчёт нужно передать специалисту своего направления.",
+        "",
+        "Треснувший пресс, звенящий кристалл, зелёная колба среди высохшей оранжереи, карта неба с лишними звёздами. Все четыре отчёта обрываются в один и тот же день.",
+        "",
+        "Лиора раскладывает отчёты на полу коридора: «Четыре разных почерка. Четыре разных дела. И одна дата в конце каждого». Решите судьбу нестабильного образца и выберите, какую версию событий поддержать.",
+        "",
+        "Награда по сюжету: копии отчётов D9-04 - D9-07 в журнале, запись «Четыре дела»."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Отдать отчёт Вардену",
+          "icon": "minecraft:anvil"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отдать отчёт Селене",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отдать отчёт Рейнару",
+          "icon": "minecraft:bow"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отдать отчёт Ориону",
+          "icon": "minecraft:compass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 38
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p9_q83_dead_complex_voice",
-      "title": "Голос мёртвого комплекса",
-      "subtitle": "Voice of the Dead Complex",
-      "icon": "minecraft:observer",
-      "x": 4,
-      "y": 0,
+      "id": "euphoria:ch1_p9_q83_dead_complex_voice_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Голос мёртвого комплекса",
+      "icon": "minecraft:redstone_lamp",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p9_q82_forgotten_labs"
-      ],
-      "description": [
-        "Если в комплексе есть главный пульт, он там, где сходятся провода. Диспетчерская уровня II ждёт нового модуля и питания.",
-        "",
-        "Главный терминал пуст: модуль вынули или он сгорел. По инструкции дежурного резервный модуль лежит в шкафу экспериментальной камеры 3. Варден чинит выбитый контакт, а питание приходит тонкой веткой внешней линии, которую экспедиция вернула в Акте VIII.",
-        "",
-        "Стеклянная стена загорается панель за панелью. Терминал показывает статус обсерватории, девять удалённых объектов без связи и отказ в доступе к архиву, который находится под защитой хранителя. А потом система впервые обращается к экспедиции напрямую.",
-        "",
-        "Награда по сюжету: документы D9-08, D9-09, D9-10 в журнале, запись «Голос»."
       ],
       "tasks": [
         {
@@ -247,37 +427,28 @@
           "type": "checkmark",
           "title": "Прочитать инструкцию дежурного",
           "icon": "minecraft:paper"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Открыть шкаф в экспериментальной камере 3",
-          "icon": "minecraft:lever"
-        },
-        {
-          "type": "checkmark",
-          "title": "Забрать резервный модуль",
-          "icon": "minecraft:comparator"
-        },
-        {
-          "type": "checkmark",
-          "title": "Отдать модуль Вардену на починку контакта и забрать обратно",
-          "icon": "minecraft:anvil"
-        },
-        {
-          "type": "checkmark",
-          "title": "Установить модуль в терминал",
-          "icon": "minecraft:comparator"
-        },
-        {
-          "type": "checkmark",
-          "title": "Подать внешнее питание переключателем в техническом шкафу",
-          "icon": "minecraft:redstone_torch"
-        },
-        {
-          "type": "checkmark",
-          "title": "Включить терминал",
-          "icon": "minecraft:redstone_lamp"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 33.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q83_dead_complex_voice_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Голос мёртвого комплекса",
+      "icon": "minecraft:clock",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q83_dead_complex_voice_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Просмотреть раздел «Статус обсерватории»",
@@ -290,18 +461,106 @@
         },
         {
           "type": "checkmark",
+          "title": "Выслушать обращение системы",
+          "icon": "minecraft:note_block"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 36.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q83_dead_complex_voice_craft1",
+      "title": "Работа 1/3",
+      "subtitle": "Голос мёртвого комплекса",
+      "icon": "minecraft:lever",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q83_dead_complex_voice_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Открыть шкаф в экспериментальной камере 3",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Забрать резервный модуль",
+          "icon": "minecraft:comparator"
+        },
+        {
+          "type": "checkmark",
+          "title": "Установить модуль в терминал",
+          "icon": "minecraft:comparator"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 39.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q83_dead_complex_voice_craft2",
+      "title": "Работа 2/3",
+      "subtitle": "Голос мёртвого комплекса",
+      "icon": "minecraft:redstone_torch",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q83_dead_complex_voice_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подать внешнее питание переключателем в техническом шкафу",
+          "icon": "minecraft:redstone_torch"
+        },
+        {
+          "type": "checkmark",
+          "title": "Включить терминал",
+          "icon": "minecraft:redstone_lamp"
+        },
+        {
+          "type": "checkmark",
           "title": "Открыть аварийный журнал",
           "icon": "minecraft:book"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 42.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q83_dead_complex_voice_craft3",
+      "title": "Работа 3/3",
+      "subtitle": "Голос мёртвого комплекса",
+      "icon": "minecraft:barrier",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q83_dead_complex_voice_craft2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Попробовать открыть центральный архив",
           "icon": "minecraft:barrier"
-        },
-        {
-          "type": "checkmark",
-          "title": "Выслушать обращение системы",
-          "icon": "minecraft:note_block"
         },
         {
           "type": "checkmark",
@@ -311,36 +570,57 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 400
+          "type": "zlotie",
+          "amount": 2
         }
-      ]
+      ],
+      "x": 45.0,
+      "y": 0.0
     },
     {
-      "id": "euphoria:ch1_p9_q84_protocol_breach",
-      "title": "Нарушение протокола",
-      "subtitle": "Protocol Breach",
-      "icon": "minecraft:bell",
-      "x": 6,
-      "y": 0,
+      "id": "euphoria:ch1_p9_q83_dead_complex_voice",
+      "title": "Голос мёртвого комплекса",
+      "subtitle": "Voice of the Dead Complex",
+      "icon": "minecraft:observer",
+      "x": 48.0,
+      "y": 0.0,
       "dependencies": [
-        "euphoria:ch1_p9_q83_dead_complex_voice"
+        "euphoria:ch1_p9_q83_dead_complex_voice_craft3"
       ],
       "description": [
-        "Включение терминала разбудило локальную охрану. Свет стал янтарным, перегородки разрезали кольцевой коридор на отсеки, а из ниш вышли патрульные конструкции.",
+        "Если в комплексе есть главный пульт, он там, где сходятся провода. Диспетчерская уровня II ждёт нового модуля и питания.",
         "",
-        "Экспедицию разбросало по разным отсекам. Рейнар по переговорной трубке подсказывает: «Не беги. Они смотрят туда, где шумно». Пройти можно тихо через служебные проходы или пробиться через патрули. Механического стража у центрального прохода лучше обойти или отвлечь.",
+        "Главный терминал пуст: модуль вынули или он сгорел. По инструкции дежурного резервный модуль лежит в шкафу экспериментальной камеры 3. Варден чинит выбитый контакт, а питание приходит тонкой веткой внешней линии, которую экспедиция вернула в Акте VIII.",
         "",
-        "На посту безопасности модуль идентификации разбит, а недостающая плата значится в журнале выдачи за сотрудником из соседнего отсека. Снять защиту можно законно, через восстановленный модуль, или силой, перегрузив цепь поста.",
+        "Стеклянная стена загорается панель за панелью. Терминал показывает статус обсерватории, девять удалённых объектов без связи и отказ в доступе к архиву, который находится под защитой хранителя. А потом система впервые обращается к экспедиции напрямую.",
         "",
-        "Награда по сюжету: модуль идентификации (при законном способе), обломки конструкций для ремонта у Вардена, документы D9-14 и D9-02; достижение «Тихий шаг», если не победить ни одной конструкции."
+        "Награда по сюжету: документы D9-08, D9-09, D9-10 в журнале, запись «Голос»."
       ],
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Пережить смену режима: тревога на уровне II",
-          "icon": "minecraft:bell"
-        },
+          "title": "Отдать модуль Вардену на починку контакта и забрать обратно",
+          "icon": "minecraft:anvil"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 33
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p9_q84_protocol_breach_intel1",
+      "title": "Разведка 1/3",
+      "subtitle": "Нарушение протокола",
+      "icon": "minecraft:goat_horn",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q83_dead_complex_voice"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Выслушать Рейнара по переговорной трубке",
@@ -355,12 +635,28 @@
           "type": "checkmark",
           "title": "Миновать патрульных наблюдателей в отсеке 2: обойти или победить",
           "icon": "minecraft:ender_eye"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Обойти или отвлечь механического стража у центрального прохода",
-          "icon": "minecraft:glass_bottle"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 51.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q84_protocol_breach_intel2",
+      "title": "Разведка 2/3",
+      "subtitle": "Нарушение протокола",
+      "icon": "minecraft:shield",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q84_protocol_breach_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Найти пост безопасности",
@@ -375,22 +671,117 @@
           "type": "checkmark",
           "title": "Прочитать протокол доступа сектора",
           "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 54.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q84_protocol_breach_intel3",
+      "title": "Разведка 3/3",
+      "subtitle": "Нарушение протокола",
+      "icon": "minecraft:barrel",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q84_protocol_breach_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти недостающую плату в шкафчике сотрудника по журналу выдачи",
+          "icon": "minecraft:barrel"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 57.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q84_protocol_breach_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Нарушение протокола",
+      "icon": "minecraft:campfire",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q83_dead_complex_voice"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собраться с экспедицией у поста",
+          "icon": "minecraft:campfire"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 51.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q84_protocol_breach_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Нарушение протокола",
+      "icon": "minecraft:bell",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q84_protocol_breach_intel3",
+        "euphoria:ch1_p9_q84_protocol_breach_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Пережить смену режима: тревога на уровне II",
+          "icon": "minecraft:bell"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обойти или отвлечь механического стража у центрального прохода",
+          "icon": "minecraft:glass_bottle"
         },
         {
           "type": "checkmark",
           "title": "Забрать повреждённый модуль идентификации",
           "icon": "minecraft:comparator"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Найти недостающую плату в шкафчике сотрудника по журналу выдачи",
-          "icon": "minecraft:barrel"
-        },
-        {
-          "type": "checkmark",
-          "title": "Отдать модуль и плату Вардену",
-          "icon": "minecraft:anvil"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 60.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q84_protocol_breach_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Нарушение протокола",
+      "icon": "minecraft:redstone",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q84_protocol_breach_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Восстановить локальное управление выбранным способом: законно или перегрузкой",
@@ -400,45 +791,61 @@
           "type": "checkmark",
           "title": "Разблокировать исследовательский сектор",
           "icon": "minecraft:iron_door"
-        },
-        {
-          "type": "checkmark",
-          "title": "Собраться с экспедицией у поста",
-          "icon": "minecraft:campfire"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 500
+          "type": "zlotie",
+          "amount": 2
         }
-      ]
+      ],
+      "x": 63.0,
+      "y": 0.0
     },
     {
-      "id": "euphoria:ch1_p9_q85_last_days_eliari",
-      "title": "Последние дни Элиари",
-      "subtitle": "The Last Days of the Eliari",
-      "icon": "minecraft:lectern",
-      "x": 8,
-      "y": 0,
+      "id": "euphoria:ch1_p9_q84_protocol_breach",
+      "title": "Нарушение протокола",
+      "subtitle": "Protocol Breach",
+      "icon": "minecraft:bell",
+      "x": 66.0,
+      "y": 0.0,
       "dependencies": [
-        "euphoria:ch1_p9_q84_protocol_breach"
+        "euphoria:ch1_p9_q84_protocol_breach_craft2"
       ],
       "description": [
-        "«Лаборатории говорят, что они делали. Теперь я хочу знать, как они жили». Жилой и административный уровень хранит дневники, протоколы собраний и журналы последних дней станции.",
+        "Включение терминала разбудило локальную охрану. Свет стал янтарным, перегородки разрезали кольцевой коридор на отсеки, а из ниш вышли патрульные конструкции.",
         "",
-        "Недопитые кружки, детский рисунок на стене, недописанное меню в столовой. В медпункте растут жалобы на бессонницу у тех, кто работал с энергией и пространством. На собрании 112 сотрудники требуют остановить работы, на собрании 114 им отказывают большинством в один голос. Время блокировки в журнале охраны не совпадает с аварийным журналом.",
+        "Экспедицию разбросало по разным отсекам. Рейнар по переговорной трубке подсказывает: «Не беги. Они смотрят туда, где шумно». Пройти можно тихо через служебные проходы или пробиться через патрули. Механического стража у центрального прохода лучше обойти или отвлечь.",
         "",
-        "Соберите пять фрагментов аварийного журнала и вместе с Лиорой восстановите последовательность событий. Документы противоречат друг другу: у истории есть порядок, но нет конца.",
+        "На посту безопасности модуль идентификации разбит, а недостающая плата значится в журнале выдачи за сотрудником из соседнего отсека. Снять защиту можно законно, через восстановленный модуль, или силой, перегрузив цепь поста.",
         "",
-        "Награда по сюжету: дневник Мэйры Ольвен, протокол собрания, журнал безопасности, документы D9-15 - D9-26 и D9-33, запись «Последние дни»; достижение «Тот, кто читает» за все 12 документов уровня."
+        "Награда по сюжету: модуль идентификации (при законном способе), обломки конструкций для ремонта у Вардена, документы D9-14 и D9-02; достижение «Тихий шаг», если не победить ни одной конструкции."
       ],
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Войти на жилой уровень",
-          "icon": "minecraft:oak_door"
-        },
+          "title": "Отдать модуль и плату Вардену",
+          "icon": "minecraft:anvil"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p9_q85_last_days_eliari_intel1",
+      "title": "Разведка 1/4",
+      "subtitle": "Последние дни Элиари",
+      "icon": "minecraft:red_bed",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q84_protocol_breach"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Осмотреть жилые комнаты (0/3, любые)",
@@ -453,7 +860,28 @@
           "type": "checkmark",
           "title": "Найти кабинет директора",
           "icon": "minecraft:lectern"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 69.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q85_last_days_eliari_intel2",
+      "title": "Разведка 2/4",
+      "subtitle": "Последние дни Элиари",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q85_last_days_eliari_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Прочитать служебную записку и ответ директора",
@@ -468,7 +896,28 @@
           "type": "checkmark",
           "title": "Найти предупреждения о нестабильности на доске объявлений у столовой",
           "icon": "minecraft:oak_sign"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 72.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q85_last_days_eliari_intel3",
+      "title": "Разведка 3/4",
+      "subtitle": "Последние дни Элиари",
+      "icon": "minecraft:book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q85_last_days_eliari_intel2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Прочитать журнал безопасности в локальном архиве",
@@ -483,21 +932,85 @@
           "type": "checkmark",
           "title": "Осмотреть медпункт и медицинский журнал",
           "icon": "minecraft:glistering_melon_slice"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Собрать пять фрагментов аварийного журнала (0/5)",
-          "icon": "minecraft:paper"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 75.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q85_last_days_eliari_intel4",
+      "title": "Разведка 4/4",
+      "subtitle": "Последние дни Элиари",
+      "icon": "minecraft:leather_boots",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q85_last_days_eliari_intel3"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Осмотреть эвакуационное помещение",
           "icon": "minecraft:leather_boots"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 78.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q85_last_days_eliari_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Последние дни Элиари",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q84_protocol_breach"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
-          "title": "Принести всё Лиоре в библиотеку",
-          "icon": "minecraft:chiseled_bookshelf"
+          "title": "Собрать пять фрагментов аварийного журнала (0/5)",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 69.0,
+      "y": -2.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q85_last_days_eliari_craft1",
+      "title": "Работа",
+      "subtitle": "Последние дни Элиари",
+      "icon": "minecraft:oak_door",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q85_last_days_eliari_intel4",
+        "euphoria:ch1_p9_q85_last_days_eliari_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Войти на жилой уровень",
+          "icon": "minecraft:oak_door"
         },
         {
           "type": "checkmark",
@@ -512,36 +1025,57 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 450
+          "type": "zlotie",
+          "amount": 2
         }
-      ]
+      ],
+      "x": 81.0,
+      "y": 0.0
     },
     {
-      "id": "euphoria:ch1_p9_q86_heart_of_machine",
-      "title": "Сердце машины",
-      "subtitle": "Heart of the Machine",
-      "icon": "minecraft:beacon",
-      "x": 10,
-      "y": 0,
+      "id": "euphoria:ch1_p9_q85_last_days_eliari",
+      "title": "Последние дни Элиари",
+      "subtitle": "The Last Days of the Eliari",
+      "icon": "minecraft:lectern",
+      "x": 84.0,
+      "y": 0.0,
       "dependencies": [
-        "euphoria:ch1_p9_q85_last_days_eliari"
+        "euphoria:ch1_p9_q85_last_days_eliari_craft1"
       ],
       "description": [
-        "«Наверху мы читали. Внизу будем чинить». Без энергии центральный узел не откроется, и Варден ведёт игрока на технический уровень, к мёртвому реактору обсерватории.",
+        "«Лаборатории говорят, что они делали. Теперь я хочу знать, как они жили». Жилой и административный уровень хранит дневники, протоколы собраний и журналы последних дней станции.",
         "",
-        "В мастерских инструменты разложены так, будто инженеры собирались вернуться через пять минут. Журнал показывает: они трижды просили остановить реактор, и трижды им отказали. Охлаждение забито кристаллическим налётом, линии оборваны, по тоннелям ходят ремонтные автоматы и энергетические дозорные.",
+        "Недопитые кружки, детский рисунок на стене, недописанное меню в столовой. В медпункте растут жалобы на бессонницу у тех, кто работал с энергией и пространством. На собрании 112 сотрудники требуют остановить работы, на собрании 114 им отказывают большинством в один голос. Время блокировки в журнале охраны не совпадает с аварийным журналом.",
         "",
-        "Реактор восстанавливается в десять шагов: схема, охлаждение, компоненты, резервная ячейка, четыре линии, стабилизатор, синхронизация фаз, запуск. Свет поднимается этажами снизу вверх, лифты оживают, а в глубине уровня V загорается одна красная лампа.",
+        "Соберите пять фрагментов аварийного журнала и вместе с Лиорой восстановите последовательность событий. Документы противоречат друг другу: у истории есть порядок, но нет конца.",
         "",
-        "Награда по сюжету: схема питания, руководство по реактору, документы D9-27 - D9-29, запись «Сердце машины», достижение «Они хорошо строили»."
+        "Награда по сюжету: дневник Мэйры Ольвен, протокол собрания, журнал безопасности, документы D9-15 - D9-26 и D9-33, запись «Последние дни»; достижение «Тот, кто читает» за все 12 документов уровня."
       ],
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Спуститься на технический уровень",
-          "icon": "minecraft:ladder"
-        },
+          "title": "Принести всё Лиоре в библиотеку",
+          "icon": "minecraft:chiseled_bookshelf"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 38
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p9_q86_heart_of_machine_intel1",
+      "title": "Разведка 1/3",
+      "subtitle": "Сердце машины",
+      "icon": "minecraft:map",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q85_last_days_eliari"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Найти схему внутреннего питания",
@@ -556,6 +1090,94 @@
           "type": "checkmark",
           "title": "Осмотреть реакторный зал",
           "icon": "minecraft:beacon"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 87.0,
+      "y": -2.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q86_heart_of_machine_intel2",
+      "title": "Разведка 2/3",
+      "subtitle": "Сердце машины",
+      "icon": "minecraft:iron_ingot",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q86_heart_of_machine_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти компоненты охлаждения на складе компонентов (0/2)",
+          "icon": "minecraft:iron_ingot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти резервную энергетическую ячейку в мастерских",
+          "icon": "minecraft:redstone_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти стабилизатор и установить его в реактор",
+          "icon": "minecraft:lodestone"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 90.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q86_heart_of_machine_intel3",
+      "title": "Разведка 3/3",
+      "subtitle": "Сердце машины",
+      "icon": "minecraft:anvil",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q86_heart_of_machine_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Варденом и выбрать подготовку перед уровнем V",
+          "icon": "minecraft:anvil"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 93.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q86_heart_of_machine_craft1",
+      "title": "Работа 1/3",
+      "subtitle": "Сердце машины",
+      "icon": "minecraft:ladder",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q86_heart_of_machine_intel3"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Спуститься на технический уровень",
+          "icon": "minecraft:ladder"
         },
         {
           "type": "checkmark",
@@ -564,19 +1186,30 @@
         },
         {
           "type": "checkmark",
-          "title": "Найти компоненты охлаждения на складе компонентов (0/2)",
-          "icon": "minecraft:iron_ingot"
-        },
-        {
-          "type": "checkmark",
           "title": "Восстановить систему охлаждения",
           "icon": "minecraft:blue_ice"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Найти резервную энергетическую ячейку в мастерских",
-          "icon": "minecraft:redstone_block"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 96.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q86_heart_of_machine_craft2",
+      "title": "Работа 2/3",
+      "subtitle": "Сердце машины",
+      "icon": "minecraft:redstone_block",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q86_heart_of_machine_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Установить ячейку в распределительной",
@@ -589,14 +1222,30 @@
         },
         {
           "type": "checkmark",
-          "title": "Найти стабилизатор и установить его в реактор",
-          "icon": "minecraft:lodestone"
-        },
-        {
-          "type": "checkmark",
           "title": "Синхронизировать фазы на пульте",
           "icon": "minecraft:repeater"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 99.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q86_heart_of_machine_craft3",
+      "title": "Работа 3/3",
+      "subtitle": "Сердце машины",
+      "icon": "minecraft:beacon",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q86_heart_of_machine_craft2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Восстановить реактор",
@@ -611,54 +1260,65 @@
           "type": "checkmark",
           "title": "Пережить скачок напряжения: продержаться у пульта 90 секунд",
           "icon": "minecraft:iron_sword"
-        },
-        {
-          "type": "checkmark",
-          "title": "Поговорить с Варденом и выбрать подготовку перед уровнем V",
-          "icon": "minecraft:anvil"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 500
+          "type": "zlotie",
+          "amount": 2
         }
-      ]
+      ],
+      "x": 102.0,
+      "y": 0.0
     },
     {
-      "id": "euphoria:ch1_p9_q87_last_line",
-      "title": "Последний рубеж",
-      "subtitle": "The Last Line",
-      "icon": "minecraft:armor_stand",
-      "x": 12,
-      "y": 0,
+      "id": "euphoria:ch1_p9_q86_heart_of_machine",
+      "title": "Сердце машины",
+      "subtitle": "Heart of the Machine",
+      "icon": "minecraft:beacon",
+      "x": 105.0,
+      "y": 0.0,
       "dependencies": [
-        "euphoria:ch1_p9_q86_heart_of_machine"
+        "euphoria:ch1_p9_q86_heart_of_machine_craft3"
       ],
       "description": [
-        "«Дальше идёт то, что охраняют. Если охраняют, значит, будет драка. Готовимся по-взрослому». Лифт опускается на уровень ядра, к комнате подготовки перед камерой хранителя.",
+        "«Наверху мы читали. Внизу будем чинить». Без энергии центральный узел не откроется, и Варден ведёт игрока на технический уровень, к мёртвому реактору обсерватории.",
         "",
-        "Коридор защищён тяжёлым защитником и патрулями, а неактивные стражи в нишах провожают игрока поворотом головы. В комнате подготовки записка: «Не трогайте его, если он не трогает вас. Он делает то, что мы приказали». Через смотровое окно виден хранитель с потухшим ядром в груди.",
+        "В мастерских инструменты разложены так, будто инженеры собирались вернуться через пять минут. Журнал показывает: они трижды просили остановить реактор, и трижды им отказали. Охлаждение забито кристаллическим налётом, линии оборваны, по тоннелям ходят ремонтные автоматы и энергетические дозорные.",
         "",
-        "Каждый специалист вносит свой вклад: паспорт хранителя, схема защитных протоколов, последний приказ, медицинский набор, ритм ядра. В конце Рейнар спрашивает, кто пойдёт внутрь.",
+        "Реактор восстанавливается в десять шагов: схема, охлаждение, компоненты, резервная ячейка, четыре линии, стабилизатор, синхронизация фаз, запуск. Свет поднимается этажами снизу вверх, лифты оживают, а в глубине уровня V загорается одна красная лампа.",
         "",
-        "Награда по сюжету: схема защитных протоколов, медицинский набор Ивара (3 зелья исцеления II и 1 зелье сопротивления), данные о ритме ядра, документы D9-30, D9-31, D9-32, D9-34, запись «Последний рубеж»."
+        "Награда по сюжету: схема питания, руководство по реактору, документы D9-27 - D9-29, запись «Сердце машины», достижение «Они хорошо строили»."
       ],
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Спуститься на уровень ядра",
-          "icon": "minecraft:rail"
-        },
+          "title": "Подвести итог: «Сердце машины»",
+          "icon": "minecraft:beacon"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p9_q87_last_line_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Последний рубеж",
+      "icon": "minecraft:deepslate_bricks",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q86_heart_of_machine"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Пройти коридор уровня V",
           "icon": "minecraft:deepslate_bricks"
-        },
-        {
-          "type": "checkmark",
-          "title": "Победить тяжёлого защитника в коридоре",
-          "icon": "minecraft:iron_sword"
         },
         {
           "type": "checkmark",
@@ -669,7 +1329,28 @@
           "type": "checkmark",
           "title": "Прочитать записку на столе",
           "icon": "minecraft:paper"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 108.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q87_last_line_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Последний рубеж",
+      "icon": "minecraft:book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q87_last_line_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Прочитать журнал последних событий",
@@ -679,12 +1360,64 @@
           "type": "checkmark",
           "title": "Осмотреть хранителя через смотровое окно",
           "icon": "minecraft:glass_pane"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 111.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q87_last_line_craft1",
+      "title": "Работа 1/4",
+      "subtitle": "Последний рубеж",
+      "icon": "minecraft:rail",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q87_last_line_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Спуститься на уровень ядра",
+          "icon": "minecraft:rail"
+        },
+        {
+          "type": "checkmark",
+          "title": "Победить тяжёлого защитника в коридоре",
+          "icon": "minecraft:iron_sword"
         },
         {
           "type": "checkmark",
           "title": "Получить от Селены паспорт хранителя",
           "icon": "minecraft:writable_book"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 114.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q87_last_line_craft2",
+      "title": "Работа 2/4",
+      "subtitle": "Последний рубеж",
+      "icon": "minecraft:map",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q87_last_line_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Получить от Вардена схему защитных протоколов",
@@ -699,7 +1432,28 @@
           "type": "checkmark",
           "title": "Получить от Ивара медицинский набор",
           "icon": "minecraft:potion"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 117.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q87_last_line_craft3",
+      "title": "Работа 3/4",
+      "subtitle": "Последний рубеж",
+      "icon": "minecraft:clock",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q87_last_line_craft2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Получить от Ориона данные о ритме ядра",
@@ -714,7 +1468,28 @@
           "type": "checkmark",
           "title": "Активировать контрольную точку",
           "icon": "minecraft:respawn_anchor"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 120.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q87_last_line_craft4",
+      "title": "Работа 4/4",
+      "subtitle": "Последний рубеж",
+      "icon": "minecraft:shield",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q87_last_line_craft3"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Обсудить план с Рейнаром и выбрать поддержку в бою",
@@ -723,29 +1498,81 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 400
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 123.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q87_last_line",
+      "title": "Последний рубеж",
+      "subtitle": "The Last Line",
+      "icon": "minecraft:armor_stand",
+      "x": 126.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q87_last_line_craft4"
+      ],
+      "description": [
+        "«Дальше идёт то, что охраняют. Если охраняют, значит, будет драка. Готовимся по-взрослому». Лифт опускается на уровень ядра, к комнате подготовки перед камерой хранителя.",
+        "",
+        "Коридор защищён тяжёлым защитником и патрулями, а неактивные стражи в нишах провожают игрока поворотом головы. В комнате подготовки записка: «Не трогайте его, если он не трогает вас. Он делает то, что мы приказали». Через смотровое окно виден хранитель с потухшим ядром в груди.",
+        "",
+        "Каждый специалист вносит свой вклад: паспорт хранителя, схема защитных протоколов, последний приказ, медицинский набор, ритм ядра. В конце Рейнар спрашивает, кто пойдёт внутрь.",
+        "",
+        "Награда по сюжету: схема защитных протоколов, медицинский набор Ивара (3 зелья исцеления II и 1 зелье сопротивления), данные о ритме ядра, документы D9-30, D9-31, D9-32, D9-34, запись «Последний рубеж»."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог: «Последний рубеж»",
+          "icon": "minecraft:armor_stand"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 33
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p9_q88_last_guardian",
-      "title": "Последний хранитель",
-      "subtitle": "The Last Guardian",
-      "icon": "minecraft:netherite_sword",
-      "x": 14,
-      "y": 0,
+      "id": "euphoria:ch1_p9_q88_last_guardian_intel1",
+      "title": "Разведка",
+      "subtitle": "Последний хранитель",
+      "icon": "minecraft:heart_of_the_sea",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p9_q87_last_line"
       ],
-      "description": [
-        "Шлюз открывается медленно. В центре круглой камеры стоит хранитель, и ядро в его груди загорается: «Персонал не обнаружен. Доступ не подтверждён. Протокол хранения активен».",
-        "",
-        "Бой идёт в три фазы. «Протокол защиты» - прямой бой, щит и патрульные наблюдатели. «Четыре протокола» - хранитель включает протоколы через узлы по краям арены, и каждый узел нужно отключить. «Последний приказ» - без щита, тяжёлые удары оставляют трещины в полу. Бить нужно в ядро, когда оно открывается после «вдоха».",
-        "",
-        "На 10% хранитель произносит: «Приказ: никого не пускать до возвращения персонала. Персонал... не возвращается». После победы он не умирает, а опускается на колено.",
-        "",
-        "Награда по сюжету: диск M9-08 «Последний хранитель», 2 осколка Элиари, достижение «Последний хранитель», звание «Тот, кто дошёл до сердца» за победу без смертей."
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подойти к хранителю после боя",
+          "icon": "minecraft:heart_of_the_sea"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 129.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q88_last_guardian_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Последний хранитель",
+      "icon": "minecraft:iron_door",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q88_last_guardian_intel1"
       ],
       "tasks": [
         {
@@ -762,7 +1589,28 @@
           "type": "checkmark",
           "title": "Фаза 1 «Протокол защиты»: снизить здоровье хранителя до 70%",
           "icon": "minecraft:shield"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 132.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q88_last_guardian_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Последний хранитель",
+      "icon": "minecraft:lever",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q88_last_guardian_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Фаза 2 «Четыре протокола»: отключить четыре узла протоколов (0/4)",
@@ -777,17 +1625,47 @@
           "type": "checkmark",
           "title": "Фаза 3 «Последний приказ»: победить хранителя",
           "icon": "minecraft:netherite_sword"
-        },
-        {
-          "type": "checkmark",
-          "title": "Подойти к хранителю после боя",
-          "icon": "minecraft:heart_of_the_sea"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 700
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 135.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q88_last_guardian",
+      "title": "Последний хранитель",
+      "subtitle": "The Last Guardian",
+      "icon": "minecraft:netherite_sword",
+      "x": 138.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q88_last_guardian_craft2"
+      ],
+      "description": [
+        "Шлюз открывается медленно. В центре круглой камеры стоит хранитель, и ядро в его груди загорается: «Персонал не обнаружен. Доступ не подтверждён. Протокол хранения активен».",
+        "",
+        "Бой идёт в три фазы. «Протокол защиты» - прямой бой, щит и патрульные наблюдатели. «Четыре протокола» - хранитель включает протоколы через узлы по краям арены, и каждый узел нужно отключить. «Последний приказ» - без щита, тяжёлые удары оставляют трещины в полу. Бить нужно в ядро, когда оно открывается после «вдоха».",
+        "",
+        "На 10% хранитель произносит: «Приказ: никого не пускать до возвращения персонала. Персонал... не возвращается». После победы он не умирает, а опускается на колено.",
+        "",
+        "Награда по сюжету: диск M9-08 «Последний хранитель», 2 осколка Элиари, достижение «Последний хранитель», звание «Тот, кто дошёл до сердца» за победу без смертей."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог: «Последний хранитель»",
+          "icon": "minecraft:netherite_sword"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
         },
         {
           "type": "item",
@@ -797,23 +1675,14 @@
       ]
     },
     {
-      "id": "euphoria:ch1_p9_q89_right_to_know",
-      "title": "Право на знание",
-      "subtitle": "The Right to Know",
+      "id": "euphoria:ch1_p9_q89_right_to_know_intel1",
+      "title": "Разведка",
+      "subtitle": "Право на знание",
       "icon": "minecraft:heart_of_the_sea",
-      "x": 16,
-      "y": 0,
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p9_q88_last_guardian"
-      ],
-      "description": [
-        "Хранитель стоит на колене, ядро едва светится. Он поднимает голову и спрашивает: «Персонал?». Лиора тихо: «Он ещё здесь. Что мы с ним сделаем?»",
-        "",
-        "Модуль управления в его груди держит доступ к центральному узлу. Модуль и центральный ключ извлекаются вместе, а судьбу хранителя предстоит решить: полностью отключить, перевести в безопасный режим ожидания или сохранить повреждённый модуль памяти.",
-        "",
-        "Затем модуль оживляет пульт управления и открывает аварийный архив. «Право на знание - это не право знать всё. Это право решать, кто узнает». Решите, с кем поделиться полными данными. Эти решения нельзя изменить.",
-        "",
-        "Награда по сюжету: центральный ключ, осколок хранителя (если сохранить модуль), запись «Право на знание»."
       ],
       "tasks": [
         {
@@ -828,6 +1697,32 @@
         },
         {
           "type": "checkmark",
+          "title": "Выслушать мнения Рейнара, Селены и Ориона о судьбе хранителя",
+          "icon": "minecraft:book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 141.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q89_right_to_know_craft1",
+      "title": "Работа 1/3",
+      "subtitle": "Право на знание",
+      "icon": "minecraft:comparator",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q89_right_to_know_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
           "title": "Извлечь модуль управления",
           "icon": "minecraft:comparator"
         },
@@ -838,14 +1733,30 @@
         },
         {
           "type": "checkmark",
-          "title": "Выслушать мнения Рейнара, Селены и Ориона о судьбе хранителя",
-          "icon": "minecraft:book"
-        },
-        {
-          "type": "checkmark",
           "title": "Решить судьбу хранителя: отключение, ожидание или сохранение модуля",
           "icon": "minecraft:redstone_torch"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 144.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q89_right_to_know_craft2",
+      "title": "Работа 2/3",
+      "subtitle": "Право на знание",
+      "icon": "minecraft:iron_door",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q89_right_to_know_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Войти в зал модуля управления",
@@ -860,7 +1771,28 @@
           "type": "checkmark",
           "title": "Восстановить доступ к центральному узлу",
           "icon": "minecraft:lodestone"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 147.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q89_right_to_know_craft3",
+      "title": "Работа 3/3",
+      "subtitle": "Право на знание",
+      "icon": "minecraft:chiseled_bookshelf",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q89_right_to_know_craft2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Активировать аварийный архив",
@@ -874,10 +1806,215 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 450
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 150.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q89_right_to_know",
+      "title": "Право на знание",
+      "subtitle": "The Right to Know",
+      "icon": "minecraft:heart_of_the_sea",
+      "x": 153.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q89_right_to_know_craft3"
+      ],
+      "description": [
+        "Хранитель стоит на колене, ядро едва светится. Он поднимает голову и спрашивает: «Персонал?». Лиора тихо: «Он ещё здесь. Что мы с ним сделаем?»",
+        "",
+        "Модуль управления в его груди держит доступ к центральному узлу. Модуль и центральный ключ извлекаются вместе, а судьбу хранителя предстоит решить: полностью отключить, перевести в безопасный режим ожидания или сохранить повреждённый модуль памяти.",
+        "",
+        "Затем модуль оживляет пульт управления и открывает аварийный архив. «Право на знание - это не право знать всё. Это право решать, кто узнает». Решите, с кем поделиться полными данными. Эти решения нельзя изменить.",
+        "",
+        "Награда по сюжету: центральный ключ, осколок хранителя (если сохранить модуль), запись «Право на знание»."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог: «Право на знание»",
+          "icon": "minecraft:heart_of_the_sea"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 38
         }
       ]
+    },
+    {
+      "id": "euphoria:ch1_p9_q90_day_everything_changed_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "День, когда всё изменилось",
+      "icon": "minecraft:music_disc_11",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q89_right_to_know"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти запись 047 в аварийном архиве",
+          "icon": "minecraft:music_disc_11"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти фрагмент в стеллаже архива",
+          "icon": "minecraft:chiseled_bookshelf"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти фрагмент в считывателе у входа",
+          "icon": "minecraft:observer"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 156.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q90_day_everything_changed_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "День, когда всё изменилось",
+      "icon": "minecraft:leather_chestplate",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q90_day_everything_changed_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти фрагмент в куртке архивариуса",
+          "icon": "minecraft:leather_chestplate"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подойти к двери архива",
+          "icon": "minecraft:iron_door"
+        },
+        {
+          "type": "checkmark",
+          "title": "Наблюдать за дверью: четыре символа",
+          "icon": "minecraft:ender_eye"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 159.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q90_day_everything_changed_craft1",
+      "title": "Работа 1/3",
+      "subtitle": "День, когда всё изменилось",
+      "icon": "minecraft:jukebox",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q90_day_everything_changed_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Прослушать повреждённую запись",
+          "icon": "minecraft:jukebox"
+        },
+        {
+          "type": "checkmark",
+          "title": "Восстановить запись 047",
+          "icon": "minecraft:note_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Прослушать запись вместе с экспедицией",
+          "icon": "minecraft:jukebox"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 162.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q90_day_everything_changed_craft2",
+      "title": "Работа 2/3",
+      "subtitle": "День, когда всё изменилось",
+      "icon": "minecraft:book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q90_day_everything_changed_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Обсудить запись с Лиорой",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Составить итоговый отчёт и выбрать его акцент",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вставить центральный ключ",
+          "icon": "minecraft:trial_key"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 165.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p9_q90_day_everything_changed_craft3",
+      "title": "Работа 3/3",
+      "subtitle": "День, когда всё изменилось",
+      "icon": "minecraft:compass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q90_day_everything_changed_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Завершить экспедицию",
+          "icon": "minecraft:compass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 168.0,
+      "y": 0.0
     },
     {
       "id": "euphoria:ch1_p9_q90_day_everything_changed",
@@ -886,10 +2023,10 @@
       "icon": "minecraft:music_disc_11",
       "shape": "diamond",
       "size": 1.25,
-      "x": 18,
-      "y": 0,
+      "x": 171.0,
+      "y": 0.0,
       "dependencies": [
-        "euphoria:ch1_p9_q89_right_to_know"
+        "euphoria:ch1_p9_q90_day_everything_changed_craft3"
       ],
       "description": [
         "Из всех носителей аварийного архива читается только один, и тот повреждён: запись 047. Голос архивариуса Нема Аруна прерывается треском.",
@@ -903,74 +2040,14 @@
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Найти запись 047 в аварийном архиве",
+          "title": "Подвести итог: «День, когда всё изменилось»",
           "icon": "minecraft:music_disc_11"
-        },
-        {
-          "type": "checkmark",
-          "title": "Прослушать повреждённую запись",
-          "icon": "minecraft:jukebox"
-        },
-        {
-          "type": "checkmark",
-          "title": "Найти фрагмент в стеллаже архива",
-          "icon": "minecraft:chiseled_bookshelf"
-        },
-        {
-          "type": "checkmark",
-          "title": "Найти фрагмент в считывателе у входа",
-          "icon": "minecraft:observer"
-        },
-        {
-          "type": "checkmark",
-          "title": "Найти фрагмент в куртке архивариуса",
-          "icon": "minecraft:leather_chestplate"
-        },
-        {
-          "type": "checkmark",
-          "title": "Восстановить запись 047",
-          "icon": "minecraft:note_block"
-        },
-        {
-          "type": "checkmark",
-          "title": "Прослушать запись вместе с экспедицией",
-          "icon": "minecraft:jukebox"
-        },
-        {
-          "type": "checkmark",
-          "title": "Обсудить запись с Лиорой",
-          "icon": "minecraft:book"
-        },
-        {
-          "type": "checkmark",
-          "title": "Составить итоговый отчёт и выбрать его акцент",
-          "icon": "minecraft:writable_book"
-        },
-        {
-          "type": "checkmark",
-          "title": "Подойти к двери архива",
-          "icon": "minecraft:iron_door"
-        },
-        {
-          "type": "checkmark",
-          "title": "Вставить центральный ключ",
-          "icon": "minecraft:trial_key"
-        },
-        {
-          "type": "checkmark",
-          "title": "Наблюдать за дверью: четыре символа",
-          "icon": "minecraft:ender_eye"
-        },
-        {
-          "type": "checkmark",
-          "title": "Завершить экспедицию",
-          "icon": "minecraft:compass"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 600
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -980,8 +2057,8 @@
       "subtitle": "An Ordinary Life",
       "icon": "minecraft:flower_pot",
       "shape": "square",
-      "x": 8,
-      "y": 2,
+      "x": 87.0,
+      "y": 0.0,
       "dependencies": [
         "euphoria:ch1_p9_q85_last_days_eliari"
       ],
@@ -1016,8 +2093,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 200
+          "type": "zlotie",
+          "amount": 17
         }
       ]
     },
@@ -1027,8 +2104,8 @@
       "subtitle": "The Unfinished Experiment",
       "icon": "minecraft:glow_berries",
       "shape": "square",
-      "x": 6,
-      "y": 2,
+      "x": 69.0,
+      "y": 2.0,
       "dependencies": [
         "euphoria:ch1_p9_q84_protocol_breach"
       ],
@@ -1068,8 +2145,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 250
+          "type": "zlotie",
+          "amount": 21
         }
       ]
     },
@@ -1079,8 +2156,8 @@
       "subtitle": "The Evacuation Order",
       "icon": "minecraft:paper",
       "shape": "square",
-      "x": 8,
-      "y": 3,
+      "x": 87.0,
+      "y": 2.0,
       "dependencies": [
         "euphoria:ch1_p9_q85_last_days_eliari"
       ],
@@ -1120,8 +2197,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 200
+          "type": "zlotie",
+          "amount": 17
         }
       ]
     },
@@ -1131,8 +2208,8 @@
       "subtitle": "The Machine That Remembers",
       "icon": "minecraft:iron_golem_spawn_egg",
       "shape": "square",
-      "x": 10,
-      "y": 2,
+      "x": 108.0,
+      "y": 1.0,
       "dependencies": [
         "euphoria:ch1_p9_q86_heart_of_machine"
       ],
@@ -1172,8 +2249,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 300
+          "type": "zlotie",
+          "amount": 25
         }
       ]
     },
@@ -1183,8 +2260,8 @@
       "subtitle": "The Zero Record",
       "icon": "minecraft:music_disc_13",
       "shape": "square",
-      "x": 18,
-      "y": 2,
+      "x": 174.0,
+      "y": 0.0,
       "dependencies": [
         "euphoria:ch1_p9_q90_day_everything_changed"
       ],
@@ -1219,8 +2296,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 350
+          "type": "zlotie",
+          "amount": 29
         }
       ]
     }

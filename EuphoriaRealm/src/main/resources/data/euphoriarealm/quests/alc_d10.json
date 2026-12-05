@@ -57,37 +57,22 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 750
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
     {
-      "id": "euphoria:alc_q116",
-      "title": "Доли компонентов",
-      "subtitle": "Component Shares",
-      "icon": "minecraft:paper",
-      "x": 2.0,
-      "y": 0.0,
-      "description": [
-        "Купаж - это доли. Ксения даёт задание: смешать красное и белое в трёх разных долях и понять, какая ближе к целевому профилю.",
-        "",
-        "Требуется: завершённый Акт V Главы II."
-      ],
+      "id": "euphoria:alc_q116_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Доли компонентов",
+      "icon": "minecraft:glass_bottle",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:alc_q115"
       ],
       "tasks": [
-        {
-          "type": "checkmark",
-          "title": "Взять красное домашнее",
-          "icon": "minecraft:red_dye"
-        },
-        {
-          "type": "checkmark",
-          "title": "Взять белое домашнее",
-          "icon": "minecraft:white_dye"
-        },
         {
           "type": "checkmark",
           "title": "Собрать пробу с перевесом красного",
@@ -102,12 +87,64 @@
           "type": "checkmark",
           "title": "Собрать пробу с перевесом белого",
           "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:alc_q116_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Доли компонентов",
+      "icon": "minecraft:red_dye",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:alc_q116_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Взять красное домашнее",
+          "icon": "minecraft:red_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Взять белое домашнее",
+          "icon": "minecraft:white_dye"
         },
         {
           "type": "checkmark",
           "title": "Оценить каждую пробу на дегустационном столе",
           "icon": "minecraft:paper"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:alc_q116_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Доли компонентов",
+      "icon": "minecraft:writable_book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:alc_q116_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Записать лучшие доли",
@@ -116,8 +153,39 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 756
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 9.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:alc_q116",
+      "title": "Доли компонентов",
+      "subtitle": "Component Shares",
+      "icon": "minecraft:paper",
+      "x": 12.0,
+      "y": 0.0,
+      "description": [
+        "Купаж - это доли. Ксения даёт задание: смешать красное и белое в трёх разных долях и понять, какая ближе к целевому профилю.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q116_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог: «Доли компонентов»",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -126,8 +194,8 @@
       "title": "Купаж вин",
       "subtitle": "Wine Blend",
       "icon": "minecraft:purple_dye",
-      "x": 4.0,
-      "y": -2.625,
+      "x": 15.0,
+      "y": -3.0,
       "description": [
         "Таверне нужно постоянное вино дома. Ксения предлагает собрать его из трёх вин так, чтобы оно не менялось от урожая к урожаю.",
         "",
@@ -170,8 +238,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 762
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -180,8 +248,8 @@
       "title": "Купаж пива",
       "subtitle": "Beer Blend",
       "icon": "minecraft:honey_bottle",
-      "x": 4.0,
-      "y": -0.875,
+      "x": 15.0,
+      "y": -1.0,
       "description": [
         "Мирон сомневается, что пиво можно купажировать. Ксения уверена, что можно: светлое и тёмное в одной партии дают сорт, которого нет в отдельности.",
         "",
@@ -226,8 +294,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 768
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -236,8 +304,8 @@
       "title": "Купаж крепких",
       "subtitle": "Spirits Blend",
       "icon": "minecraft:glass_bottle",
-      "x": 4.0,
-      "y": 0.875,
+      "x": 15.0,
+      "y": 1.0,
       "description": [
         "Тихон присылает три дистиллята разных основ. Ксения просит собрать из них один напиток, мягче каждого по отдельности.",
         "",
@@ -282,8 +350,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 774
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -292,8 +360,8 @@
       "title": "Дозатор",
       "subtitle": "Doser",
       "icon": "minecraft:dispenser",
-      "x": 4.0,
-      "y": 2.625,
+      "x": 15.0,
+      "y": 3.0,
       "description": [
         "Руками доли гуляют. Механизмы Акта V позволяют собрать дозатор: он отмеряет каждую долю одинаково, партия за партией.",
         "",
@@ -334,8 +402,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 780
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -344,7 +412,7 @@
       "title": "Лаборатория вкуса",
       "subtitle": "Taste Lab",
       "icon": "minecraft:brewing_stand",
-      "x": 6.0,
+      "x": 18.0,
       "y": 0.0,
       "description": [
         "С электричеством Акта VIII Ксения ставит лабораторию. Профиль партии теперь видно не только по листу, но и в цифрах.",
@@ -383,8 +451,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 786
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -393,7 +461,7 @@
       "title": "Повторяемый купаж",
       "subtitle": "Repeatable Blend",
       "icon": "minecraft:writable_book",
-      "x": 8.0,
+      "x": 21.0,
       "y": 0.0,
       "description": [
         "Рецептура купажа записывается в журнал и повторяется на любой партии. Это и есть промышленный купаж.",
@@ -432,8 +500,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 792
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -442,7 +510,7 @@
       "title": "Анализатор партии",
       "subtitle": "Batch Analyzer",
       "icon": "minecraft:observer",
-      "x": 10.0,
+      "x": 24.0,
       "y": 0.0,
       "description": [
         "Химия Акта IX даёт анализатор: он находит примеси, которых не видно на глаз и не слышно в аромате. Без него не бывает «Превосходного» и «Шедевра».",
@@ -481,8 +549,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 798
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -491,7 +559,7 @@
       "title": "Мастер купажа",
       "subtitle": "Blend Master",
       "icon": "minecraft:enchanted_book",
-      "x": 12.0,
+      "x": 27.0,
       "y": 0.0,
       "shape": "circle",
       "size": 1.25,
@@ -535,8 +603,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 1004
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     }

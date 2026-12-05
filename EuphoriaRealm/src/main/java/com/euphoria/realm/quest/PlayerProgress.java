@@ -15,7 +15,7 @@ public final class PlayerProgress {
      * Флаг общий для сервера и клиента, поэтому книга и сервер видят одно и то же.
      * Перед релизом поставить false.
      */
-    public static final boolean ALL_QUESTS_UNLOCKED = true;
+    public static final boolean ALL_QUESTS_UNLOCKED = false;
 
     /** Прогресс задач: ключ "questId#номер задачи". */
     public Map<String, Integer> tasks = new HashMap<>();

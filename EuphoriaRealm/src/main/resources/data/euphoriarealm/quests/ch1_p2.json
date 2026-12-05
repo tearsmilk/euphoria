@@ -12,8 +12,8 @@
       "icon": "minecraft:writable_book",
       "shape": "circle",
       "size": 1.25,
-      "x": 0,
-      "y": 0,
+      "x": 0.0,
+      "y": 0.0,
       "description": [
         "Пора в путь. Илен написал письмо старой знакомой в Торжке, Сольвейг, что собирает карты и диковины. Если кто и знает про знак трёх дуг, то она. Нужно получить письмо и уйти за старый мост.",
         "",
@@ -50,8 +50,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 25
+          "type": "zlotie",
+          "amount": 2
         }
       ],
       "dependencies": [
@@ -59,28 +59,16 @@
       ]
     },
     {
-      "id": "euphoria:ch1_p2_q12_road_between",
-      "title": "Дорога между поселениями",
-      "subtitle": "The Road Between",
-      "icon": "minecraft:minecart",
-      "x": 2,
-      "y": 0,
+      "id": "euphoria:ch1_p2_q12_road_between_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Дорога между поселениями",
+      "icon": "minecraft:chest_minecart",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p2_q11_road_onward"
       ],
-      "description": [
-        "По старому тракту два дня до Торжка. На полпути застрял обоз возницы Хравна. Если помочь, можно добраться до города вместе.",
-        "",
-        "Тракт зарос, столбы-указатели старые. У придорожного камня у обоза лопнуло колесо, лошади беспокоятся. Хравн и его люди не хотят чиниться именно здесь: говорят, у этого камня колёса ломаются чаще, чем где-либо.",
-        "",
-        "Награда по сюжету: немного монет от Хравна, достижение \"Попутчик\"."
-      ],
       "tasks": [
-        {
-          "type": "checkmark",
-          "title": "Идти по тракту от моста, держась столбов-указателей",
-          "icon": "minecraft:compass"
-        },
         {
           "type": "checkmark",
           "title": "Найти застрявший обоз",
@@ -93,23 +81,34 @@
         },
         {
           "type": "checkmark",
-          "title": "Отвести испуганных лошадей от камня или успокоить их",
-          "icon": "minecraft:saddle"
-        },
-        {
-          "type": "checkmark",
           "title": "Найти у обочины подходящий брус и починить колесо",
           "icon": "minecraft:stripped_oak_log"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p2_q12_road_between_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Дорога между поселениями",
+      "icon": "minecraft:mossy_cobblestone",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p2_q12_road_between_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Осмотреть придорожный камень, которого боятся лошади",
           "icon": "minecraft:mossy_cobblestone"
-        },
-        {
-          "type": "checkmark",
-          "title": "Сделать выбор в разговоре с Хравном о месте",
-          "icon": "minecraft:writable_book"
         },
         {
           "type": "checkmark",
@@ -119,8 +118,77 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 30
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p2_q12_road_between_craft1",
+      "title": "Работа",
+      "subtitle": "Дорога между поселениями",
+      "icon": "minecraft:compass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p2_q12_road_between_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Идти по тракту от моста, держась столбов-указателей",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отвести испуганных лошадей от камня или успокоить их",
+          "icon": "minecraft:saddle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сделать выбор в разговоре с Хравном о месте",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 9.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p2_q12_road_between",
+      "title": "Дорога между поселениями",
+      "subtitle": "The Road Between",
+      "icon": "minecraft:minecart",
+      "x": 12.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p2_q12_road_between_craft1"
+      ],
+      "description": [
+        "По старому тракту два дня до Торжка. На полпути застрял обоз возницы Хравна. Если помочь, можно добраться до города вместе.",
+        "",
+        "Тракт зарос, столбы-указатели старые. У придорожного камня у обоза лопнуло колесо, лошади беспокоятся. Хравн и его люди не хотят чиниться именно здесь: говорят, у этого камня колёса ломаются чаще, чем где-либо.",
+        "",
+        "Награда по сюжету: немного монет от Хравна, достижение \"Попутчик\"."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог: «Дорога между поселениями»",
+          "icon": "minecraft:minecart"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
         }
       ]
     },
@@ -129,8 +197,8 @@
       "title": "Новые лица",
       "subtitle": "New Faces",
       "icon": "minecraft:emerald",
-      "x": 4,
-      "y": 0,
+      "x": 15.0,
+      "y": -1.0,
       "dependencies": [
         "euphoria:ch1_p2_q12_road_between"
       ],
@@ -175,20 +243,113 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 35
+          "type": "zlotie",
+          "amount": 3
         }
       ]
+    },
+    {
+      "id": "euphoria:ch1_p2_q14_other_troubles_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Чужие заботы",
+      "icon": "minecraft:player_head",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p2_q13_new_faces"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Йорунн",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дойти до хутора Вереса",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть пустой дом и двор",
+          "icon": "minecraft:spyglass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 18.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch1_p2_q14_other_troubles_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Чужие заботы",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p2_q14_other_troubles_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти и прочитать записки Вереса",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 21.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p2_q14_other_troubles_craft1",
+      "title": "Работа",
+      "subtitle": "Чужие заботы",
+      "icon": "minecraft:bundle",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p2_q14_other_troubles_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Забрать посылку для Вереса",
+          "icon": "minecraft:bundle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Забрать оставленный оберег Вереса как улику",
+          "icon": "minecraft:string"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 24.0,
+      "y": 0.0
     },
     {
       "id": "euphoria:ch1_p2_q14_other_troubles",
       "title": "Чужие заботы",
       "subtitle": "Other People's Troubles",
       "icon": "minecraft:bundle",
-      "x": 6,
-      "y": 0,
+      "x": 27.0,
+      "y": 0.0,
       "dependencies": [
-        "euphoria:ch1_p2_q13_new_faces"
+        "euphoria:ch1_p2_q14_other_troubles_craft1"
       ],
       "description": [
         "Йорунн просит отнести посылку и лекарство старику Вересу на хутор. Простое дело. Надо найти старика и передать ему вещи.",
@@ -200,44 +361,14 @@
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Поговорить с Йорунн",
-          "icon": "minecraft:player_head"
-        },
-        {
-          "type": "checkmark",
-          "title": "Забрать посылку для Вереса",
-          "icon": "minecraft:bundle"
-        },
-        {
-          "type": "checkmark",
-          "title": "Дойти до хутора Вереса",
-          "icon": "minecraft:compass"
-        },
-        {
-          "type": "checkmark",
-          "title": "Осмотреть пустой дом и двор",
-          "icon": "minecraft:spyglass"
-        },
-        {
-          "type": "checkmark",
-          "title": "Найти и прочитать записки Вереса",
-          "icon": "minecraft:paper"
-        },
-        {
-          "type": "checkmark",
-          "title": "Забрать оставленный оберег Вереса как улику",
-          "icon": "minecraft:string"
-        },
-        {
-          "type": "checkmark",
           "title": "Вернуться к Йорунн и рассказать, что нашли",
           "icon": "minecraft:writable_book"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 35
+          "type": "zlotie",
+          "amount": 3
         }
       ]
     },
@@ -246,8 +377,8 @@
       "title": "Несовпадающие истории",
       "subtitle": "Stories That Don't Agree",
       "icon": "minecraft:book",
-      "x": 8,
-      "y": 0,
+      "x": 30.0,
+      "y": 0.0,
       "dependencies": [
         "euphoria:ch1_p2_q14_other_troubles"
       ],
@@ -287,8 +418,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 40
+          "type": "zlotie",
+          "amount": 3
         }
       ]
     },
@@ -297,8 +428,8 @@
       "title": "Следы на дороге",
       "subtitle": "Tracks on the Road",
       "icon": "minecraft:leather_boots",
-      "x": 10,
-      "y": 0,
+      "x": 33.0,
+      "y": -1.0,
       "dependencies": [
         "euphoria:ch1_p2_q15_stories_disagree"
       ],
@@ -343,8 +474,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 40
+          "type": "zlotie",
+          "amount": 3
         }
       ]
     },
@@ -353,8 +484,8 @@
       "title": "Забытое место",
       "subtitle": "A Forgotten Place",
       "icon": "minecraft:mossy_stone_bricks",
-      "x": 12,
-      "y": 0,
+      "x": 36.0,
+      "y": 1.0,
       "dependencies": [
         "euphoria:ch1_p2_q16_tracks_on_road"
       ],
@@ -399,27 +530,46 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 45
+          "type": "zlotie",
+          "amount": 4
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p2_q18_should_not_be",
-      "title": "То, чего здесь быть не должно",
-      "subtitle": "What Should Not Be Here",
-      "icon": "minecraft:echo_shard",
-      "x": 14,
-      "y": 0,
+      "id": "euphoria:ch1_p2_q18_should_not_be_intel1",
+      "title": "Разведка",
+      "subtitle": "То, чего здесь быть не должно",
+      "icon": "minecraft:chiseled_stone_bricks",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p2_q17_forgotten_place"
       ],
-      "description": [
-        "Внизу вмурован диск, который гудит в такт осколку. В нём что-то вставлено. Надо понять, как снять, не сломав.",
-        "",
-        "В тесной каменной камере в стену вмурован диск из того же светлого камня, что и кладка. Он слабо гудит в такт тёплому осколку, а в него вставлен маленький созвучный осколок - улика, которую нужно снять.",
-        "",
-        "Награда по сюжету: созвучный осколок (ключевая улика, переходит в акт III), достижение \"Созвучие\", скрытое достижение \"Не как Торн\" за осторожный путь."
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть вмурованный диск",
+          "icon": "minecraft:chiseled_stone_bricks"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 39.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p2_q18_should_not_be_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "То, чего здесь быть не должно",
+      "icon": "minecraft:ladder",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p2_q18_should_not_be_intel1"
       ],
       "tasks": [
         {
@@ -429,24 +579,35 @@
         },
         {
           "type": "checkmark",
-          "title": "Осмотреть вмурованный диск",
-          "icon": "minecraft:chiseled_stone_bricks"
-        },
-        {
-          "type": "checkmark",
           "title": "Решить, действовать осторожно или силой",
           "icon": "minecraft:writable_book"
         },
         {
           "type": "checkmark",
-          "title": "Снять осколок: повернуть три кольца по отклику осколка (осторожно) или выломать его инструментом (силой)",
-          "icon": "minecraft:iron_pickaxe"
-        },
-        {
-          "type": "checkmark",
           "title": "Получить созвучный осколок",
           "icon": "minecraft:echo_shard"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 42.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p2_q18_should_not_be_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "То, чего здесь быть не должно",
+      "icon": "minecraft:amethyst_shard",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p2_q18_should_not_be_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Заметить, как два осколка откликаются друг на друга",
@@ -460,20 +621,105 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 55
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 45.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p2_q18_should_not_be",
+      "title": "То, чего здесь быть не должно",
+      "subtitle": "What Should Not Be Here",
+      "icon": "minecraft:echo_shard",
+      "x": 48.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p2_q18_should_not_be_craft2"
+      ],
+      "description": [
+        "Внизу вмурован диск, который гудит в такт осколку. В нём что-то вставлено. Надо понять, как снять, не сломав.",
+        "",
+        "В тесной каменной камере в стену вмурован диск из того же светлого камня, что и кладка. Он слабо гудит в такт тёплому осколку, а в него вставлен маленький созвучный осколок - улика, которую нужно снять.",
+        "",
+        "Награда по сюжету: созвучный осколок (ключевая улика, переходит в акт III), достижение \"Созвучие\", скрытое достижение \"Не как Торн\" за осторожный путь."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Снять осколок: повернуть три кольца по отклику осколка (осторожно) или выломать его инструментом (силой)",
+          "icon": "minecraft:iron_pickaxe"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 5
         }
       ]
+    },
+    {
+      "id": "euphoria:ch1_p2_q19_locals_answers_intel1",
+      "title": "Разведка",
+      "subtitle": "Ответы местных",
+      "icon": "minecraft:book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p2_q18_should_not_be"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выслушать Сольвейг про Старые своды",
+          "icon": "minecraft:book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 51.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p2_q19_locals_answers_craft1",
+      "title": "Работа",
+      "subtitle": "Ответы местных",
+      "icon": "minecraft:writable_book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p2_q19_locals_answers_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Решить, рассказать ли городу правду открыто или придержать",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 54.0,
+      "y": 0.0
     },
     {
       "id": "euphoria:ch1_p2_q19_locals_answers",
       "title": "Ответы местных",
       "subtitle": "The Locals' Answers",
       "icon": "minecraft:bell",
-      "x": 16,
-      "y": 0,
+      "x": 57.0,
+      "y": 0.0,
       "dependencies": [
-        "euphoria:ch1_p2_q18_should_not_be"
+        "euphoria:ch1_p2_q19_locals_answers_craft1"
       ],
       "description": [
         "Надо показать находки горожанам и послушать, что каждый скажет. Сольвейг знает больше всех.",
@@ -507,22 +753,12 @@
           "type": "checkmark",
           "title": "Показать находки Сольвейг",
           "icon": "minecraft:filled_map"
-        },
-        {
-          "type": "checkmark",
-          "title": "Решить, рассказать ли городу правду открыто или придержать",
-          "icon": "minecraft:writable_book"
-        },
-        {
-          "type": "checkmark",
-          "title": "Выслушать Сольвейг про Старые своды",
-          "icon": "minecraft:book"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 50
+          "type": "zlotie",
+          "amount": 4
         }
       ]
     },
@@ -533,8 +769,8 @@
       "icon": "minecraft:filled_map",
       "shape": "diamond",
       "size": 1.25,
-      "x": 18,
-      "y": 0,
+      "x": 60.0,
+      "y": 0.0,
       "dependencies": [
         "euphoria:ch1_p2_q19_locals_answers"
       ],
@@ -579,8 +815,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 80
+          "type": "zlotie",
+          "amount": 7
         }
       ]
     },
@@ -590,8 +826,8 @@
       "subtitle": "Hravn's Wheel",
       "icon": "minecraft:iron_ingot",
       "shape": "square",
-      "x": 2,
-      "y": 2,
+      "x": 15.0,
+      "y": 1.0,
       "dependencies": [
         "euphoria:ch1_p2_q12_road_between"
       ],
@@ -626,8 +862,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 20
+          "type": "zlotie",
+          "amount": 2
         }
       ]
     },
@@ -637,8 +873,8 @@
       "subtitle": "The Missing Sign",
       "icon": "minecraft:oak_sign",
       "shape": "square",
-      "x": 4,
-      "y": 2,
+      "x": 18.0,
+      "y": 1.0,
       "dependencies": [
         "euphoria:ch1_p2_q13_new_faces"
       ],
@@ -673,8 +909,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 15
+          "type": "zlotie",
+          "amount": 1
         }
       ]
     },
@@ -684,8 +920,8 @@
       "subtitle": "Tovi's Debt",
       "icon": "minecraft:bundle",
       "shape": "square",
-      "x": 8,
-      "y": 2,
+      "x": 33.0,
+      "y": 1.0,
       "dependencies": [
         "euphoria:ch1_p2_q15_stories_disagree"
       ],
@@ -720,8 +956,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 25
+          "type": "zlotie",
+          "amount": 2
         }
       ]
     },
@@ -731,8 +967,8 @@
       "subtitle": "The Man with the Green Armband",
       "icon": "minecraft:lime_dye",
       "shape": "square",
-      "x": 10,
-      "y": 2,
+      "x": 36.0,
+      "y": -1.0,
       "dependencies": [
         "euphoria:ch1_p2_q16_tracks_on_road"
       ],
@@ -769,8 +1005,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 40
+          "type": "zlotie",
+          "amount": 3
         }
       ]
     }

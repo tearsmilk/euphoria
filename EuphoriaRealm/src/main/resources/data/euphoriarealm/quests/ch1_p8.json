@@ -6,14 +6,134 @@
   "order": 80,
   "quests": [
     {
+      "id": "euphoria:ch1_p8_q71_last_expedition_intel1",
+      "title": "Разведка",
+      "subtitle": "Последняя экспедиция",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q70_observatory"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Встретить первого специалиста у ворот"
+        },
+        {
+          "type": "checkmark",
+          "title": "Встретить второго, третьего и четвёртого специалистов"
+        },
+        {
+          "type": "checkmark",
+          "title": "Ночью поговорить с Лиорой",
+          "icon": "minecraft:lantern"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q71_last_expedition_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Последняя экспедиция",
+      "icon": "minecraft:chest",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p7_q70_observatory"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать совет за столом: все четверо и Лиора"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 0.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q71_last_expedition_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Последняя экспедиция",
+      "icon": "minecraft:chest",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q71_last_expedition_intel1",
+        "euphoria:ch1_p8_q71_last_expedition_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Помочь ему разгрузиться: перенести 3 ящика на склад",
+          "icon": "minecraft:chest"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обустроить склад: поставить 4 рабочих места",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выбрать ведущего в пути"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q71_last_expedition_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Последняя экспедиция",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q71_last_expedition_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Решить спор Вардена и Селены (необязательно)"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 6.0,
+      "y": 0.0
+    },
+    {
       "id": "euphoria:ch1_p8_q71_last_expedition",
       "title": "Последняя экспедиция",
       "subtitle": "The Last Expedition",
       "icon": "minecraft:barrel",
       "shape": "circle",
       "size": 1.25,
-      "x": 0,
-      "y": 0,
+      "x": 9.0,
+      "y": 0.0,
       "description": [
         "Через три дня после финала Акта VII в Яр один за другим приезжают четыре специалиста: Варден на телеге с наковальней, Селена верхом с сундуком табличек, Рейнар пешком с вороном на плече, Орион в повозке с треногой и ящиком линз.",
         "",
@@ -26,73 +146,63 @@
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Встретить первого специалиста у ворот"
-        },
-        {
-          "type": "checkmark",
-          "title": "Помочь ему разгрузиться: перенести 3 ящика на склад",
-          "icon": "minecraft:chest"
-        },
-        {
-          "type": "checkmark",
-          "title": "Встретить второго, третьего и четвёртого специалистов"
-        },
-        {
-          "type": "checkmark",
-          "title": "Обустроить склад: поставить 4 рабочих места",
-          "icon": "minecraft:crafting_table"
-        },
-        {
-          "type": "checkmark",
           "title": "Принести с рынка Яра провизию на 10 дней",
           "icon": "minecraft:bread"
-        },
-        {
-          "type": "checkmark",
-          "title": "Собрать совет за столом: все четверо и Лиора"
-        },
-        {
-          "type": "checkmark",
-          "title": "Выбрать ведущего в пути"
-        },
-        {
-          "type": "checkmark",
-          "title": "Решить спор Вардена и Селены (необязательно)"
-        },
-        {
-          "type": "checkmark",
-          "title": "Ночью поговорить с Лиорой",
-          "icon": "minecraft:lantern"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 250
+          "type": "zlotie",
+          "amount": 21
         }
       ],
       "dependencies": [
-        "euphoria:ch1_p7_q70_observatory"
+        "euphoria:ch1_p8_q71_last_expedition_craft2"
       ]
     },
     {
-      "id": "euphoria:ch1_p8_q72_tower_on_horizon",
-      "title": "Башня на горизонте",
-      "subtitle": "The Tower on the Horizon",
+      "id": "euphoria:ch1_p8_q72_tower_on_horizon_intel1",
+      "title": "Разведка",
+      "subtitle": "Башня на горизонте",
       "icon": "minecraft:spyglass",
-      "x": 2,
-      "y": 0,
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p8_q71_last_expedition"
       ],
-      "description": [
-        "Караван из четырёх мулов идёт по Старому карнизу. Второй обвал мулы не проходят: Варден показывает, как поставить распорки из бруса. На привале каждый говорит, зачем он здесь.",
-        "",
-        "В Седле Венца экспедиция ставит лагерь, который будет расти вместе с актом. Ночью Орион ведёт игрока на гребень: обсерватория - не один купол. Вокруг него на четырёх склонах стоят малые постройки, и на каждой тот же знак, что на одном из замков.",
-        "",
-        "«Замки у двери - это скважины. А ключи лежат вон там. Четыре ключа в четырёх домах».",
-        "",
-        "Награда по сюжету: схема Седла и обсерватории, первая стадия лагеря, запись «Четыре дома вокруг купола»."
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "На привале поговорить со всеми"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дойти до Седла до заката"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть обсерваторию в подзорную трубу (4 точки обзора)",
+          "icon": "minecraft:spyglass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 12.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q72_tower_on_horizon_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Башня на горизонте",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q72_tower_on_horizon_intel1"
       ],
       "tasks": [
         {
@@ -108,15 +218,28 @@
           "type": "checkmark",
           "title": "Провести мулов через расчищенный участок",
           "icon": "minecraft:lead"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "На привале поговорить со всеми"
-        },
-        {
-          "type": "checkmark",
-          "title": "Дойти до Седла до заката"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 15.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q72_tower_on_horizon_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Башня на горизонте",
+      "icon": "minecraft:campfire",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q72_tower_on_horizon_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Поставить лагерь: 5 палаток, костёр, навес",
@@ -128,30 +251,185 @@
         },
         {
           "type": "checkmark",
-          "title": "Осмотреть обсерваторию в подзорную трубу (4 точки обзора)",
-          "icon": "minecraft:spyglass"
-        },
-        {
-          "type": "checkmark",
           "title": "Утром рассказать остальным о четырёх постройках"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 300
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 18.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q72_tower_on_horizon",
+      "title": "Башня на горизонте",
+      "subtitle": "The Tower on the Horizon",
+      "icon": "minecraft:spyglass",
+      "x": 21.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q72_tower_on_horizon_craft2"
+      ],
+      "description": [
+        "Караван из четырёх мулов идёт по Старому карнизу. Второй обвал мулы не проходят: Варден показывает, как поставить распорки из бруса. На привале каждый говорит, зачем он здесь.",
+        "",
+        "В Седле Венца экспедиция ставит лагерь, который будет расти вместе с актом. Ночью Орион ведёт игрока на гребень: обсерватория - не один купол. Вокруг него на четырёх склонах стоят малые постройки, и на каждой тот же знак, что на одном из замков.",
+        "",
+        "«Замки у двери - это скважины. А ключи лежат вон там. Четыре ключа в четырёх домах».",
+        "",
+        "Награда по сюжету: схема Седла и обсерватории, первая стадия лагеря, запись «Четыре дома вокруг купола»."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог: «Башня на горизонте»",
+          "icon": "minecraft:spyglass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 25
         }
       ]
+    },
+    {
+      "id": "euphoria:ch1_p8_q73_closed_gates_intel1",
+      "title": "Разведка",
+      "subtitle": "Закрытые врата",
+      "icon": "minecraft:iron_door",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q72_tower_on_horizon"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть врата вместе с Варденом: створки, розетка, пазы",
+          "icon": "minecraft:iron_door"
+        },
+        {
+          "type": "checkmark",
+          "title": "Спуститься в нижнюю галерею и посмотреть на конструкт-обходчика"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 24.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q73_closed_gates_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Закрытые врата",
+      "icon": "minecraft:shears",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q72_tower_on_horizon"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Помочь Рейнару собрать образец мха с линий знаков",
+          "icon": "minecraft:shears"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 24.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q73_closed_gates_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Закрытые врата",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q73_closed_gates_intel1",
+        "euphoria:ch1_p8_q73_closed_gates_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выйти на площадку со всеми специалистами"
+        },
+        {
+          "type": "checkmark",
+          "title": "Помочь Ориону измерить направление прорезей (встать в 3 точках)",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Охранять Селену, пока она читает руну"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 27.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q73_closed_gates_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Закрытые врата",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q73_closed_gates_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Пережить пробуждение обсерватории"
+        },
+        {
+          "type": "checkmark",
+          "title": "Не трогать конструкт"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать в журнал экспедиции желаемый порядок печатей (необязательно)",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 30.0,
+      "y": 0.0
     },
     {
       "id": "euphoria:ch1_p8_q73_closed_gates",
       "title": "Закрытые врата",
       "subtitle": "The Closed Gates",
       "icon": "minecraft:iron_door",
-      "x": 4,
-      "y": 0,
+      "x": 33.0,
+      "y": 0.0,
       "dependencies": [
-        "euphoria:ch1_p8_q72_tower_on_horizon"
+        "euphoria:ch1_p8_q73_closed_gates_craft2"
       ],
       "description": [
         "Экспедиция изучает переднюю площадку и главные врата. Варден осматривает створки без единого шва, Рейнар находит мох, растущий только по линиям знаков, Орион меряет, куда смотрят прорези купола.",
@@ -165,66 +443,154 @@
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Выйти на площадку со всеми специалистами"
-        },
-        {
-          "type": "checkmark",
-          "title": "Осмотреть врата вместе с Варденом: створки, розетка, пазы",
-          "icon": "minecraft:iron_door"
-        },
-        {
-          "type": "checkmark",
-          "title": "Помочь Рейнару собрать образец мха с линий знаков",
-          "icon": "minecraft:shears"
-        },
-        {
-          "type": "checkmark",
-          "title": "Помочь Ориону измерить направление прорезей (встать в 3 точках)",
-          "icon": "minecraft:compass"
-        },
-        {
-          "type": "checkmark",
-          "title": "Охранять Селену, пока она читает руну"
-        },
-        {
-          "type": "checkmark",
-          "title": "Пережить пробуждение обсерватории"
-        },
-        {
-          "type": "checkmark",
-          "title": "Спуститься в нижнюю галерею и посмотреть на конструкт-обходчика"
-        },
-        {
-          "type": "checkmark",
-          "title": "Не трогать конструкт"
-        },
-        {
-          "type": "checkmark",
           "title": "Вернуться в лагерь и выслушать спор у костра",
           "icon": "minecraft:campfire"
-        },
-        {
-          "type": "checkmark",
-          "title": "Записать в журнал экспедиции желаемый порядок печатей (необязательно)",
-          "icon": "minecraft:writable_book"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 300
+          "type": "zlotie",
+          "amount": 25
         }
       ]
+    },
+    {
+      "id": "euphoria:ch1_p8_q74_seal_of_matter_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Печать материи",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q73_closed_gates"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Дойти с Варденом до входа в Нижнюю кузню"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пройти штольню: 40 блоков, 2 обрушенных участка",
+          "icon": "minecraft:iron_pickaxe"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть стену пластин с Варденом"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 36.0,
+      "y": -4.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q74_seal_of_matter_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Печать материи",
+      "icon": "minecraft:copper_ingot",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q74_seal_of_matter_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти 12 рабочих пластин",
+          "icon": "minecraft:copper_ingot"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 39.0,
+      "y": -3.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q74_seal_of_matter_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Печать материи",
+      "icon": "minecraft:iron_trapdoor",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q74_seal_of_matter_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Открыть заслонку штольни (пластиной или головоломкой)",
+          "icon": "minecraft:iron_trapdoor"
+        },
+        {
+          "type": "checkmark",
+          "title": "Повесить 12 пластин в раму в правильном порядке"
+        },
+        {
+          "type": "checkmark",
+          "title": "Прочистить 3 жаровых канала под горном"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 42.0,
+      "y": -3.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q74_seal_of_matter_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Печать материи",
+      "icon": "minecraft:blast_furnace",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q74_seal_of_matter_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Раздуть горн мехами (удерживать 10 секунд)",
+          "icon": "minecraft:blast_furnace"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить ключ материи из литейного жёлоба"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить отклик защиты на выходе из штольни"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 45.0,
+      "y": -3.0
     },
     {
       "id": "euphoria:ch1_p8_q74_seal_of_matter",
       "title": "Печать материи",
       "subtitle": "Seal of Matter",
       "icon": "minecraft:blast_furnace",
-      "x": 6,
-      "y": 0,
+      "x": 48.0,
+      "y": -3.0,
       "dependencies": [
-        "euphoria:ch1_p8_q73_closed_gates"
+        "euphoria:ch1_p8_q74_seal_of_matter_craft2"
       ],
       "description": [
         "Печать Вардена (E34) - Нижняя кузня под южным склоном. Вход закрыт маленьким пластинчатым затвором. Внутри мёртвый горн и стена из ста бронзовых пластин, из которых работают только двенадцать.",
@@ -238,70 +604,119 @@
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Дойти с Варденом до входа в Нижнюю кузню"
-        },
-        {
-          "type": "checkmark",
-          "title": "Открыть заслонку штольни (пластиной или головоломкой)",
-          "icon": "minecraft:iron_trapdoor"
-        },
-        {
-          "type": "checkmark",
-          "title": "Пройти штольню: 40 блоков, 2 обрушенных участка",
-          "icon": "minecraft:iron_pickaxe"
-        },
-        {
-          "type": "checkmark",
-          "title": "Осмотреть стену пластин с Варденом"
-        },
-        {
-          "type": "checkmark",
-          "title": "Найти 12 рабочих пластин",
-          "icon": "minecraft:copper_ingot"
-        },
-        {
-          "type": "checkmark",
-          "title": "Повесить 12 пластин в раму в правильном порядке"
-        },
-        {
-          "type": "checkmark",
-          "title": "Прочистить 3 жаровых канала под горном"
-        },
-        {
-          "type": "checkmark",
-          "title": "Раздуть горн мехами (удерживать 10 секунд)",
-          "icon": "minecraft:blast_furnace"
-        },
-        {
-          "type": "checkmark",
-          "title": "Получить ключ материи из литейного жёлоба"
-        },
-        {
-          "type": "checkmark",
-          "title": "Пережить отклик защиты на выходе из штольни"
-        },
-        {
-          "type": "checkmark",
           "title": "Вернуться в лагерь",
           "icon": "minecraft:campfire"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 400
+          "type": "zlotie",
+          "amount": 33
         }
       ]
+    },
+    {
+      "id": "euphoria:ch1_p8_q75_seal_of_energy_intel1",
+      "title": "Разведка",
+      "subtitle": "Печать энергии",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q73_closed_gates"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выслушать перевод надписи над кольцом"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пронаблюдать, как луч проходит до дна"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 36.0,
+      "y": -2.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q75_seal_of_energy_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Печать энергии",
+      "icon": "minecraft:ladder",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q75_seal_of_energy_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Спуститься с Селеной к первому кольцу",
+          "icon": "minecraft:ladder"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить тёмный отклик и выбрать ответ Селене (только после запретной тройки)"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дождаться полудня или полуночи",
+          "icon": "minecraft:clock"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 39.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q75_seal_of_energy_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Печать энергии",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q75_seal_of_energy_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Взять ключ энергии из чаши"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подняться наверх"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 42.0,
+      "y": -1.0
     },
     {
       "id": "euphoria:ch1_p8_q75_seal_of_energy",
       "title": "Печать энергии",
       "subtitle": "Seal of Energy",
       "icon": "minecraft:beacon",
-      "x": 8,
-      "y": 0,
+      "x": 45.0,
+      "y": -1.0,
       "dependencies": [
-        "euphoria:ch1_p8_q73_closed_gates"
+        "euphoria:ch1_p8_q75_seal_of_energy_craft2"
       ],
       "description": [
         "Печать Селены (E35) - Рунный колодец на западном склоне: шахта глубиной 36 блоков и четыре кольца резонаторов по девять рун. Кольца - не замки, а линзы: каждое пропускает свет только через одну руну.",
@@ -313,15 +728,6 @@
         "Награда по сюжету: ключ энергии, отношения с Селеной +1, осколок резонатора (если был тёмный отклик)."
       ],
       "tasks": [
-        {
-          "type": "checkmark",
-          "title": "Спуститься с Селеной к первому кольцу",
-          "icon": "minecraft:ladder"
-        },
-        {
-          "type": "checkmark",
-          "title": "Выслушать перевод надписи над кольцом"
-        },
         {
           "type": "checkmark",
           "title": "Повернуть первое кольцо на руну «держит»"
@@ -336,55 +742,25 @@
         },
         {
           "type": "checkmark",
-          "title": "Пережить тёмный отклик и выбрать ответ Селене (только после запретной тройки)"
-        },
-        {
-          "type": "checkmark",
           "title": "Спуститься к четвёртому кольцу и повернуть его на руну «связывает»"
-        },
-        {
-          "type": "checkmark",
-          "title": "Дождаться полудня или полуночи",
-          "icon": "minecraft:clock"
-        },
-        {
-          "type": "checkmark",
-          "title": "Пронаблюдать, как луч проходит до дна"
-        },
-        {
-          "type": "checkmark",
-          "title": "Взять ключ энергии из чаши"
-        },
-        {
-          "type": "checkmark",
-          "title": "Подняться наверх"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 400
+          "type": "zlotie",
+          "amount": 33
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p8_q76_seal_of_life",
-      "title": "Печать жизни",
-      "subtitle": "Seal of Life",
-      "icon": "minecraft:flowering_azalea",
-      "x": 10,
-      "y": 0,
+      "id": "euphoria:ch1_p8_q76_seal_of_life_intel1",
+      "title": "Разведка",
+      "subtitle": "Печать жизни",
+      "icon": "minecraft:feather",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p8_q73_closed_gates"
-      ],
-      "description": [
-        "Печать Рейнара (E36) - Висячий сад на восточной террасе: сухие грядки под каменной решёткой и серое дерево, в корнях которого виден камень со знаком. Ивар предлагает вырубить дерево, но Рейнар против: оно не мёртвое, оно спит.",
-        "",
-        "Нужно расчистить родник над садом и собрать каналы так, чтобы вода прошла сначала по грядкам и только потом к корням: сад должен проснуться целиком. Ночью игрок и Рейнар сидят у дерева, а к рассвету корни сами отдают ключ жизни - овальный зелёный камень.",
-        "",
-        "Если поддержать Ивара и срубить дерево, ключ выпадет тусклым, а сад останется мёртвым.",
-        "",
-        "Награда по сюжету: ключ жизни, семя сада (если дерево разбужено), отношения с Рейнаром +1."
       ],
       "tasks": [
         {
@@ -398,17 +774,60 @@
         },
         {
           "type": "checkmark",
-          "title": "Решить спор Ивара и Рейнара"
-        },
-        {
-          "type": "checkmark",
           "title": "Найти и расчистить родник над садом",
           "icon": "minecraft:iron_pickaxe"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 36.0,
+      "y": 2.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q76_seal_of_life_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Печать жизни",
+      "icon": "minecraft:water_bucket",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q73_closed_gates"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Собрать систему каналов так, чтобы вода прошла через 3 уровня",
           "icon": "minecraft:water_bucket"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 36.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q76_seal_of_life_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Печать жизни",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q76_seal_of_life_intel1",
+        "euphoria:ch1_p8_q76_seal_of_life_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Решить спор Ивара и Рейнара"
         },
         {
           "type": "checkmark",
@@ -419,7 +838,28 @@
           "type": "checkmark",
           "title": "Провести ночь у дерева",
           "icon": "minecraft:campfire"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 39.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q76_seal_of_life_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Печать жизни",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q76_seal_of_life_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "На рассвете увидеть пробуждение дерева"
@@ -427,7 +867,37 @@
         {
           "type": "checkmark",
           "title": "Взять ключ жизни из раздвинувшихся корней"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 42.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q76_seal_of_life",
+      "title": "Печать жизни",
+      "subtitle": "Seal of Life",
+      "icon": "minecraft:flowering_azalea",
+      "x": 45.0,
+      "y": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q76_seal_of_life_craft2"
+      ],
+      "description": [
+        "Печать Рейнара (E36) - Висячий сад на восточной террасе: сухие грядки под каменной решёткой и серое дерево, в корнях которого виден камень со знаком. Ивар предлагает вырубить дерево, но Рейнар против: оно не мёртвое, оно спит.",
+        "",
+        "Нужно расчистить родник над садом и собрать каналы так, чтобы вода прошла сначала по грядкам и только потом к корням: сад должен проснуться целиком. Ночью игрок и Рейнар сидят у дерева, а к рассвету корни сами отдают ключ жизни - овальный зелёный камень.",
+        "",
+        "Если поддержать Ивара и срубить дерево, ключ выпадет тусклым, а сад останется мёртвым.",
+        "",
+        "Награда по сюжету: ключ жизни, семя сада (если дерево разбужено), отношения с Рейнаром +1."
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Вернуться в лагерь"
@@ -435,29 +905,20 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 400
+          "type": "zlotie",
+          "amount": 33
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p8_q77_seal_of_space",
-      "title": "Печать пространства",
-      "subtitle": "Seal of Space",
-      "icon": "minecraft:spectral_arrow",
-      "x": 12,
-      "y": 0,
+      "id": "euphoria:ch1_p8_q77_seal_of_space_e1",
+      "title": "Работа 1/4",
+      "subtitle": "Печать пространства",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p8_q73_closed_gates"
-      ],
-      "description": [
-        "Печать Ориона (E37) - Звёздная площадка на гребне над куполом: каменный круг-визир, три бронзовые стрелы и столб с полостью. Делать там нечего до заката.",
-        "",
-        "Три знака на столбе - имена трёх звёзд. Две Орион знает с детства, третья в его каталоге помечена как переменная и видна не каждую ночь. Её можно дождаться или вычислить по двум другим. Когда все три стрелы наведены, столб отдаёт ключ пространства: бронзовое кольцо с тремя вращающимися кольцами внутри.",
-        "",
-        "Если игрок видел неправильную звезду в Акте VII, одна из стрел после выдачи ключа сама поворачивается к ней.",
-        "",
-        "Награда по сюжету: ключ пространства, копия трёх знаков, отношения с Орионом +1."
       ],
       "tasks": [
         {
@@ -473,7 +934,28 @@
           "type": "checkmark",
           "title": "Сверить знаки с каталогом Ориона",
           "icon": "minecraft:book"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 36.0,
+      "y": 4.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q77_seal_of_space_e2",
+      "title": "Работа 2/4",
+      "subtitle": "Печать пространства",
+      "icon": "minecraft:spectral_arrow",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q77_seal_of_space_e1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Навести первую стрелу на звезду в северной части неба",
@@ -487,7 +969,28 @@
         {
           "type": "checkmark",
           "title": "Решить, ждать ли третью звезду или вычислить её"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 39.0,
+      "y": 3.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q77_seal_of_space_e3",
+      "title": "Работа 3/4",
+      "subtitle": "Печать пространства",
+      "icon": "minecraft:spectral_arrow",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q77_seal_of_space_e2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Навести третью стрелу",
@@ -500,7 +1003,37 @@
         {
           "type": "checkmark",
           "title": "Проследить за самодвижущейся стрелой (только если видели неправильную звезду)"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 42.0,
+      "y": 3.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q77_seal_of_space",
+      "title": "Печать пространства",
+      "subtitle": "Seal of Space",
+      "icon": "minecraft:spectral_arrow",
+      "x": 45.0,
+      "y": 3.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q77_seal_of_space_e3"
+      ],
+      "description": [
+        "Печать Ориона (E37) - Звёздная площадка на гребне над куполом: каменный круг-визир, три бронзовые стрелы и столб с полостью. Делать там нечего до заката.",
+        "",
+        "Три знака на столбе - имена трёх звёзд. Две Орион знает с детства, третья в его каталоге помечена как переменная и видна не каждую ночь. Её можно дождаться или вычислить по двум другим. Когда все три стрелы наведены, столб отдаёт ключ пространства: бронзовое кольцо с тремя вращающимися кольцами внутри.",
+        "",
+        "Если игрок видел неправильную звезду в Акте VII, одна из стрел после выдачи ключа сама поворачивается к ней.",
+        "",
+        "Награда по сюжету: ключ пространства, копия трёх знаков, отношения с Орионом +1."
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Спуститься в лагерь"
@@ -508,23 +1041,141 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 400
+          "type": "zlotie",
+          "amount": 33
         }
       ]
+    },
+    {
+      "id": "euphoria:ch1_p8_q78_four_keys_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Четыре ключа",
+      "icon": "minecraft:campfire",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q74_seal_of_matter",
+        "euphoria:ch1_p8_q75_seal_of_energy",
+        "euphoria:ch1_p8_q76_seal_of_life",
+        "euphoria:ch1_p8_q77_seal_of_space"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать всех у костра и разложить ключи",
+          "icon": "minecraft:campfire"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 51.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q78_four_keys_craft1",
+      "title": "Работа 1/3",
+      "subtitle": "Четыре ключа",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q78_four_keys_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Распределить, кто у какого замка"
+        },
+        {
+          "type": "checkmark",
+          "title": "Решить вновь вспыхнувший спор Вардена и Селены (если он остался открытым)"
+        },
+        {
+          "type": "checkmark",
+          "title": "Утром выйти на площадку"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 54.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q78_four_keys_craft2",
+      "title": "Работа 2/3",
+      "subtitle": "Четыре ключа",
+      "icon": "minecraft:shield",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q78_four_keys_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Отвлечь или переждать стражей, пока специалисты занимают места",
+          "icon": "minecraft:shield"
+        },
+        {
+          "type": "checkmark",
+          "title": "Встать у розетки в центре врат"
+        },
+        {
+          "type": "checkmark",
+          "title": "Командовать поворотами в порядке «держит, движет, растёт, связывает»"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 57.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q78_four_keys_craft3",
+      "title": "Работа 3/3",
+      "subtitle": "Четыре ключа",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q78_four_keys_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Пережить дрожь купола и открытие ниши"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 60.0,
+      "y": 0.0
     },
     {
       "id": "euphoria:ch1_p8_q78_four_keys",
       "title": "Четыре ключа",
       "subtitle": "The Four Keys",
       "icon": "minecraft:trial_key",
-      "x": 14,
-      "y": 0,
+      "x": 63.0,
+      "y": 0.0,
       "dependencies": [
-        "euphoria:ch1_p8_q74_seal_of_matter",
-        "euphoria:ch1_p8_q75_seal_of_energy",
-        "euphoria:ch1_p8_q76_seal_of_life",
-        "euphoria:ch1_p8_q77_seal_of_space"
+        "euphoria:ch1_p8_q78_four_keys_craft3"
       ],
       "description": [
         "Вечером у костра впервые лежат все четыре ключа: брусок, диск, зелёный камень и бронзовое кольцо. Каждый специалист встаёт к своему знаку, а игрок - к розетке в центре врат: «четыре руки - одна дверь», пятая рука ведёт.",
@@ -538,69 +1189,51 @@
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Собрать всех у костра и разложить ключи",
-          "icon": "minecraft:campfire"
-        },
-        {
-          "type": "checkmark",
-          "title": "Распределить, кто у какого замка"
-        },
-        {
-          "type": "checkmark",
-          "title": "Решить вновь вспыхнувший спор Вардена и Селены (если он остался открытым)"
-        },
-        {
-          "type": "checkmark",
-          "title": "Утром выйти на площадку"
-        },
-        {
-          "type": "checkmark",
-          "title": "Отвлечь или переждать стражей, пока специалисты занимают места",
-          "icon": "minecraft:shield"
-        },
-        {
-          "type": "checkmark",
-          "title": "Встать у розетки в центре врат"
-        },
-        {
-          "type": "checkmark",
           "title": "Отдать команду «ключи»",
           "icon": "minecraft:trial_key"
-        },
-        {
-          "type": "checkmark",
-          "title": "Командовать поворотами в порядке «держит, движет, растёт, связывает»"
-        },
-        {
-          "type": "checkmark",
-          "title": "Пережить дрожь купола и открытие ниши"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 500
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p8_q79_colossus_awakening",
-      "title": "Пробуждение колосса",
-      "subtitle": "The Colossus Awakens",
-      "icon": "minecraft:heavy_core",
-      "x": 16,
-      "y": 0,
+      "id": "euphoria:ch1_p8_q79_colossus_awakening_intel1",
+      "title": "Разведка",
+      "subtitle": "Пробуждение колосса",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p8_q78_four_keys"
       ],
-      "description": [
-        "Из ниши над вратами спускается каменный колосс высотой 12 блоков с четырьмя светящимися узлами на теле. Убить его нельзя: он питается той же энергией, которую экспедиция вернула печатям.",
-        "",
-        "Каждый специалист знает, как отключить свой узел. Варден - выбить клин из колена, когда колосс опускает руку. Селена - выстоять у своего замка под его взглядом. Рейнар - бросить семя сада в узел на груди. Орион - повернуть звёздный замок, чтобы колосс потерял ориентир.",
-        "",
-        "Когда гаснет четвёртый узел, колосс опускается на одно колено перед вратами. «Он не нападал. Он проверял, можем ли мы вчетвером быть заодно. Мы смогли».",
-        "",
-        "Награда по сюжету: титул «Тот, кого пропустил страж», клин из колена колосса, отношения со всеми четырьмя +1, если разрушено не больше 2 укрытий."
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подойти к колоссу с Рейнаром"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 66.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q79_colossus_awakening_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Пробуждение колосса",
+      "icon": "minecraft:shield",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q79_colossus_awakening_intel1"
       ],
       "tasks": [
         {
@@ -615,15 +1248,32 @@
         {
           "type": "checkmark",
           "title": "Отключить узел энергии с Селеной: стоять у её замка под взглядом колосса 8 секунд"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 69.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q79_colossus_awakening_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Пробуждение колосса",
+      "icon": "minecraft:wheat_seeds",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q79_colossus_awakening_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Отключить узел жизни с Рейнаром: бросить семя в узел на груди",
           "icon": "minecraft:wheat_seeds"
-        },
-        {
-          "type": "checkmark",
-          "title": "Отключить узел пространства с Орионом: повернуть звёздный замок, когда колосс стоит боком"
         },
         {
           "type": "checkmark",
@@ -633,18 +1283,175 @@
         {
           "type": "checkmark",
           "title": "Дождаться, пока колосс опустится на колено"
-        },
-        {
-          "type": "checkmark",
-          "title": "Подойти к колоссу с Рейнаром"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 600
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 72.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q79_colossus_awakening",
+      "title": "Пробуждение колосса",
+      "subtitle": "The Colossus Awakens",
+      "icon": "minecraft:heavy_core",
+      "x": 75.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q79_colossus_awakening_craft2"
+      ],
+      "description": [
+        "Из ниши над вратами спускается каменный колосс высотой 12 блоков с четырьмя светящимися узлами на теле. Убить его нельзя: он питается той же энергией, которую экспедиция вернула печатям.",
+        "",
+        "Каждый специалист знает, как отключить свой узел. Варден - выбить клин из колена, когда колосс опускает руку. Селена - выстоять у своего замка под его взглядом. Рейнар - бросить семя сада в узел на груди. Орион - повернуть звёздный замок, чтобы колосс потерял ориентир.",
+        "",
+        "Когда гаснет четвёртый узел, колосс опускается на одно колено перед вратами. «Он не нападал. Он проверял, можем ли мы вчетвером быть заодно. Мы смогли».",
+        "",
+        "Награда по сюжету: титул «Тот, кого пропустил страж», клин из колена колосса, отношения со всеми четырьмя +1, если разрушено не больше 2 укрытий."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Отключить узел пространства с Орионом: повернуть звёздный замок, когда колосс стоит боком"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
         }
       ]
+    },
+    {
+      "id": "euphoria:ch1_p8_q80_seal_of_the_past_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Печать прошлого",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q79_colossus_awakening"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Просмотреть открытие врат"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть ниши вдоль стен (3 точки)"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть пять гнёзд в полу",
+          "icon": "minecraft:heart_of_the_sea"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 78.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q80_seal_of_the_past_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Печать прошлого",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q80_seal_of_the_past_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть внутреннюю дверь и выслушать перевод Селены"
+        },
+        {
+          "type": "checkmark",
+          "title": "Встретить Лиору у врат"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать всех у костра"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 81.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q80_seal_of_the_past_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Печать прошлого",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q80_seal_of_the_past_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Войти в вестибюль первым или пропустить специалиста"
+        },
+        {
+          "type": "checkmark",
+          "title": "Провести Лиору по вестибюлю"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разжечь костёр в центре зала",
+          "icon": "minecraft:campfire"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 84.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p8_q80_seal_of_the_past_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Печать прошлого",
+      "icon": "minecraft:white_bed",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p8_q80_seal_of_the_past_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Лечь спать",
+          "icon": "minecraft:white_bed"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 87.0,
+      "y": 0.0
     },
     {
       "id": "euphoria:ch1_p8_q80_seal_of_the_past",
@@ -653,10 +1460,10 @@
       "icon": "minecraft:heart_of_the_sea",
       "shape": "diamond",
       "size": 1.25,
-      "x": 18,
-      "y": 0,
+      "x": 90.0,
+      "y": 0.0,
       "dependencies": [
-        "euphoria:ch1_p8_q79_colossus_awakening"
+        "euphoria:ch1_p8_q80_seal_of_the_past_craft2"
       ],
       "description": [
         "Главные врата открываются, изнутри выходит сухой тёплый воздух. Вестибюль - высокий зал, вдоль стен сотни пустых ниш. В центре пола пять гнёзд под ключи: четыре светятся, пятое тёмное и без знака.",
@@ -670,52 +1477,14 @@
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Просмотреть открытие врат"
-        },
-        {
-          "type": "checkmark",
-          "title": "Войти в вестибюль первым или пропустить специалиста"
-        },
-        {
-          "type": "checkmark",
-          "title": "Осмотреть ниши вдоль стен (3 точки)"
-        },
-        {
-          "type": "checkmark",
-          "title": "Осмотреть пять гнёзд в полу",
+          "title": "Подвести итог: «Печать прошлого»",
           "icon": "minecraft:heart_of_the_sea"
-        },
-        {
-          "type": "checkmark",
-          "title": "Осмотреть внутреннюю дверь и выслушать перевод Селены"
-        },
-        {
-          "type": "checkmark",
-          "title": "Встретить Лиору у врат"
-        },
-        {
-          "type": "checkmark",
-          "title": "Провести Лиору по вестибюлю"
-        },
-        {
-          "type": "checkmark",
-          "title": "Разжечь костёр в центре зала",
-          "icon": "minecraft:campfire"
-        },
-        {
-          "type": "checkmark",
-          "title": "Выслушать всех у костра"
-        },
-        {
-          "type": "checkmark",
-          "title": "Лечь спать",
-          "icon": "minecraft:white_bed"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 500
+          "type": "zlotie",
+          "amount": 40
         }
       ]
     },
@@ -725,8 +1494,8 @@
       "subtitle": "The Master's Mark",
       "icon": "minecraft:anvil",
       "shape": "square",
-      "x": 6,
-      "y": 2,
+      "x": 51.0,
+      "y": -1.0,
       "dependencies": [
         "euphoria:ch1_p8_q74_seal_of_matter"
       ],
@@ -776,8 +1545,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 200
+          "type": "zlotie",
+          "amount": 17
         }
       ]
     },
@@ -787,8 +1556,8 @@
       "subtitle": "Light Without a Source",
       "icon": "minecraft:glow_ink_sac",
       "shape": "square",
-      "x": 8,
-      "y": 2,
+      "x": 48.0,
+      "y": -1.0,
       "dependencies": [
         "euphoria:ch1_p8_q75_seal_of_energy"
       ],
@@ -823,8 +1592,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 200
+          "type": "zlotie",
+          "amount": 17
         }
       ]
     },
@@ -834,8 +1603,8 @@
       "subtitle": "Seeds in the Crack",
       "icon": "minecraft:torchflower_seeds",
       "shape": "square",
-      "x": 10,
-      "y": 2,
+      "x": 48.0,
+      "y": 1.0,
       "dependencies": [
         "euphoria:ch1_p8_q76_seal_of_life"
       ],
@@ -881,8 +1650,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 200
+          "type": "zlotie",
+          "amount": 17
         }
       ]
     },
@@ -892,8 +1661,8 @@
       "subtitle": "Einar's Catalog",
       "icon": "minecraft:book",
       "shape": "square",
-      "x": 12,
-      "y": 2,
+      "x": 48.0,
+      "y": 3.0,
       "dependencies": [
         "euphoria:ch1_p8_q77_seal_of_space"
       ],
@@ -932,8 +1701,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 200
+          "type": "zlotie",
+          "amount": 17
         }
       ]
     },
@@ -943,8 +1712,8 @@
       "subtitle": "The Fifth Seal",
       "icon": "minecraft:ender_eye",
       "shape": "square",
-      "x": 18,
-      "y": 2,
+      "x": 93.0,
+      "y": 0.0,
       "dependencies": [
         "euphoria:ch1_p8_q80_seal_of_the_past"
       ],
@@ -987,8 +1756,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 150
+          "type": "zlotie",
+          "amount": 12
         }
       ]
     }

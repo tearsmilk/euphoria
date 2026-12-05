@@ -6,20 +6,14 @@
   "order": 60,
   "quests": [
     {
-      "id": "euphoria:ch1_p6_q51_unusual_find",
-      "title": "Необычная находка",
-      "subtitle": "An Unusual Find",
-      "icon": "minecraft:echo_shard",
-      "shape": "circle",
-      "size": 1.25,
-      "x": 0,
-      "y": 0,
-      "description": [
-        "Лиора оставила записку: она ждёт в лаборатории. Находка из глубин не спит, и Лиора тоже. Нужно посмотреть на фрагмент при дневном свете, снять первые показания и решить, с чего начинать работу.",
-        "",
-        "Фрагмент привезли поздно вечером и поставили в экранированную раму, собранную ещё для Акта IV. Лиора не легла. Всю ночь она сидела в трёх шагах от рамы и записывала, как он светится. К утру у неё 40 страниц наблюдений и ни одного вывода. Ядро стража на соседней подставке светится тоже, а прибор игрока, оставленный на столе, всю ночь тихо щёлкал.",
-        "",
-        "Награда по сюжету: ключ от лаборатории (доступ в любое время суток) и исследовательская тетрадь игрока; лаборатория переходит в начальное состояние."
+      "id": "euphoria:ch1_p6_q51_unusual_find_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Необычная находка",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p5_q50_quiet_mode"
       ],
       "tasks": [
         {
@@ -34,7 +28,28 @@
         {
           "type": "checkmark",
           "title": "Поговорить с Лиорой"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q51_unusual_find_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Необычная находка",
+      "icon": "minecraft:echo_shard",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q51_unusual_find_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Осмотреть фрагмент, не заходя за черту мелом",
@@ -46,9 +61,29 @@
         },
         {
           "type": "checkmark",
-          "title": "Снять показания прибором на 1, 4 и 8 блоках от рамы (3)",
-          "icon": "minecraft:compass"
-        },
+          "title": "Встретить гостя"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q51_unusual_find_craft1",
+      "title": "Работа",
+      "subtitle": "Необычная находка",
+      "icon": "minecraft:writable_book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q51_unusual_find_intel2"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Записать наблюдения в журнал лаборатории",
@@ -56,12 +91,40 @@
         },
         {
           "type": "checkmark",
-          "title": "Встретить гостя"
-        },
-        {
-          "type": "checkmark",
           "title": "Перенести ящики экспедиции в хранилище (3)",
           "icon": "minecraft:chest"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q51_unusual_find",
+      "title": "Необычная находка",
+      "subtitle": "An Unusual Find",
+      "icon": "minecraft:echo_shard",
+      "shape": "circle",
+      "size": 1.25,
+      "x": 9.0,
+      "y": 0.0,
+      "description": [
+        "Лиора оставила записку: она ждёт в лаборатории. Находка из глубин не спит, и Лиора тоже. Нужно посмотреть на фрагмент при дневном свете, снять первые показания и решить, с чего начинать работу.",
+        "",
+        "Фрагмент привезли поздно вечером и поставили в экранированную раму, собранную ещё для Акта IV. Лиора не легла. Всю ночь она сидела в трёх шагах от рамы и записывала, как он светится. К утру у неё 40 страниц наблюдений и ни одного вывода. Ядро стража на соседней подставке светится тоже, а прибор игрока, оставленный на столе, всю ночь тихо щёлкал.",
+        "",
+        "Награда по сюжету: ключ от лаборатории (доступ в любое время суток) и исследовательская тетрадь игрока; лаборатория переходит в начальное состояние."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Снять показания прибором на 1, 4 и 8 блоках от рамы (3)",
+          "icon": "minecraft:compass"
         },
         {
           "type": "checkmark",
@@ -70,31 +133,48 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 30
+          "type": "zlotie",
+          "amount": 2
         }
       ],
       "dependencies": [
-        "euphoria:ch1_p5_q50_quiet_mode"
+        "euphoria:ch1_p6_q51_unusual_find_craft1"
       ]
     },
     {
-      "id": "euphoria:ch1_p6_q52_beyond_known",
-      "title": "За пределами известного",
-      "subtitle": "Beyond the Known",
-      "icon": "minecraft:compass",
+      "id": "euphoria:ch1_p6_q52_beyond_known_intel1",
+      "title": "Разведка",
+      "subtitle": "За пределами известного",
+      "icon": "minecraft:spyglass",
       "shape": "square",
-      "x": 2,
-      "y": 0,
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p6_q51_unusual_find"
       ],
-      "description": [
-        "Прежде чем строить новые приборы, Лиора хочет проверить фрагмент самыми обычными: весами, компасом, тепломером, лупой и пламенем свечи. Нужно провести пять простых опытов и разложить результаты на доске: что можно объяснить, а что нет.",
-        "",
-        "У Лиоры есть всё, чем учёный Яра может измерить мир: аптекарские весы, компас Сольвейг, тепломер (стеклянная трубка с подкрашенным спиртом), шлифованная лупа Кольбейна и свеча. Если фрагмент подчиняется хоть каким-то известным правилам, эти инструменты это покажут. Если нет - станет ясно, где проходит граница известного.",
-        "",
-        "Награда по сюжету: пять карточек наблюдений в тетради; закрыты этапы исследования R01 «Первичное наблюдение» и R02 «Простые измерения»; знакомство с литейщиком Гуннаром."
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с гостем у дверей"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 12.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q52_beyond_known_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "За пределами известного",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q52_beyond_known_intel1"
       ],
       "tasks": [
         {
@@ -107,13 +187,29 @@
         },
         {
           "type": "checkmark",
-          "title": "Проверить компас на двух метках (2)",
-          "icon": "minecraft:compass"
-        },
-        {
-          "type": "checkmark",
           "title": "Взвесить фрагмент в разные фазы свечения (3)"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 15.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q52_beyond_known_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "За пределами известного",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q52_beyond_known_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Рассмотреть фрагмент в лупу",
@@ -121,16 +217,7 @@
         },
         {
           "type": "checkmark",
-          "title": "Проверить пламя свечи",
-          "icon": "minecraft:candle"
-        },
-        {
-          "type": "checkmark",
           "title": "Разложить результаты на доске: объяснимо или не объяснено"
-        },
-        {
-          "type": "checkmark",
-          "title": "Поговорить с гостем у дверей"
         },
         {
           "type": "checkmark",
@@ -139,10 +226,142 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 40
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 18.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q52_beyond_known",
+      "title": "За пределами известного",
+      "subtitle": "Beyond the Known",
+      "icon": "minecraft:compass",
+      "shape": "square",
+      "x": 21.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q52_beyond_known_craft2"
+      ],
+      "description": [
+        "Прежде чем строить новые приборы, Лиора хочет проверить фрагмент самыми обычными: весами, компасом, тепломером, лупой и пламенем свечи. Нужно провести пять простых опытов и разложить результаты на доске: что можно объяснить, а что нет.",
+        "",
+        "У Лиоры есть всё, чем учёный Яра может измерить мир: аптекарские весы, компас Сольвейг, тепломер (стеклянная трубка с подкрашенным спиртом), шлифованная лупа Кольбейна и свеча. Если фрагмент подчиняется хоть каким-то известным правилам, эти инструменты это покажут. Если нет - станет ясно, где проходит граница известного.",
+        "",
+        "Награда по сюжету: пять карточек наблюдений в тетради; закрыты этапы исследования R01 «Первичное наблюдение» и R02 «Простые измерения»; знакомство с литейщиком Гуннаром."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Проверить компас на двух метках (2)",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить пламя свечи",
+          "icon": "minecraft:candle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 3
         }
       ]
+    },
+    {
+      "id": "euphoria:ch1_p6_q53_instruments_of_knowing_intel1",
+      "title": "Разведка",
+      "subtitle": "Инструменты познания",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q52_beyond_known"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Кольбейном"
+        },
+        {
+          "type": "checkmark",
+          "title": "Попросить у Аслы линзу из стекла Гейра",
+          "icon": "minecraft:glass_pane"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 24.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q53_instruments_of_knowing_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Инструменты познания",
+      "icon": "minecraft:chest",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q52_beyond_known"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "minecraft:copper_ingot",
+          "count": 4,
+          "title": "Сделать медную катушку: 4 медных слитка (или купить медь у Кольбейна за изумруды)",
+          "consume": true
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать анализатор (3 детали)",
+          "icon": "minecraft:crafting_table"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 24.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q53_instruments_of_knowing_craft1",
+      "title": "Работа",
+      "subtitle": "Инструменты познания",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q53_instruments_of_knowing_intel1",
+        "euphoria:ch1_p6_q53_instruments_of_knowing_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Позвать Кольбейна в лабораторию (необязательно)"
+        },
+        {
+          "type": "checkmark",
+          "title": "Откалибровать анализатор по трём эталонам"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 27.0,
+      "y": 0.0
     },
     {
       "id": "euphoria:ch1_p6_q53_instruments_of_knowing",
@@ -150,10 +369,10 @@
       "subtitle": "Instruments of Knowing",
       "icon": "minecraft:spyglass",
       "shape": "square",
-      "x": 4,
-      "y": 0,
+      "x": 30.0,
+      "y": 0.0,
       "dependencies": [
-        "euphoria:ch1_p6_q52_beyond_known"
+        "euphoria:ch1_p6_q53_instruments_of_knowing_craft1"
       ],
       "description": [
         "Обычные инструменты бессильны. Лиора просит Кольбейна собрать новый прибор - анализатор, который покажет не просто наличие, а силу и направление того, что излучает фрагмент. Нужно собрать детали, помочь в сборке и откалибровать прибор по известным образцам.",
@@ -165,36 +384,7 @@
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Поговорить с Кольбейном"
-        },
-        {
-          "type": "checkmark",
-          "title": "Позвать Кольбейна в лабораторию (необязательно)"
-        },
-        {
-          "type": "item",
-          "item": "minecraft:copper_ingot",
-          "count": 4,
-          "title": "Сделать медную катушку: 4 медных слитка (или купить медь у Кольбейна за изумруды)",
-          "consume": true
-        },
-        {
-          "type": "checkmark",
-          "title": "Попросить у Аслы линзу из стекла Гейра",
-          "icon": "minecraft:glass_pane"
-        },
-        {
-          "type": "checkmark",
           "title": "Отдать Кольбейну стержень-зарядник"
-        },
-        {
-          "type": "checkmark",
-          "title": "Собрать анализатор (3 детали)",
-          "icon": "minecraft:crafting_table"
-        },
-        {
-          "type": "checkmark",
-          "title": "Откалибровать анализатор по трём эталонам"
         },
         {
           "type": "checkmark",
@@ -207,39 +397,47 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 60
+          "type": "zlotie",
+          "amount": 5
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p6_q54_matter_response",
-      "title": "Реакция материи",
-      "subtitle": "Matter's Response",
-      "icon": "minecraft:quartz",
+      "id": "euphoria:ch1_p6_q54_matter_response_intel1",
+      "title": "Разведка",
+      "subtitle": "Реакция материи",
+      "icon": "minecraft:spyglass",
       "shape": "square",
-      "x": 6,
-      "y": 0,
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p6_q53_instruments_of_knowing"
-      ],
-      "description": [
-        "Что фрагмент делает с вещами рядом? Восемь образцов - металлы, камни, дерево, стекло - по очереди попадут в камеру материалов. Предскажите результат, проведите опыт, запишите и найдите, что из этого может защитить.",
-        "",
-        "Первые сильные замеры анализатора показали, что влияние фрагмента ослабевает с расстоянием. Но на что оно действует? В глубинах кристаллы светились, а механизмы оживали. Лиора ставит системный опыт: восемь образцов разных веществ по очереди в стеклянной камере рядом с рамой. Металлы для опыта приносит Гуннар: он скептик, но литейщик не может пройти мимо опыта с металлом.",
-        "",
-        "Награда по сюжету: таблица реакций в журнале; этапы R04 «Реакция на материалы» и R05 «Экранирование»; знание, что глубинный сланец гасит влияние фрагмента."
       ],
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Подключить приборы к камере материалов (2)"
-        },
+          "title": "Поговорить с Гуннаром"
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Взять у Гуннара образцы металлов: медь, железо, золото",
-          "icon": "minecraft:iron_ingot"
-        },
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 33.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q54_matter_response_gather1",
+      "title": "Сбор материалов 1/2",
+      "subtitle": "Реакция материи",
+      "icon": "minecraft:chest",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q53_instruments_of_knowing"
+      ],
+      "tasks": [
         {
           "type": "item",
           "item": "minecraft:quartz",
@@ -257,7 +455,28 @@
           "item": "minecraft:stone",
           "count": 1,
           "title": "Собрать образцы: обычный камень"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 33.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q54_matter_response_gather2",
+      "title": "Сбор материалов 2/2",
+      "subtitle": "Реакция материи",
+      "icon": "minecraft:chest",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q54_matter_response_gather1"
+      ],
+      "tasks": [
         {
           "type": "item",
           "item": "minecraft:oak_log",
@@ -269,23 +488,100 @@
           "item": "minecraft:glass",
           "count": 1,
           "title": "Собрать образцы: оконное стекло"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 36.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q54_matter_response_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Реакция материи",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q54_matter_response_intel1",
+        "euphoria:ch1_p6_q54_matter_response_gather2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подключить приборы к камере материалов (2)"
+        },
+        {
+          "type": "checkmark",
+          "title": "Взять у Гуннара образцы металлов: медь, железо, золото",
+          "icon": "minecraft:iron_ingot"
         },
         {
           "type": "checkmark",
           "title": "Провести опыты в камере материалов (8)"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 39.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q54_matter_response_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Реакция материи",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q54_matter_response_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Разложить образцы по группам на доске: отвечает, не замечает, гасит"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 42.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q54_matter_response",
+      "title": "Реакция материи",
+      "subtitle": "Matter's Response",
+      "icon": "minecraft:quartz",
+      "shape": "square",
+      "x": 45.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q54_matter_response_craft2"
+      ],
+      "description": [
+        "Что фрагмент делает с вещами рядом? Восемь образцов - металлы, камни, дерево, стекло - по очереди попадут в камеру материалов. Предскажите результат, проведите опыт, запишите и найдите, что из этого может защитить.",
+        "",
+        "Первые сильные замеры анализатора показали, что влияние фрагмента ослабевает с расстоянием. Но на что оно действует? В глубинах кристаллы светились, а механизмы оживали. Лиора ставит системный опыт: восемь образцов разных веществ по очереди в стеклянной камере рядом с рамой. Металлы для опыта приносит Гуннар: он скептик, но литейщик не может пройти мимо опыта с металлом.",
+        "",
+        "Награда по сюжету: таблица реакций в журнале; этапы R04 «Реакция на материалы» и R05 «Экранирование»; знание, что глубинный сланец гасит влияние фрагмента."
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Проверить, что заслоняет фрагмент",
           "icon": "minecraft:deepslate"
-        },
-        {
-          "type": "checkmark",
-          "title": "Поговорить с Гуннаром"
         },
         {
           "type": "checkmark",
@@ -294,28 +590,20 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 60
+          "type": "zlotie",
+          "amount": 5
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p6_q55_living_response",
-      "title": "Живой отклик",
-      "subtitle": "A Living Response",
-      "icon": "minecraft:moss_block",
+      "id": "euphoria:ch1_p6_q55_living_response_intel1",
+      "title": "Разведка",
+      "subtitle": "Живой отклик",
+      "icon": "minecraft:spyglass",
       "shape": "square",
-      "x": 8,
-      "y": 0,
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p6_q54_matter_response"
-      ],
-      "description": [
-        "Мох в саду скриптория светится по ночам. Травница Ракель уверена, что это как-то связано с находкой за стеной, и хочет проверить сама. Помогите ей собрать камеру для растений, заложить опытные грядки и сравнить результаты с тем, что вы видели в глубинах.",
-        "",
-        "Ракель семь лет ведёт при скриптории маленький сад: грядки лекарственных трав, тенистый угол со мхами, стеллаж с гербарием. Хальвдан пустил её сюда ради старых травников архива. За две ночи после возвращения экспедиции мох у восточной стены - той, что общая с лабораторией, - начал светиться по ночам. Ракель не испугалась. Она обрадовалась.",
-        "",
-        "Награда по сюжету: заметки Ракели о саде; при сохранении мха - банка со светящимся мхом (слабый переносной свет и индикатор близости); этап R06 «Влияние на живое»; знакомство с травницей Ракелью."
       ],
       "tasks": [
         {
@@ -324,13 +612,66 @@
         },
         {
           "type": "checkmark",
-          "title": "Измерить светящийся мох",
-          "icon": "minecraft:moss_block"
-        },
+          "title": "Дождаться результата и осмотреть растения (7)"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 48.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q55_living_response_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Живой отклик",
+      "icon": "minecraft:glass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q54_matter_response"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Собрать камеру для растений (3)",
           "icon": "minecraft:glass"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:wheat_seeds",
+          "count": 3,
+          "title": "Взять семена пшеницы (Ракель даст, если нет)"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 48.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q55_living_response_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Живой отклик",
+      "icon": "minecraft:moss_block",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q55_living_response_intel1",
+        "euphoria:ch1_p6_q55_living_response_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Измерить светящийся мох",
+          "icon": "minecraft:moss_block"
         },
         {
           "type": "checkmark",
@@ -338,20 +679,31 @@
           "icon": "minecraft:fern"
         },
         {
-          "type": "item",
-          "item": "minecraft:wheat_seeds",
-          "count": 3,
-          "title": "Взять семена пшеницы (Ракель даст, если нет)"
-        },
-        {
           "type": "checkmark",
           "title": "Посадить пшеницу на опытных грядках в 4, 8 и 16 блоках от рамы (3)",
           "icon": "minecraft:wheat_seeds"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Дождаться результата и осмотреть растения (7)"
-        },
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 51.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q55_living_response_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Живой отклик",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q55_living_response_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Сравнить мох с лишайником из глубин"
@@ -367,10 +719,161 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 60
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 54.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q55_living_response",
+      "title": "Живой отклик",
+      "subtitle": "A Living Response",
+      "icon": "minecraft:moss_block",
+      "shape": "square",
+      "x": 57.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q55_living_response_craft2"
+      ],
+      "description": [
+        "Мох в саду скриптория светится по ночам. Травница Ракель уверена, что это как-то связано с находкой за стеной, и хочет проверить сама. Помогите ей собрать камеру для растений, заложить опытные грядки и сравнить результаты с тем, что вы видели в глубинах.",
+        "",
+        "Ракель семь лет ведёт при скриптории маленький сад: грядки лекарственных трав, тенистый угол со мхами, стеллаж с гербарием. Хальвдан пустил её сюда ради старых травников архива. За две ночи после возвращения экспедиции мох у восточной стены - той, что общая с лабораторией, - начал светиться по ночам. Ракель не испугалась. Она обрадовалась.",
+        "",
+        "Награда по сюжету: заметки Ракели о саде; при сохранении мха - банка со светящимся мхом (слабый переносной свет и индикатор близости); этап R06 «Влияние на живое»; знакомство с травницей Ракелью."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог: «Живой отклик»",
+          "icon": "minecraft:moss_block"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 5
         }
       ]
+    },
+    {
+      "id": "euphoria:ch1_p6_q56_broken_balance_intel1",
+      "title": "Разведка",
+      "subtitle": "Нарушение равновесия",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q55_living_response"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Лиорой"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 60.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q56_broken_balance_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Нарушение равновесия",
+      "icon": "minecraft:chest",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q55_living_response"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "minecraft:deepslate",
+          "count": 4,
+          "title": "Закрыть раму плитами сланца (подойдут 4 блока глубинного сланца)",
+          "consume": true
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 60.0,
+      "y": -2.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q56_broken_balance_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Нарушение равновесия",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q56_broken_balance_intel1",
+        "euphoria:ch1_p6_q56_broken_balance_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Удержаться на ногах"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вывести Ивара в прихожую"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отключить приборы в правильном порядке (3)",
+          "icon": "minecraft:lever"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 63.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q56_broken_balance_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Нарушение равновесия",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q56_broken_balance_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Вынести кварц и растения во двор (2)"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выйти к совету Яра"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 66.0,
+      "y": 0.0
     },
     {
       "id": "euphoria:ch1_p6_q56_broken_balance",
@@ -378,10 +881,10 @@
       "subtitle": "Broken Balance",
       "icon": "minecraft:tnt",
       "shape": "square",
-      "x": 10,
-      "y": 0,
+      "x": 69.0,
+      "y": 0.0,
       "dependencies": [
-        "euphoria:ch1_p6_q55_living_response"
+        "euphoria:ch1_p6_q56_broken_balance_craft2"
       ],
       "description": [
         "Ночной замер пошёл не так. Фрагмент вспыхнул, и лаборатория перестала подчиняться правилам. Выведите людей, отключите приборы, уберите то, что усиливает реакцию, и закройте раму экраном. Действуйте спокойно: спешка делает хуже.",
@@ -397,83 +900,56 @@
         },
         {
           "type": "checkmark",
-          "title": "Удержаться на ногах"
-        },
-        {
-          "type": "checkmark",
-          "title": "Вывести Ивара в прихожую"
-        },
-        {
-          "type": "checkmark",
-          "title": "Отключить приборы в правильном порядке (3)",
-          "icon": "minecraft:lever"
-        },
-        {
-          "type": "checkmark",
-          "title": "Вынести кварц и растения во двор (2)"
-        },
-        {
-          "type": "item",
-          "item": "minecraft:deepslate",
-          "count": 4,
-          "title": "Закрыть раму плитами сланца (подойдут 4 блока глубинного сланца)",
-          "consume": true
-        },
-        {
-          "type": "checkmark",
           "title": "Проверить, что аномалии утихли (3)"
-        },
-        {
-          "type": "checkmark",
-          "title": "Поговорить с Лиорой"
-        },
-        {
-          "type": "checkmark",
-          "title": "Выйти к совету Яра"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 80
+          "type": "zlotie",
+          "amount": 7
         }
       ]
     },
     {
-      "id": "euphoria:ch1_p6_q57_containment_chamber",
-      "title": "Защитная камера",
-      "subtitle": "The Containment Chamber",
-      "icon": "minecraft:deepslate_bricks",
+      "id": "euphoria:ch1_p6_q57_containment_chamber_intel1",
+      "title": "Разведка",
+      "subtitle": "Защитная камера",
+      "icon": "minecraft:spyglass",
       "shape": "square",
-      "x": 12,
-      "y": 0,
+      "size": 1.0,
       "dependencies": [
         "euphoria:ch1_p6_q56_broken_balance"
       ],
-      "description": [
-        "Железная рама фрагмента не годится. Нужна настоящая защитная камера - копия колыбели Элиари, собранная из того, что есть под рукой. Расшифруйте надпись с крышки колыбели, подберите материалы по таблице реакций, соберите камеру, наладьте затвор и перенесите фрагмент.",
-        "",
-        "В комплексе под Глухим плато фрагмент лежал в колыбели триста лет и никому не вредил. Колыбель была не коробкой, а устройством. В Акте V игрок зарисовал колыбели и скопировал надпись на крышке (если игрок её не снимал, копию сделала Лиора в Нижнем лагере). Теперь эта надпись - единственная инструкция. Построить колыбель в точности нельзя: нет ни их металла, ни их инструментов. Можно построить примитивную копию из того, что есть в Яру, по тем же принципам.",
-        "",
-        "Награда по сюжету: защитная камера в лаборатории вместо железной рамы; схема камеры; знаки E29 и E30 в словаре; этап R09 «Сдерживание»."
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Лиорой"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 72.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q57_containment_chamber_gather1",
+      "title": "Сбор материалов 1/2",
+      "subtitle": "Защитная камера",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q56_broken_balance"
       ],
       "tasks": [
         {
           "type": "checkmark",
           "title": "Собрать зарисовки, копии надписей и таблицу реакций",
           "icon": "minecraft:paper"
-        },
-        {
-          "type": "checkmark",
-          "title": "Расшифровать надпись крышки колыбели (4 строки)"
-        },
-        {
-          "type": "checkmark",
-          "title": "Показать перевод Хальвдану"
-        },
-        {
-          "type": "checkmark",
-          "title": "Подобрать материалы слоёв на чертёжной доске"
         },
         {
           "type": "item",
@@ -486,7 +962,28 @@
           "type": "checkmark",
           "title": "Собрать материалы: стекло Гейра",
           "icon": "minecraft:glass_pane"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 72.0,
+      "y": -2.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q57_containment_chamber_gather2",
+      "title": "Сбор материалов 2/2",
+      "subtitle": "Защитная камера",
+      "icon": "minecraft:chest",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q57_containment_chamber_gather1"
+      ],
+      "tasks": [
         {
           "type": "item",
           "item": "minecraft:copper_ingot",
@@ -505,20 +1002,123 @@
           "type": "checkmark",
           "title": "Собрать камеру по шаблону",
           "icon": "minecraft:deepslate_bricks"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 75.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q57_containment_chamber_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Защитная камера",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q57_containment_chamber_intel1",
+        "euphoria:ch1_p6_q57_containment_chamber_gather2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Расшифровать надпись крышки колыбели (4 строки)"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подобрать материалы слоёв на чертёжной доске"
         },
         {
           "type": "checkmark",
           "title": "Наладить затвор",
           "icon": "minecraft:lever"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 78.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q57_containment_chamber_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Защитная камера",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q57_containment_chamber_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Перенести фрагмент в камеру"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 81.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q57_containment_chamber",
+      "title": "Защитная камера",
+      "subtitle": "The Containment Chamber",
+      "icon": "minecraft:deepslate_bricks",
+      "shape": "square",
+      "x": 84.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q57_containment_chamber_craft2"
+      ],
+      "description": [
+        "Железная рама фрагмента не годится. Нужна настоящая защитная камера - копия колыбели Элиари, собранная из того, что есть под рукой. Расшифруйте надпись с крышки колыбели, подберите материалы по таблице реакций, соберите камеру, наладьте затвор и перенесите фрагмент.",
+        "",
+        "В комплексе под Глухим плато фрагмент лежал в колыбели триста лет и никому не вредил. Колыбель была не коробкой, а устройством. В Акте V игрок зарисовал колыбели и скопировал надпись на крышке (если игрок её не снимал, копию сделала Лиора в Нижнем лагере). Теперь эта надпись - единственная инструкция. Построить колыбель в точности нельзя: нет ни их металла, ни их инструментов. Можно построить примитивную копию из того, что есть в Яру, по тем же принципам.",
+        "",
+        "Награда по сюжету: защитная камера в лаборатории вместо железной рамы; схема камеры; знаки E29 и E30 в словаре; этап R09 «Сдерживание»."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Показать перевод Хальвдану"
         },
         {
           "type": "checkmark",
           "title": "Проверить камеру на пробном камне"
-        },
+        }
+      ],
+      "rewards": [
         {
-          "type": "checkmark",
-          "title": "Перенести фрагмент в камеру"
-        },
+          "type": "zlotie",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p6_q58_stabilization_intel1",
+      "title": "Разведка",
+      "subtitle": "Стабилизация",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q57_containment_chamber"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Поговорить с Лиорой"
@@ -526,28 +1126,22 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 100
+          "type": "zlotie",
+          "amount": 1
         }
-      ]
+      ],
+      "x": 87.0,
+      "y": 0.0
     },
     {
-      "id": "euphoria:ch1_p6_q58_stabilization",
-      "title": "Стабилизация",
-      "subtitle": "Stabilization",
-      "icon": "minecraft:beacon",
+      "id": "euphoria:ch1_p6_q58_stabilization_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Стабилизация",
+      "icon": "minecraft:crafting_table",
       "shape": "square",
-      "x": 14,
-      "y": 0,
+      "size": 1.0,
       "dependencies": [
-        "euphoria:ch1_p6_q57_containment_chamber"
-      ],
-      "description": [
-        "Фрагмент в камере, но его свет по-прежнему рваный. С помощью стабилизатора подберите условия внутри камеры так, чтобы его пульсация стала ровной. Следите за светом и звуком: они подскажут, правильно ли вы действуете.",
-        "",
-        "Камера держит влияние внутри, но сам фрагмент не успокоился: его свет рваный, изнутри слышен сухой треск. Лиора уверена, что слово «уложить» в надписи означает не только стены. В колыбелях комплекса были регулирующие механизмы, и ядро стража - единственная вещь из того же мира, у которой свой ровный ритм. Идея Лиоры: не подавить фрагмент, а подобрать условия, при которых он сам вернётся к ровному дыханию. Стабилизатор ничего не забирает и ничего не даёт - только меняет обстановку внутри камеры.",
-        "",
-        "Награда по сюжету: стабилизатор на камере; журнал стабильности; этап R10 «Стабилизация»; +1 к отношениям с Гуннаром; достижение «Ровный свет»."
+        "euphoria:ch1_p6_q58_stabilization_intel1"
       ],
       "tasks": [
         {
@@ -561,7 +1155,28 @@
         {
           "type": "checkmark",
           "title": "Поставить ядро стража рядом с камерой"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 90.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q58_stabilization_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Стабилизация",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q58_stabilization_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Выставить ручки в среднее положение"
@@ -575,12 +1190,94 @@
           "type": "checkmark",
           "title": "Убедиться, что состояние держится (3 замера)",
           "icon": "minecraft:clock"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 93.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q58_stabilization",
+      "title": "Стабилизация",
+      "subtitle": "Stabilization",
+      "icon": "minecraft:beacon",
+      "shape": "square",
+      "x": 96.0,
+      "y": 0.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q58_stabilization_craft2"
+      ],
+      "description": [
+        "Фрагмент в камере, но его свет по-прежнему рваный. С помощью стабилизатора подберите условия внутри камеры так, чтобы его пульсация стала ровной. Следите за светом и звуком: они подскажут, правильно ли вы действуете.",
+        "",
+        "Камера держит влияние внутри, но сам фрагмент не успокоился: его свет рваный, изнутри слышен сухой треск. Лиора уверена, что слово «уложить» в надписи означает не только стены. В колыбелях комплекса были регулирующие механизмы, и ядро стража - единственная вещь из того же мира, у которой свой ровный ритм. Идея Лиоры: не подавить фрагмент, а подобрать условия, при которых он сам вернётся к ровному дыханию. Стабилизатор ничего не забирает и ничего не даёт - только меняет обстановку внутри камеры.",
+        "",
+        "Награда по сюжету: стабилизатор на камере; журнал стабильности; этап R10 «Стабилизация»; +1 к отношениям с Гуннаром; достижение «Ровный свет»."
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Показать камеру Гуннару",
           "icon": "minecraft:candle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p6_q59_euphoria_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Эйфория",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q58_stabilization"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти старую читальную раму Лиоры"
         },
+        {
+          "type": "checkmark",
+          "title": "Прочитать картуш"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать прочитанное в журнал",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 99.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q59_euphoria_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Эйфория",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q59_euphoria_intel1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Поговорить с Лиорой"
@@ -588,10 +1285,104 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 100
+          "type": "zlotie",
+          "amount": 1
         }
-      ]
+      ],
+      "x": 102.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q59_euphoria_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Эйфория",
+      "icon": "minecraft:chest",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q58_stabilization"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "minecraft:copper_ingot",
+          "count": 3,
+          "title": "Починить раму: медь на направляющие и трубку",
+          "consume": true
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать восстановитель архива",
+          "icon": "minecraft:crafting_table"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 99.0,
+      "y": -2.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q59_euphoria_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Эйфория",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q59_euphoria_intel2",
+        "euphoria:ch1_p6_q59_euphoria_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Починить раму: заменить линзу на линзу из стекла Гейра"
+        },
+        {
+          "type": "checkmark",
+          "title": "Открыть окно камеры для ровного света"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поместить фрагмент и табличку в раму (2)"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 105.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q59_euphoria_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Эйфория",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q59_euphoria_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Восстановить стёртые знаки (2)"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 108.0,
+      "y": 0.0
     },
     {
       "id": "euphoria:ch1_p6_q59_euphoria",
@@ -599,10 +1390,10 @@
       "subtitle": "Euphoria",
       "icon": "minecraft:written_book",
       "shape": "square",
-      "x": 16,
-      "y": 0,
+      "x": 111.0,
+      "y": 0.0,
       "dependencies": [
-        "euphoria:ch1_p6_q58_stabilization"
+        "euphoria:ch1_p6_q59_euphoria_craft2"
       ],
       "description": [
         "Восстановите последнюю часть архивного фрагмента. Почините старую читальную раму Лиоры, соберите восстановитель архива и сравните стёртые знаки с начертанием на табличке-идентификаторе.",
@@ -616,56 +1407,104 @@
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Найти старую читальную раму Лиоры"
-        },
-        {
-          "type": "item",
-          "item": "minecraft:copper_ingot",
-          "count": 3,
-          "title": "Починить раму: медь на направляющие и трубку",
-          "consume": true
-        },
-        {
-          "type": "checkmark",
-          "title": "Починить раму: заменить линзу на линзу из стекла Гейра"
-        },
-        {
-          "type": "checkmark",
-          "title": "Собрать восстановитель архива",
-          "icon": "minecraft:crafting_table"
-        },
-        {
-          "type": "checkmark",
-          "title": "Открыть окно камеры для ровного света"
-        },
-        {
-          "type": "checkmark",
-          "title": "Поместить фрагмент и табличку в раму (2)"
-        },
-        {
-          "type": "checkmark",
-          "title": "Восстановить стёртые знаки (2)"
-        },
-        {
-          "type": "checkmark",
-          "title": "Прочитать картуш"
-        },
-        {
-          "type": "checkmark",
-          "title": "Записать прочитанное в журнал",
-          "icon": "minecraft:writable_book"
-        },
-        {
-          "type": "checkmark",
-          "title": "Поговорить с Лиорой"
+          "title": "Подвести итог: «Эйфория»",
+          "icon": "minecraft:written_book"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 120
+          "type": "zlotie",
+          "amount": 10
         }
       ]
+    },
+    {
+      "id": "euphoria:ch1_p6_q60_four_directions_intel1",
+      "title": "Разведка",
+      "subtitle": "Четыре направления",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q59_euphoria"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти соседей каждого знака (4)"
+        },
+        {
+          "type": "checkmark",
+          "title": "Расспросить жителей (2)"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 114.0,
+      "y": 1.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q60_four_directions_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Четыре направления",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q60_four_directions_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Рассмотреть четыре знака на доске (4)"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разложить записи по направлениям (8)"
+        },
+        {
+          "type": "checkmark",
+          "title": "Написать письма вместе с Лиорой (4)",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 117.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p6_q60_four_directions_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Четыре направления",
+      "icon": "minecraft:crafting_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p6_q60_four_directions_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Решить, кого позвать первым"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 120.0,
+      "y": 0.0
     },
     {
       "id": "euphoria:ch1_p6_q60_four_directions",
@@ -674,10 +1513,10 @@
       "icon": "minecraft:recovery_compass",
       "shape": "diamond",
       "size": 1.25,
-      "x": 18,
-      "y": 0,
+      "x": 123.0,
+      "y": 0.0,
       "dependencies": [
-        "euphoria:ch1_p6_q59_euphoria"
+        "euphoria:ch1_p6_q60_four_directions_craft2"
       ],
       "description": [
         "На архивном фрагменте нашлись четыре повторяющихся знака. Помогите Лиоре понять, к чему относится каждый, сверьте их с результатами исследований и решите, кого позвать первым.",
@@ -689,33 +1528,8 @@
       "tasks": [
         {
           "type": "checkmark",
-          "title": "Рассмотреть четыре знака на доске (4)"
-        },
-        {
-          "type": "checkmark",
-          "title": "Найти соседей каждого знака (4)"
-        },
-        {
-          "type": "checkmark",
-          "title": "Разложить записи по направлениям (8)"
-        },
-        {
-          "type": "checkmark",
           "title": "Проверить детектор ночью на крыше",
           "icon": "minecraft:compass"
-        },
-        {
-          "type": "checkmark",
-          "title": "Расспросить жителей (2)"
-        },
-        {
-          "type": "checkmark",
-          "title": "Написать письма вместе с Лиорой (4)",
-          "icon": "minecraft:writable_book"
-        },
-        {
-          "type": "checkmark",
-          "title": "Решить, кого позвать первым"
         },
         {
           "type": "checkmark",
@@ -729,8 +1543,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 150
+          "type": "zlotie",
+          "amount": 12
         }
       ]
     },
@@ -740,8 +1554,8 @@
       "subtitle": "The Knot Rope",
       "icon": "minecraft:lead",
       "shape": "square",
-      "x": 8,
-      "y": 2,
+      "x": 60.0,
+      "y": 2.0,
       "dependencies": [
         "euphoria:ch1_p6_q55_living_response"
       ],
@@ -778,8 +1592,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 50
+          "type": "zlotie",
+          "amount": 4
         }
       ]
     },
@@ -789,8 +1603,8 @@
       "subtitle": "The Bandage",
       "icon": "minecraft:paper",
       "shape": "square",
-      "x": 10,
-      "y": 2,
+      "x": 72.0,
+      "y": 2.0,
       "dependencies": [
         "euphoria:ch1_p6_q56_broken_balance"
       ],
@@ -828,8 +1642,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 40
+          "type": "zlotie",
+          "amount": 3
         }
       ]
     },
@@ -839,8 +1653,8 @@
       "subtitle": "The Bearing",
       "icon": "minecraft:map",
       "shape": "square",
-      "x": 14,
-      "y": 2,
+      "x": 99.0,
+      "y": 2.0,
       "dependencies": [
         "euphoria:ch1_p6_q58_stabilization"
       ],
@@ -879,8 +1693,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 50
+          "type": "zlotie",
+          "amount": 4
         }
       ]
     },
@@ -890,8 +1704,8 @@
       "subtitle": "Night Breath",
       "icon": "minecraft:clock",
       "shape": "square",
-      "x": 16,
-      "y": 2,
+      "x": 114.0,
+      "y": -1.0,
       "dependencies": [
         "euphoria:ch1_p6_q59_euphoria"
       ],
@@ -929,8 +1743,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 60
+          "type": "zlotie",
+          "amount": 5
         }
       ]
     }

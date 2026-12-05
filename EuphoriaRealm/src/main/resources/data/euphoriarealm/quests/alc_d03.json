@@ -47,8 +47,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 198
+          "type": "zlotie",
+          "amount": 16
         }
       ]
     },
@@ -57,8 +57,8 @@
       "title": "Дрожжевая полка",
       "subtitle": "Culture Shelf",
       "icon": "minecraft:bookshelf",
-      "x": 2.0,
-      "y": -1.75,
+      "x": 3.0,
+      "y": -2.0,
       "description": [
         "Культуры нужно хранить в прохладе и по порядку. Полка с подписанными горшками - первая дрожжевая библиотека.",
         "",
@@ -91,8 +91,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 204
+          "type": "zlotie",
+          "amount": 17
         }
       ]
     },
@@ -101,7 +101,7 @@
       "title": "Прохлада погреба",
       "subtitle": "Cellar Cool",
       "icon": "minecraft:snow_block",
-      "x": 2.0,
+      "x": 3.0,
       "y": 0.0,
       "description": [
         "Брожение любит ровный режим. В погребе нужно поставить указатель режима и научиться держать тёплый и прохладный уголок.",
@@ -135,8 +135,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 210
+          "type": "zlotie",
+          "amount": 18
         }
       ]
     },
@@ -145,8 +145,8 @@
       "title": "Время брожения",
       "subtitle": "Fermentation Time",
       "icon": "minecraft:clock",
-      "x": 2.0,
-      "y": 1.75,
+      "x": 3.0,
+      "y": 2.0,
       "description": [
         "Партия, снятая рано, недобродит, снятая поздно - перестоит. У каждого напитка своё окно готовности. Ульяна учит его ловить.",
         "",
@@ -184,8 +184,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 216
+          "type": "zlotie",
+          "amount": 18
         }
       ]
     },
@@ -194,8 +194,8 @@
       "title": "Разбор испорченной партии",
       "subtitle": "Spoiled Batch Review",
       "icon": "minecraft:rotten_flesh",
-      "x": 4.0,
-      "y": -1.75,
+      "x": 6.0,
+      "y": 2.0,
       "description": [
         "Одна партия испортилась. Вместо того чтобы вылить её молча, Алексия предлагает разобрать причину по журналу. Испорченное идёт в компост.",
         "",
@@ -240,8 +240,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 222
+          "type": "zlotie",
+          "amount": 18
         }
       ]
     },
@@ -250,7 +250,7 @@
       "title": "Открытое и закрытое брожение",
       "subtitle": "Open and Closed",
       "icon": "minecraft:spruce_trapdoor",
-      "x": 4.0,
+      "x": 6.0,
       "y": 0.0,
       "description": [
         "Одни напитки бродят под тканью, другим нужна плотная крышка с водяным затвором. Деревянная крышка и глиняный затвор - работа для Акта II.",
@@ -292,25 +292,46 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 228
+          "type": "zlotie",
+          "amount": 19
         }
       ]
     },
     {
-      "id": "euphoria:alc_q029",
-      "title": "Шесть штаммов",
-      "subtitle": "Six Strains",
+      "id": "euphoria:alc_q029_intel1",
+      "title": "Разведка",
+      "subtitle": "Шесть штаммов",
       "icon": "minecraft:brown_mushroom",
-      "x": 4.0,
-      "y": 1.75,
-      "description": [
-        "По Пади и окрестностям живут разные культуры: в старом пивном чане, на кожице винограда, в улье, на яблоках, в погребе. Собрав шесть, можно подбирать культуру под напиток.",
-        "",
-        "Требуется: завершённый Акт II Главы II."
-      ],
+      "shape": "square",
+      "size": 1.0,
       "dependencies": [
         "euphoria:alc_q024"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти дикую культуру в старом погребе",
+          "icon": "minecraft:brown_mushroom"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 6.0,
+      "y": -2.0
+    },
+    {
+      "id": "euphoria:alc_q029_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Шесть штаммов",
+      "icon": "minecraft:barrel",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:alc_q029_intel1"
       ],
       "tasks": [
         {
@@ -327,7 +348,28 @@
           "type": "checkmark",
           "title": "Снять культуру с винограда: винная",
           "icon": "minecraft:sweet_berries"
-        },
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 9.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:alc_q029_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Шесть штаммов",
+      "icon": "minecraft:apple",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:alc_q029_craft1"
+      ],
+      "tasks": [
         {
           "type": "checkmark",
           "title": "Снять культуру с яблок: сидровая",
@@ -340,19 +382,45 @@
         },
         {
           "type": "checkmark",
-          "title": "Найти дикую культуру в старом погребе",
-          "icon": "minecraft:brown_mushroom"
-        },
-        {
-          "type": "checkmark",
           "title": "Поставить все шесть на полку (0/6)",
           "icon": "minecraft:bookshelf"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 234
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 12.0,
+      "y": -1.0
+    },
+    {
+      "id": "euphoria:alc_q029",
+      "title": "Шесть штаммов",
+      "subtitle": "Six Strains",
+      "icon": "minecraft:brown_mushroom",
+      "x": 15.0,
+      "y": -1.0,
+      "description": [
+        "По Пади и окрестностям живут разные культуры: в старом пивном чане, на кожице винограда, в улье, на яблоках, в погребе. Собрав шесть, можно подбирать культуру под напиток.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q029_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог: «Шесть штаммов»",
+          "icon": "minecraft:brown_mushroom"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 20
         }
       ]
     },
@@ -361,8 +429,8 @@
       "title": "Вторичное брожение",
       "subtitle": "Secondary Fermentation",
       "icon": "minecraft:glass_bottle",
-      "x": 6.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 1.0,
       "description": [
         "Если после основного брожения перелить напиток в плотную тару с подкормкой, он доиграет и станет игристым. Тара должна быть крепкой, иначе её сорвёт.",
         "",
@@ -400,8 +468,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 240
+          "type": "zlotie",
+          "amount": 20
         }
       ]
     },
@@ -410,8 +478,8 @@
       "title": "Осветление",
       "subtitle": "Clarification",
       "icon": "minecraft:glass",
-      "x": 8.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 1.0,
       "description": [
         "Мутная партия теряет баллы на дегустационном листе. Отстаивание и аккуратное переливание с осадка делают напиток прозрачным.",
         "",
@@ -444,8 +512,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 246
+          "type": "zlotie",
+          "amount": 20
         }
       ]
     },
@@ -454,8 +522,8 @@
       "title": "Контроль вкуса",
       "subtitle": "Taste Control",
       "icon": "minecraft:spyglass",
-      "x": 10.0,
-      "y": 0.0,
+      "x": 15.0,
+      "y": 1.0,
       "description": [
         "Ульяна доверяет игроку оценку партий. Три партии подряд должны выйти хорошего качества, без единой ошибки в журнале.",
         "",
@@ -489,8 +557,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 252
+          "type": "zlotie",
+          "amount": 21
         }
       ]
     },
@@ -499,7 +567,7 @@
       "title": "Холодное брожение",
       "subtitle": "Cold Fermentation",
       "icon": "minecraft:blue_ice",
-      "x": 12.0,
+      "x": 18.0,
       "y": 0.0,
       "description": [
         "С электричеством в Пади можно держать холод весь год. Холодильная камера даёт ровный низкий режим, и лагерная культура раскрывается полностью.",
@@ -538,8 +606,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 258
+          "type": "zlotie",
+          "amount": 22
         }
       ]
     },
@@ -548,7 +616,7 @@
       "title": "Мастер брожения",
       "subtitle": "Fermentation Master",
       "icon": "minecraft:enchanted_book",
-      "x": 14.0,
+      "x": 21.0,
       "y": 0.0,
       "shape": "circle",
       "size": 1.25,
@@ -585,8 +653,8 @@
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 464
+          "type": "zlotie",
+          "amount": 39
         }
       ]
     }
