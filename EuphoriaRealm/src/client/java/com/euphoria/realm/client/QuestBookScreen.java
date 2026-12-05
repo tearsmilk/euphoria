@@ -1137,6 +1137,9 @@ public class QuestBookScreen extends Screen {
                 if ("xp".equals(reward.type)) {
                     context.drawItem(new ItemStack(Items.EXPERIENCE_BOTTLE), bodyX, cyBody);
                     context.drawText(this.textRenderer, reward.amount + " опыта", bodyX + 20, cyBody + 4, TEXT, false);
+                } else if ("zlotie".equals(reward.type)) {
+                    context.drawItem(new ItemStack(com.euphoria.realm.item.ZlotieItems.ZLOTIE), bodyX, cyBody);
+                    context.drawText(this.textRenderer, reward.amount + " злотых", bodyX + 20, cyBody + 4, TEXT, false);
                 } else {
                     ItemStack stack = icon(reward.item);
                     context.drawItem(stack, bodyX, cyBody);

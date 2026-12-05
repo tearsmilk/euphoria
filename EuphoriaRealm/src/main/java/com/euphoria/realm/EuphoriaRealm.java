@@ -27,6 +27,7 @@ public class EuphoriaRealm implements ModInitializer {
     @Override
     public void onInitialize() {
         EuphoriaSuite.verify();
+        com.euphoria.realm.item.ZlotieItems.register();
         QuestPayloads.register();
 
         ServerLifecycleEvents.SERVER_STARTED.register(QuestManager::onServerStarted);

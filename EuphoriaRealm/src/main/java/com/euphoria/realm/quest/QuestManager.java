@@ -1,6 +1,7 @@
 package com.euphoria.realm.quest;
 
 import com.euphoria.realm.EuphoriaRealm;
+import com.euphoria.realm.item.ZlotieItems;
 import com.euphoria.realm.net.QuestPayloads;
 import com.google.gson.reflect.TypeToken;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
@@ -349,15 +350,34 @@ public final class QuestManager {
 
     private static void giveRewards(ServerPlayerEntity player, QuestBook.Quest quest) {
         for (QuestBook.Reward reward : quest.rewards) {
-            if ("xp".equals(reward.type)) {
-                player.addExperience(Math.max(0, reward.amount));
-            } else if ("item".equals(reward.type)) {
-                Item item = item(reward.item);
-                if (item != Items.AIR && reward.count > 0) {
-                    player.getInventory().offerOrDrop(new ItemStack(item, reward.count));
+            String type = reward.type == null ? "" : reward.type;
+            switch (type) {
+                case "xp" -> player.addExperience(Math.max(0, reward.amount));
+                case "zlotie" -> giveZlotie(player, Math.max(0, reward.amount));
+                case "item" -> {
+                    Item item = item(reward.item);
+                    if (item != Items.AIR && reward.count > 0) {
+                        player.getInventory().offerOrDrop(new ItemStack(item, reward.count));
+                    }
+                }
+                default -> {
                 }
             }
         }
+    }
+
+    /** Выдаёт игроку злоты (валюта за квесты), раскладывая по стопкам до 64. */
+    private static void giveZlotie(ServerPlayerEntity player, int amount) {
+        if (amount <= 0) {
+            return;
+        }
+        int left = amount;
+        while (left > 0) {
+            int stack = Math.min(64, left);
+            player.getInventory().offerOrDrop(new ItemStack(ZlotieItems.ZLOTIE, stack));
+            left -= stack;
+        }
+        player.sendMessage(Text.literal("+" + amount + " злотых").formatted(Formatting.GOLD), false);
     }
 
     // ------------------------------------------------------------------ утилиты
