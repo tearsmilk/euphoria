@@ -163,8 +163,8 @@
           "amount": 1
         }
       ],
-      "x": 12.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p6_q52_beyond_known_craft1",
@@ -196,8 +196,8 @@
           "amount": 2
         }
       ],
-      "x": 15.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p6_q52_beyond_known_craft2",
@@ -230,8 +230,8 @@
           "amount": 2
         }
       ],
-      "x": 18.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p6_q52_beyond_known",
@@ -239,8 +239,8 @@
       "subtitle": "Beyond the Known",
       "icon": "minecraft:compass",
       "shape": "square",
-      "x": 21.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 4.0,
       "dependencies": [
         "euphoria:ch1_p6_q52_beyond_known_craft2"
       ],
@@ -297,8 +297,8 @@
           "amount": 2
         }
       ],
-      "x": 24.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 10.0
     },
     {
       "id": "euphoria:ch1_p6_q53_instruments_of_knowing_gather1",
@@ -330,8 +330,8 @@
           "amount": 2
         }
       ],
-      "x": 24.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p6_q53_instruments_of_knowing_craft1",
@@ -360,8 +360,8 @@
           "amount": 2
         }
       ],
-      "x": 27.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 9.0
     },
     {
       "id": "euphoria:ch1_p6_q53_instruments_of_knowing",
@@ -369,8 +369,8 @@
       "subtitle": "Instruments of Knowing",
       "icon": "minecraft:spyglass",
       "shape": "square",
-      "x": 30.0,
-      "y": 0.0,
+      "x": 6.0,
+      "y": 9.0,
       "dependencies": [
         "euphoria:ch1_p6_q53_instruments_of_knowing_craft1"
       ],
@@ -424,8 +424,8 @@
           "amount": 1
         }
       ],
-      "x": 33.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 16.0
     },
     {
       "id": "euphoria:ch1_p6_q54_matter_response_gather1",
@@ -463,8 +463,8 @@
           "amount": 2
         }
       ],
-      "x": 33.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 14.0
     },
     {
       "id": "euphoria:ch1_p6_q54_matter_response_gather2",
@@ -496,8 +496,8 @@
           "amount": 2
         }
       ],
-      "x": 36.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 15.0
     },
     {
       "id": "euphoria:ch1_p6_q54_matter_response_craft1",
@@ -531,8 +531,8 @@
           "amount": 2
         }
       ],
-      "x": 39.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 15.0
     },
     {
       "id": "euphoria:ch1_p6_q54_matter_response_craft2",
@@ -556,8 +556,8 @@
           "amount": 1
         }
       ],
-      "x": 42.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 15.0
     },
     {
       "id": "euphoria:ch1_p6_q54_matter_response",
@@ -565,8 +565,8 @@
       "subtitle": "Matter's Response",
       "icon": "minecraft:quartz",
       "shape": "square",
-      "x": 45.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 15.0,
       "dependencies": [
         "euphoria:ch1_p6_q54_matter_response_craft2"
       ],
@@ -621,8 +621,8 @@
           "amount": 2
         }
       ],
-      "x": 48.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch1_p6_q55_living_response_gather1",
@@ -653,8 +653,8 @@
           "amount": 2
         }
       ],
-      "x": 48.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 20.0
     },
     {
       "id": "euphoria:ch1_p6_q55_living_response_craft1",
@@ -690,8 +690,8 @@
           "amount": 2
         }
       ],
-      "x": 51.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 21.0
     },
     {
       "id": "euphoria:ch1_p6_q55_living_response_craft2",
@@ -723,8 +723,8 @@
           "amount": 2
         }
       ],
-      "x": 54.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 21.0
     },
     {
       "id": "euphoria:ch1_p6_q55_living_response",
@@ -732,8 +732,8 @@
       "subtitle": "A Living Response",
       "icon": "minecraft:moss_block",
       "shape": "square",
-      "x": 57.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 21.0,
       "dependencies": [
         "euphoria:ch1_p6_q55_living_response_craft2"
       ],
@@ -780,8 +780,8 @@
           "amount": 1
         }
       ],
-      "x": 60.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 28.0
     },
     {
       "id": "euphoria:ch1_p6_q56_broken_balance_gather1",
@@ -808,8 +808,8 @@
           "amount": 1
         }
       ],
-      "x": 60.0,
-      "y": -2.0
+      "x": 0.0,
+      "y": 26.0
     },
     {
       "id": "euphoria:ch1_p6_q56_broken_balance_craft1",
@@ -843,8 +843,8 @@
           "amount": 2
         }
       ],
-      "x": 63.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 27.0
     },
     {
       "id": "euphoria:ch1_p6_q56_broken_balance_craft2",
@@ -872,8 +872,8 @@
           "amount": 2
         }
       ],
-      "x": 66.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 27.0
     },
     {
       "id": "euphoria:ch1_p6_q56_broken_balance",
@@ -881,8 +881,8 @@
       "subtitle": "Broken Balance",
       "icon": "minecraft:tnt",
       "shape": "square",
-      "x": 69.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 27.0,
       "dependencies": [
         "euphoria:ch1_p6_q56_broken_balance_craft2"
       ],
@@ -932,8 +932,8 @@
           "amount": 1
         }
       ],
-      "x": 72.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 34.0
     },
     {
       "id": "euphoria:ch1_p6_q57_containment_chamber_gather1",
@@ -970,8 +970,8 @@
           "amount": 2
         }
       ],
-      "x": 72.0,
-      "y": -2.0
+      "x": 0.0,
+      "y": 32.0
     },
     {
       "id": "euphoria:ch1_p6_q57_containment_chamber_gather2",
@@ -1010,8 +1010,8 @@
           "amount": 2
         }
       ],
-      "x": 75.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 33.0
     },
     {
       "id": "euphoria:ch1_p6_q57_containment_chamber_craft1",
@@ -1045,8 +1045,8 @@
           "amount": 2
         }
       ],
-      "x": 78.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 33.0
     },
     {
       "id": "euphoria:ch1_p6_q57_containment_chamber_craft2",
@@ -1070,8 +1070,8 @@
           "amount": 1
         }
       ],
-      "x": 81.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 33.0
     },
     {
       "id": "euphoria:ch1_p6_q57_containment_chamber",
@@ -1079,8 +1079,8 @@
       "subtitle": "The Containment Chamber",
       "icon": "minecraft:deepslate_bricks",
       "shape": "square",
-      "x": 84.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 33.0,
       "dependencies": [
         "euphoria:ch1_p6_q57_containment_chamber_craft2"
       ],
@@ -1130,8 +1130,8 @@
           "amount": 1
         }
       ],
-      "x": 87.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 38.0
     },
     {
       "id": "euphoria:ch1_p6_q58_stabilization_craft1",
@@ -1163,8 +1163,8 @@
           "amount": 2
         }
       ],
-      "x": 90.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 38.0
     },
     {
       "id": "euphoria:ch1_p6_q58_stabilization_craft2",
@@ -1198,8 +1198,8 @@
           "amount": 2
         }
       ],
-      "x": 93.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 38.0
     },
     {
       "id": "euphoria:ch1_p6_q58_stabilization",
@@ -1207,8 +1207,8 @@
       "subtitle": "Stabilization",
       "icon": "minecraft:beacon",
       "shape": "square",
-      "x": 96.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 38.0,
       "dependencies": [
         "euphoria:ch1_p6_q58_stabilization_craft2"
       ],
@@ -1264,8 +1264,8 @@
           "amount": 2
         }
       ],
-      "x": 99.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 44.0
     },
     {
       "id": "euphoria:ch1_p6_q59_euphoria_intel2",
@@ -1289,8 +1289,8 @@
           "amount": 1
         }
       ],
-      "x": 102.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 43.0
     },
     {
       "id": "euphoria:ch1_p6_q59_euphoria_gather1",
@@ -1322,8 +1322,8 @@
           "amount": 2
         }
       ],
-      "x": 99.0,
-      "y": -2.0
+      "x": 0.0,
+      "y": 42.0
     },
     {
       "id": "euphoria:ch1_p6_q59_euphoria_craft1",
@@ -1356,8 +1356,8 @@
           "amount": 2
         }
       ],
-      "x": 105.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 43.0
     },
     {
       "id": "euphoria:ch1_p6_q59_euphoria_craft2",
@@ -1381,8 +1381,8 @@
           "amount": 1
         }
       ],
-      "x": 108.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 43.0
     },
     {
       "id": "euphoria:ch1_p6_q59_euphoria",
@@ -1390,8 +1390,8 @@
       "subtitle": "Euphoria",
       "icon": "minecraft:written_book",
       "shape": "square",
-      "x": 111.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 43.0,
       "dependencies": [
         "euphoria:ch1_p6_q59_euphoria_craft2"
       ],
@@ -1444,8 +1444,8 @@
           "amount": 2
         }
       ],
-      "x": 114.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 48.0
     },
     {
       "id": "euphoria:ch1_p6_q60_four_directions_craft1",
@@ -1478,8 +1478,8 @@
           "amount": 2
         }
       ],
-      "x": 117.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 48.0
     },
     {
       "id": "euphoria:ch1_p6_q60_four_directions_craft2",
@@ -1503,8 +1503,8 @@
           "amount": 1
         }
       ],
-      "x": 120.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 48.0
     },
     {
       "id": "euphoria:ch1_p6_q60_four_directions",
@@ -1513,8 +1513,8 @@
       "icon": "minecraft:recovery_compass",
       "shape": "diamond",
       "size": 1.25,
-      "x": 123.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 48.0,
       "dependencies": [
         "euphoria:ch1_p6_q60_four_directions_craft2"
       ],
@@ -1554,8 +1554,8 @@
       "subtitle": "The Knot Rope",
       "icon": "minecraft:lead",
       "shape": "square",
-      "x": 60.0,
-      "y": 2.0,
+      "x": 11.5,
+      "y": 48.0,
       "dependencies": [
         "euphoria:ch1_p6_q55_living_response"
       ],
@@ -1603,8 +1603,8 @@
       "subtitle": "The Bandage",
       "icon": "minecraft:paper",
       "shape": "square",
-      "x": 72.0,
-      "y": 2.0,
+      "x": 14.0,
+      "y": 48.0,
       "dependencies": [
         "euphoria:ch1_p6_q56_broken_balance"
       ],
@@ -1653,8 +1653,8 @@
       "subtitle": "The Bearing",
       "icon": "minecraft:map",
       "shape": "square",
-      "x": 99.0,
-      "y": 2.0,
+      "x": 0.0,
+      "y": 52.0,
       "dependencies": [
         "euphoria:ch1_p6_q58_stabilization"
       ],
@@ -1704,8 +1704,8 @@
       "subtitle": "Night Breath",
       "icon": "minecraft:clock",
       "shape": "square",
-      "x": 114.0,
-      "y": -1.0,
+      "x": 2.5,
+      "y": 52.0,
       "dependencies": [
         "euphoria:ch1_p6_q59_euphoria"
       ],
@@ -1748,5 +1748,123 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Необычная находка",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "За пределами известного",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Инструменты познания",
+      "x": -1.0,
+      "y": 7.0,
+      "w": 8.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Реакция материи",
+      "x": -1.0,
+      "y": 13.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Живой отклик",
+      "x": -1.0,
+      "y": 19.0,
+      "w": 11.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Нарушение равновесия",
+      "x": -1.0,
+      "y": 25.0,
+      "w": 11.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Защитная камера",
+      "x": -1.0,
+      "y": 31.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Стабилизация",
+      "x": -1.0,
+      "y": 37.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Эйфория",
+      "x": -1.0,
+      "y": 41.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Четыре направления",
+      "x": -1.0,
+      "y": 47.0,
+      "w": 16.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Пеленг",
+      "x": -1.0,
+      "y": 51.0,
+      "w": 4.5,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:campfire",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

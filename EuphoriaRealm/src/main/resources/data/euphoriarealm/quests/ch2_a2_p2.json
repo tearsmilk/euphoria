@@ -34,7 +34,7 @@
         }
       ],
       "x": 0.0,
-      "y": 1.0
+      "y": 2.0
     },
     {
       "id": "euphoria:ch2_a2_q26_stone_turns_powder_gather1",
@@ -76,7 +76,7 @@
         }
       ],
       "x": 0.0,
-      "y": -1.0
+      "y": 0.0
     },
     {
       "id": "euphoria:ch2_a2_q26_stone_turns_powder_gather2",
@@ -121,7 +121,7 @@
         }
       ],
       "x": 3.0,
-      "y": 0.0
+      "y": 1.0
     },
     {
       "id": "euphoria:ch2_a2_q26_stone_turns_powder_gather3",
@@ -150,7 +150,7 @@
         }
       ],
       "x": 6.0,
-      "y": 0.0
+      "y": 1.0
     },
     {
       "id": "euphoria:ch2_a2_q26_stone_turns_powder_craft1",
@@ -187,7 +187,7 @@
         }
       ],
       "x": 9.0,
-      "y": 0.0
+      "y": 1.0
     },
     {
       "id": "euphoria:ch2_a2_q26_stone_turns_powder_craft2",
@@ -223,7 +223,7 @@
         }
       ],
       "x": 12.0,
-      "y": 0.0
+      "y": 1.0
     },
     {
       "id": "euphoria:ch2_a2_q26_stone_turns_powder",
@@ -231,7 +231,7 @@
       "subtitle": "Stone Turns to Powder",
       "icon": "minecraft:smooth_stone",
       "x": 15.0,
-      "y": 0.0,
+      "y": 1.0,
       "description": [
         "Григорий отправил игрока к Марфе Студенцовой на промывочную у ручья. Она знает, как превратить камень в порошок: нужны жернова - два камня с насечкой, опора с валом, корпус и воронка.",
         "",
@@ -282,8 +282,8 @@
           "amount": 2
         }
       ],
-      "x": 18.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch2_a2_q27_crushing_force_gather1",
@@ -327,8 +327,8 @@
           "amount": 2
         }
       ],
-      "x": 18.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 6.0
     },
     {
       "id": "euphoria:ch2_a2_q27_crushing_force_gather2",
@@ -361,8 +361,8 @@
           "amount": 2
         }
       ],
-      "x": 21.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 7.0
     },
     {
       "id": "euphoria:ch2_a2_q27_crushing_force_craft1",
@@ -393,16 +393,16 @@
           "amount": 2
         }
       ],
-      "x": 24.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 7.0
     },
     {
       "id": "euphoria:ch2_a2_q27_crushing_force",
       "title": "Сила дробления",
       "subtitle": "Crushing Force",
       "icon": "minecraft:andesite",
-      "x": 27.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 7.0,
       "description": [
         "Жернов не справляется с крупным рудным камнем. По старому чертежу Марфы соберите пару дробильных колёс - массивный камень, закалённые сегменты, усиленные ступицы: они дробят быстрее и вытаскивают из камня больше руды.",
         "",
@@ -455,8 +455,8 @@
           "amount": 2
         }
       ],
-      "x": 30.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 14.0
     },
     {
       "id": "euphoria:ch2_a2_q28_separating_valuable_gather1",
@@ -500,8 +500,8 @@
           "amount": 2
         }
       ],
-      "x": 30.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch2_a2_q28_separating_valuable_gather2",
@@ -542,8 +542,8 @@
           "amount": 2
         }
       ],
-      "x": 33.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 13.0
     },
     {
       "id": "euphoria:ch2_a2_q28_separating_valuable_gather3",
@@ -579,8 +579,8 @@
           "amount": 2
         }
       ],
-      "x": 36.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 13.0
     },
     {
       "id": "euphoria:ch2_a2_q28_separating_valuable_craft1",
@@ -616,8 +616,8 @@
           "amount": 2
         }
       ],
-      "x": 39.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 13.0
     },
     {
       "id": "euphoria:ch2_a2_q28_separating_valuable_craft2",
@@ -652,16 +652,16 @@
           "amount": 2
         }
       ],
-      "x": 42.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 13.0
     },
     {
       "id": "euphoria:ch2_a2_q28_separating_valuable",
       "title": "Отделить ценное",
       "subtitle": "Separating the Valuable",
       "icon": "minecraft:iron_bars",
-      "x": 45.0,
-      "y": 0.0,
+      "x": 15.0,
+      "y": 13.0,
       "description": [
         "После дробления руда превращается в смесь: рудные зёрна, пустая порода и крупные куски. Марфа даст чертежи сит и грохота, который делит поток на три фракции; пустую породу надо собирать, а не выбрасывать.",
         "",
@@ -717,8 +717,8 @@
           "amount": 2
         }
       ],
-      "x": 48.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 20.0
     },
     {
       "id": "euphoria:ch2_a2_q29_water_cleanses_intel2",
@@ -743,8 +743,8 @@
           "amount": 1
         }
       ],
-      "x": 51.0,
-      "y": 1.0
+      "x": 3.0,
+      "y": 20.0
     },
     {
       "id": "euphoria:ch2_a2_q29_water_cleanses_gather1",
@@ -785,8 +785,8 @@
           "amount": 2
         }
       ],
-      "x": 48.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 18.0
     },
     {
       "id": "euphoria:ch2_a2_q29_water_cleanses_gather2",
@@ -827,8 +827,8 @@
           "amount": 2
         }
       ],
-      "x": 51.0,
-      "y": -1.0
+      "x": 3.0,
+      "y": 18.0
     },
     {
       "id": "euphoria:ch2_a2_q29_water_cleanses_gather3",
@@ -864,8 +864,8 @@
           "amount": 2
         }
       ],
-      "x": 54.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 19.0
     },
     {
       "id": "euphoria:ch2_a2_q29_water_cleanses_craft1",
@@ -901,8 +901,8 @@
           "amount": 2
         }
       ],
-      "x": 57.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 19.0
     },
     {
       "id": "euphoria:ch2_a2_q29_water_cleanses_craft2",
@@ -932,16 +932,16 @@
           "amount": 2
         }
       ],
-      "x": 60.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 19.0
     },
     {
       "id": "euphoria:ch2_a2_q29_water_cleanses",
       "title": "Вода очищает",
       "subtitle": "Water Cleanses",
       "icon": "minecraft:water_bucket",
-      "x": 63.0,
-      "y": 0.0,
+      "x": 15.0,
+      "y": 19.0,
       "description": [
         "Полезная мелочь после грохота всё ещё в глине и пыли. Марфа покажет, как мыть руду, и как заставить вентилятор гнать поток сквозь воду - после промывки получится рудный концентрат, чистое сырьё для будущей плавки.",
         "",
@@ -992,8 +992,8 @@
           "amount": 2
         }
       ],
-      "x": 66.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 26.0
     },
     {
       "id": "euphoria:ch2_a2_q30_ore_concentrate_gather1",
@@ -1037,8 +1037,8 @@
           "amount": 2
         }
       ],
-      "x": 66.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 24.0
     },
     {
       "id": "euphoria:ch2_a2_q30_ore_concentrate_gather2",
@@ -1074,8 +1074,8 @@
           "amount": 2
         }
       ],
-      "x": 69.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 25.0
     },
     {
       "id": "euphoria:ch2_a2_q30_ore_concentrate_craft1",
@@ -1111,8 +1111,8 @@
           "amount": 2
         }
       ],
-      "x": 72.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 25.0
     },
     {
       "id": "euphoria:ch2_a2_q30_ore_concentrate_craft2",
@@ -1147,16 +1147,16 @@
           "amount": 2
         }
       ],
-      "x": 75.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 25.0
     },
     {
       "id": "euphoria:ch2_a2_q30_ore_concentrate",
       "title": "Рудный концентрат",
       "subtitle": "Ore Concentrate",
       "icon": "minecraft:raw_iron",
-      "x": 78.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 25.0,
       "description": [
         "Дробление, помол, сортировка и промывка по отдельности уже работают. Аглая даёт схему обогащения, по которой руда проходит все стадии по порядку; концентрат - конечный продукт горного дела.",
         "",
@@ -1202,8 +1202,8 @@
           "amount": 1
         }
       ],
-      "x": 81.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch2_a2_q31_one_enterprise_craft1",
@@ -1238,8 +1238,8 @@
           "amount": 2
         }
       ],
-      "x": 84.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch2_a2_q31_one_enterprise_craft2",
@@ -1274,8 +1274,8 @@
           "amount": 2
         }
       ],
-      "x": 87.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch2_a2_q31_one_enterprise_craft3",
@@ -1305,16 +1305,16 @@
           "amount": 2
         }
       ],
-      "x": 90.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch2_a2_q31_one_enterprise",
       "title": "Единое предприятие",
       "subtitle": "One Enterprise",
       "icon": "minecraft:redstone",
-      "x": 93.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 30.0,
       "description": [
         "Соедините шахту и переработку в одну работающую линию. Рассчитайте мощность, свяжите добычу, подъём, транспорт, дробление, сортировку и промывку так, чтобы руда шла от забоя до концентрата без ваших рук.",
         "",
@@ -1344,8 +1344,8 @@
       "title": "Богатство недр",
       "subtitle": "Wealth of the Deep",
       "icon": "minecraft:raw_copper",
-      "x": 96.0,
-      "y": 0.0,
+      "x": 14.5,
+      "y": 30.0,
       "shape": "circle",
       "size": 1.25,
       "description": [
@@ -1403,5 +1403,73 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Камень становится порошком",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Сила дробления",
+      "x": -1.0,
+      "y": 5.0,
+      "w": 11.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Отделить ценное",
+      "x": -1.0,
+      "y": 11.0,
+      "w": 17.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Вода очищает",
+      "x": -1.0,
+      "y": 17.0,
+      "w": 17.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Рудный концентрат",
+      "x": -1.0,
+      "y": 23.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Единое предприятие",
+      "x": -1.0,
+      "y": 29.0,
+      "w": 16.5,
+      "h": 2.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:iron_ingot",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

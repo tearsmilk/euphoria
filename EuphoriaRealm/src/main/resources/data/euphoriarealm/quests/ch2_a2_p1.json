@@ -198,8 +198,8 @@
           "amount": 2
         }
       ],
-      "x": 15.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 6.0
     },
     {
       "id": "euphoria:ch2_a2_q17_language_stone_intel2",
@@ -229,8 +229,8 @@
           "amount": 2
         }
       ],
-      "x": 18.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 5.0
     },
     {
       "id": "euphoria:ch2_a2_q17_language_stone_gather1",
@@ -266,8 +266,8 @@
           "amount": 2
         }
       ],
-      "x": 15.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch2_a2_q17_language_stone_craft1",
@@ -303,16 +303,16 @@
           "amount": 2
         }
       ],
-      "x": 21.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 5.0
     },
     {
       "id": "euphoria:ch2_a2_q17_language_stone",
       "title": "Язык камня",
       "subtitle": "The Language of Stone",
       "icon": "minecraft:iron_axe",
-      "x": 24.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 5.0,
       "description": [
         "Ирина не возьмёт в поле человека, который не отличает один камень от другого. Изучите её коллекцию и признаки залежей, сделайте инструменты геолога и принесите шесть разных образцов.",
         "",
@@ -363,8 +363,8 @@
           "amount": 2
         }
       ],
-      "x": 27.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch2_a2_q18_on_trail_deposits_gather1",
@@ -392,8 +392,8 @@
           "amount": 1
         }
       ],
-      "x": 27.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 10.0
     },
     {
       "id": "euphoria:ch2_a2_q18_on_trail_deposits_craft1",
@@ -429,8 +429,8 @@
           "amount": 2
         }
       ],
-      "x": 30.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 11.0
     },
     {
       "id": "euphoria:ch2_a2_q18_on_trail_deposits_craft2",
@@ -465,16 +465,16 @@
           "amount": 2
         }
       ],
-      "x": 33.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 11.0
     },
     {
       "id": "euphoria:ch2_a2_q18_on_trail_deposits",
       "title": "По следам месторождений",
       "subtitle": "On the Trail of Deposits",
       "icon": "minecraft:filled_map",
-      "x": 36.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 11.0,
       "description": [
         "Савелий отметил на полевой карте три зоны, где когда-то видели признаки руды. Пройдите их, осмотрите обнажения, соберите образцы и заложите шурфы - из ваших записей Савелий составит первую геологическую карту округа.",
         "",
@@ -520,8 +520,8 @@
           "amount": 1
         }
       ],
-      "x": 39.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 16.0
     },
     {
       "id": "euphoria:ch2_a2_q19_proving_reserves_craft1",
@@ -556,8 +556,8 @@
           "amount": 2
         }
       ],
-      "x": 42.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 16.0
     },
     {
       "id": "euphoria:ch2_a2_q19_proving_reserves_craft2",
@@ -592,16 +592,16 @@
           "amount": 2
         }
       ],
-      "x": 45.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 16.0
     },
     {
       "id": "euphoria:ch2_a2_q19_proving_reserves",
       "title": "Подтверждение запасов",
       "subtitle": "Proving the Reserves",
       "icon": "minecraft:raw_iron",
-      "x": 48.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 16.0,
       "description": [
         "Крестик на карте - ещё не месторождение. Ирина научит делать ручной разведочный бур и пробирный стол: пробурите Ржавую гряду, изучите керн и оцените запасы и направление рудного тела.",
         "",
@@ -659,8 +659,8 @@
           "amount": 2
         }
       ],
-      "x": 51.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch2_a2_q20_first_mine_intel2",
@@ -685,8 +685,8 @@
           "amount": 1
         }
       ],
-      "x": 54.0,
-      "y": 1.0
+      "x": 3.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch2_a2_q20_first_mine_gather1",
@@ -730,8 +730,8 @@
           "amount": 2
         }
       ],
-      "x": 51.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 20.0
     },
     {
       "id": "euphoria:ch2_a2_q20_first_mine_gather2",
@@ -775,8 +775,8 @@
           "amount": 2
         }
       ],
-      "x": 54.0,
-      "y": -1.0
+      "x": 3.0,
+      "y": 20.0
     },
     {
       "id": "euphoria:ch2_a2_q20_first_mine_gather3",
@@ -812,8 +812,8 @@
           "amount": 2
         }
       ],
-      "x": 57.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 21.0
     },
     {
       "id": "euphoria:ch2_a2_q20_first_mine_craft1",
@@ -849,8 +849,8 @@
           "amount": 2
         }
       ],
-      "x": 60.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 21.0
     },
     {
       "id": "euphoria:ch2_a2_q20_first_mine_craft2",
@@ -885,16 +885,16 @@
           "amount": 2
         }
       ],
-      "x": 63.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 21.0
     },
     {
       "id": "euphoria:ch2_a2_q20_first_mine",
       "title": "Первая шахта",
       "subtitle": "The First Mine",
       "icon": "minecraft:oak_log",
-      "x": 66.0,
-      "y": 0.0,
+      "x": 15.0,
+      "y": 21.0,
       "shape": "circle",
       "size": 1.25,
       "description": [
@@ -947,8 +947,8 @@
           "amount": 2
         }
       ],
-      "x": 69.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 28.0
     },
     {
       "id": "euphoria:ch2_a2_q21_hard_labour_gather1",
@@ -992,8 +992,8 @@
           "amount": 2
         }
       ],
-      "x": 69.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 26.0
     },
     {
       "id": "euphoria:ch2_a2_q21_hard_labour_gather2",
@@ -1034,8 +1034,8 @@
           "amount": 2
         }
       ],
-      "x": 72.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 27.0
     },
     {
       "id": "euphoria:ch2_a2_q21_hard_labour_craft1",
@@ -1071,8 +1071,8 @@
           "amount": 2
         }
       ],
-      "x": 75.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 27.0
     },
     {
       "id": "euphoria:ch2_a2_q21_hard_labour_craft2",
@@ -1102,16 +1102,16 @@
           "amount": 2
         }
       ],
-      "x": 78.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 27.0
     },
     {
       "id": "euphoria:ch2_a2_q21_hard_labour",
       "title": "Тяжёлый труд",
       "subtitle": "Hard Labour",
       "icon": "minecraft:iron_pickaxe",
-      "x": 81.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 27.0,
       "description": [
         "Прохор согласился научить настоящей горной работе. Изготовьте горняцкий инструмент, дойдите до жилы, добудьте контрольную партию руды, отделите пустую породу и поднимите всё наверх, ведя учёт времени и инструмента.",
         "",
@@ -1170,8 +1170,8 @@
           "amount": 2
         }
       ],
-      "x": 84.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 34.0
     },
     {
       "id": "euphoria:ch2_a2_q22_birth_drill_gather1",
@@ -1215,8 +1215,8 @@
           "amount": 2
         }
       ],
-      "x": 84.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 32.0
     },
     {
       "id": "euphoria:ch2_a2_q22_birth_drill_gather2",
@@ -1257,8 +1257,8 @@
           "amount": 2
         }
       ],
-      "x": 87.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 33.0
     },
     {
       "id": "euphoria:ch2_a2_q22_birth_drill_craft1",
@@ -1294,8 +1294,8 @@
           "amount": 2
         }
       ],
-      "x": 90.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 33.0
     },
     {
       "id": "euphoria:ch2_a2_q22_birth_drill_craft2",
@@ -1330,8 +1330,8 @@
           "amount": 2
         }
       ],
-      "x": 93.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 33.0
     },
     {
       "id": "euphoria:ch2_a2_q22_birth_drill_craft3",
@@ -1366,16 +1366,16 @@
           "amount": 2
         }
       ],
-      "x": 96.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 33.0
     },
     {
       "id": "euphoria:ch2_a2_q22_birth_drill",
       "title": "Рождение бура",
       "subtitle": "Birth of the Drill",
       "icon": "minecraft:comparator",
-      "x": 99.0,
-      "y": 0.0,
+      "x": 15.0,
+      "y": 33.0,
       "description": [
         "Тихон Шестак давно мечтает о механическом буре, но ему нечем его крутить. Покажите ему свою механическую сеть, изготовьте все части бура и проведите пробное бурение.",
         "",
@@ -1431,8 +1431,8 @@
           "amount": 2
         }
       ],
-      "x": 102.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 40.0
     },
     {
       "id": "euphoria:ch2_a2_q23_machine_underground_gather1",
@@ -1470,8 +1470,8 @@
           "amount": 2
         }
       ],
-      "x": 102.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 38.0
     },
     {
       "id": "euphoria:ch2_a2_q23_machine_underground_gather2",
@@ -1496,8 +1496,8 @@
           "amount": 1
         }
       ],
-      "x": 105.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 39.0
     },
     {
       "id": "euphoria:ch2_a2_q23_machine_underground_craft1",
@@ -1533,8 +1533,8 @@
           "amount": 2
         }
       ],
-      "x": 108.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 39.0
     },
     {
       "id": "euphoria:ch2_a2_q23_machine_underground_craft2",
@@ -1559,16 +1559,16 @@
           "amount": 1
         }
       ],
-      "x": 111.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 39.0
     },
     {
       "id": "euphoria:ch2_a2_q23_machine_underground",
       "title": "Машина под землёй",
       "subtitle": "Machine Underground",
       "icon": "minecraft:piston",
-      "x": 114.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 39.0,
       "description": [
         "Бур работает, но его приходится носить на руках. Тихон предлагает буровую установку: буры на несущей раме, которую двигает механический поршень, и ящик для добытого.",
         "",
@@ -1616,8 +1616,8 @@
           "amount": 1
         }
       ],
-      "x": 117.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 46.0
     },
     {
       "id": "euphoria:ch2_a2_q24_between_depth_surface_gather1",
@@ -1661,8 +1661,8 @@
           "amount": 2
         }
       ],
-      "x": 117.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 44.0
     },
     {
       "id": "euphoria:ch2_a2_q24_between_depth_surface_gather2",
@@ -1690,8 +1690,8 @@
           "amount": 1
         }
       ],
-      "x": 120.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 45.0
     },
     {
       "id": "euphoria:ch2_a2_q24_between_depth_surface_craft1",
@@ -1727,8 +1727,8 @@
           "amount": 2
         }
       ],
-      "x": 123.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 45.0
     },
     {
       "id": "euphoria:ch2_a2_q24_between_depth_surface_craft2",
@@ -1763,8 +1763,8 @@
           "amount": 2
         }
       ],
-      "x": 126.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 45.0
     },
     {
       "id": "euphoria:ch2_a2_q24_between_depth_surface_craft3",
@@ -1794,16 +1794,16 @@
           "amount": 2
         }
       ],
-      "x": 129.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 45.0
     },
     {
       "id": "euphoria:ch2_a2_q24_between_depth_surface",
       "title": "Между глубиной и поверхностью",
       "subtitle": "Between Depth and Surface",
       "icon": "minecraft:chain",
-      "x": 132.0,
-      "y": 0.0,
+      "x": 15.0,
+      "y": 45.0,
       "description": [
         "Руда поднимается наверх по-прежнему руками. Григорий Ладыгин с канатного двора учит ставить подъёмник: барабан, канат, ролики, крюк и грузовую платформу - сначала сделать всё самому, потом поднять первую партию руды.",
         "",
@@ -1859,8 +1859,8 @@
           "amount": 2
         }
       ],
-      "x": 135.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 52.0
     },
     {
       "id": "euphoria:ch2_a2_q25_ore_road_gather1",
@@ -1904,8 +1904,8 @@
           "amount": 2
         }
       ],
-      "x": 135.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 50.0
     },
     {
       "id": "euphoria:ch2_a2_q25_ore_road_gather2",
@@ -1946,8 +1946,8 @@
           "amount": 2
         }
       ],
-      "x": 138.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 51.0
     },
     {
       "id": "euphoria:ch2_a2_q25_ore_road_craft1",
@@ -1983,16 +1983,16 @@
           "amount": 2
         }
       ],
-      "x": 141.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 51.0
     },
     {
       "id": "euphoria:ch2_a2_q25_ore_road",
       "title": "Дорога руды",
       "subtitle": "The Ore Road",
       "icon": "minecraft:minecart",
-      "x": 144.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 51.0,
       "description": [
         "Руда поднимается наверх, но у устья растёт куча. Григорий предлагает строить дорогу для руды из ремней, желобов и воронок, которые сами ведут сырьё от подъёмника до рудного двора.",
         "",
@@ -2020,5 +2020,113 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Богатства под ногами",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Язык камня",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 11.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "По следам месторождений",
+      "x": -1.0,
+      "y": 9.0,
+      "w": 11.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Подтверждение запасов",
+      "x": -1.0,
+      "y": 15.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Первая шахта",
+      "x": -1.0,
+      "y": 19.0,
+      "w": 17.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Тяжёлый труд",
+      "x": -1.0,
+      "y": 25.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Рождение бура",
+      "x": -1.0,
+      "y": 31.0,
+      "w": 17.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Машина под землёй",
+      "x": -1.0,
+      "y": 37.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Между глубиной и поверхностью",
+      "x": -1.0,
+      "y": 43.0,
+      "w": 17.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Дорога руды",
+      "x": -1.0,
+      "y": 49.0,
+      "w": 11.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:iron_ingot",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

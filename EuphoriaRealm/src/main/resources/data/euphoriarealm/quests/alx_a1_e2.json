@@ -52,7 +52,7 @@
       "title": "Место среди деревьев",
       "subtitle": "A Place Among the Trees",
       "icon": "minecraft:oak_sapling",
-      "x": 2.0,
+      "x": 2.5,
       "y": 0.0,
       "description": [
         "В глубине леса скрыта поляна, которую Алексия будто видела во сне.",
@@ -91,7 +91,7 @@
       "title": "Забытый мост",
       "subtitle": "The Forgotten Bridge",
       "icon": "minecraft:oak_fence",
-      "x": 4.0,
+      "x": 5.0,
       "y": 0.0,
       "description": [
         "Разрушенный мост через реку когда-то соединял дорогу с поселением. Его нужно обойти или восстановить проход.",
@@ -133,7 +133,7 @@
       "title": "Поселение у дороги",
       "subtitle": "The Roadside Settlement",
       "icon": "minecraft:bell",
-      "x": 6.0,
+      "x": 7.5,
       "y": 0.0,
       "description": [
         "За мостом стоит небольшое поселение. Его жители могли видеть путников вроде Алексии.",
@@ -172,7 +172,7 @@
       "title": "Человек, который видел",
       "subtitle": "The One Who Saw",
       "icon": "minecraft:spyglass",
-      "x": 8.0,
+      "x": 10.0,
       "y": 0.0,
       "description": [
         "Один старик утверждает, что видел, как давно по дороге шла девушка, похожая на Алексию.",
@@ -211,8 +211,8 @@
       "title": "Следы путешественников",
       "subtitle": "Travelers' Traces",
       "icon": "minecraft:leather_boots",
-      "x": 10.0,
-      "y": -0.875,
+      "x": 12.5,
+      "y": 0.0,
       "description": [
         "На окраине поселения сохранились следы старых стоянок. Среди них могут быть и следы Алексии.",
         "",
@@ -253,8 +253,8 @@
       "title": "Забытая мелодия",
       "subtitle": "The Forgotten Melody",
       "icon": "minecraft:music_disc_cat",
-      "x": 10.0,
-      "y": 0.875,
+      "x": 15.0,
+      "y": 0.0,
       "description": [
         "В поселении звучит мелодия, которую Алексия, оказывается, знает наизусть, не помня откуда.",
         "",
@@ -292,8 +292,8 @@
       "title": "Дом, которого нет",
       "subtitle": "The House That Isn't",
       "icon": "minecraft:bricks",
-      "x": 12.0,
-      "y": 0.0,
+      "x": 0.0,
+      "y": 4.0,
       "description": [
         "Алексия ведёт к месту, где, как ей кажется, стоял дом. Там лишь фундамент, но узнавание сильное.",
         "",
@@ -332,8 +332,8 @@
       "title": "Карта воспоминаний",
       "subtitle": "The Map of Memories",
       "icon": "minecraft:filled_map",
-      "x": 14.0,
-      "y": 0.0,
+      "x": 2.5,
+      "y": 4.0,
       "description": [
         "Игрок и Алексия сводят все зацепки на одну карту, чтобы понять общее направление.",
         "",
@@ -374,8 +374,8 @@
       "title": "Следующий ориентир",
       "subtitle": "The Next Landmark",
       "icon": "minecraft:lodestone",
-      "x": 16.0,
-      "y": 0.0,
+      "x": 5.0,
+      "y": 4.0,
       "shape": "circle",
       "size": 1.25,
       "description": [
@@ -410,5 +410,33 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Дорога без названия",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    },
+    {
+      "title": "Дом, которого нет",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:writable_book",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

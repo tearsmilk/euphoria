@@ -37,7 +37,7 @@
         }
       ],
       "x": 0.0,
-      "y": 1.0
+      "y": 2.0
     },
     {
       "id": "euphoria:ch1_p8_q71_last_expedition_gather1",
@@ -62,7 +62,7 @@
         }
       ],
       "x": 0.0,
-      "y": -1.0
+      "y": 0.0
     },
     {
       "id": "euphoria:ch1_p8_q71_last_expedition_craft1",
@@ -98,7 +98,7 @@
         }
       ],
       "x": 3.0,
-      "y": 0.0
+      "y": 1.0
     },
     {
       "id": "euphoria:ch1_p8_q71_last_expedition_craft2",
@@ -123,7 +123,7 @@
         }
       ],
       "x": 6.0,
-      "y": 0.0
+      "y": 1.0
     },
     {
       "id": "euphoria:ch1_p8_q71_last_expedition",
@@ -133,7 +133,7 @@
       "shape": "circle",
       "size": 1.25,
       "x": 9.0,
-      "y": 0.0,
+      "y": 1.0,
       "description": [
         "Через три дня после финала Акта VII в Яр один за другим приезжают четыре специалиста: Варден на телеге с наковальней, Селена верхом с сундуком табличек, Рейнар пешком с вороном на плече, Орион в повозке с треногой и ящиком линз.",
         "",
@@ -191,8 +191,8 @@
           "amount": 2
         }
       ],
-      "x": 12.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 6.0
     },
     {
       "id": "euphoria:ch1_p8_q72_tower_on_horizon_craft1",
@@ -226,8 +226,8 @@
           "amount": 2
         }
       ],
-      "x": 15.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 6.0
     },
     {
       "id": "euphoria:ch1_p8_q72_tower_on_horizon_craft2",
@@ -260,16 +260,16 @@
           "amount": 2
         }
       ],
-      "x": 18.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 6.0
     },
     {
       "id": "euphoria:ch1_p8_q72_tower_on_horizon",
       "title": "Башня на горизонте",
       "subtitle": "The Tower on the Horizon",
       "icon": "minecraft:spyglass",
-      "x": 21.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 6.0,
       "dependencies": [
         "euphoria:ch1_p8_q72_tower_on_horizon_craft2"
       ],
@@ -323,8 +323,8 @@
           "amount": 2
         }
       ],
-      "x": 24.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch1_p8_q73_closed_gates_gather1",
@@ -349,8 +349,8 @@
           "amount": 1
         }
       ],
-      "x": 24.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 10.0
     },
     {
       "id": "euphoria:ch1_p8_q73_closed_gates_craft1",
@@ -384,8 +384,8 @@
           "amount": 2
         }
       ],
-      "x": 27.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 11.0
     },
     {
       "id": "euphoria:ch1_p8_q73_closed_gates_craft2",
@@ -418,16 +418,16 @@
           "amount": 2
         }
       ],
-      "x": 30.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 11.0
     },
     {
       "id": "euphoria:ch1_p8_q73_closed_gates",
       "title": "Закрытые врата",
       "subtitle": "The Closed Gates",
       "icon": "minecraft:iron_door",
-      "x": 33.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 11.0,
       "dependencies": [
         "euphoria:ch1_p8_q73_closed_gates_craft2"
       ],
@@ -485,8 +485,8 @@
           "amount": 2
         }
       ],
-      "x": 36.0,
-      "y": -4.0
+      "x": 0.0,
+      "y": 16.0
     },
     {
       "id": "euphoria:ch1_p8_q74_seal_of_matter_intel2",
@@ -511,8 +511,8 @@
           "amount": 1
         }
       ],
-      "x": 39.0,
-      "y": -3.0
+      "x": 3.0,
+      "y": 16.0
     },
     {
       "id": "euphoria:ch1_p8_q74_seal_of_matter_craft1",
@@ -545,8 +545,8 @@
           "amount": 2
         }
       ],
-      "x": 42.0,
-      "y": -3.0
+      "x": 6.0,
+      "y": 16.0
     },
     {
       "id": "euphoria:ch1_p8_q74_seal_of_matter_craft2",
@@ -579,16 +579,16 @@
           "amount": 2
         }
       ],
-      "x": 45.0,
-      "y": -3.0
+      "x": 9.0,
+      "y": 16.0
     },
     {
       "id": "euphoria:ch1_p8_q74_seal_of_matter",
       "title": "Печать материи",
       "subtitle": "Seal of Matter",
       "icon": "minecraft:blast_furnace",
-      "x": 48.0,
-      "y": -3.0,
+      "x": 12.0,
+      "y": 16.0,
       "dependencies": [
         "euphoria:ch1_p8_q74_seal_of_matter_craft2"
       ],
@@ -641,8 +641,8 @@
           "amount": 2
         }
       ],
-      "x": 36.0,
-      "y": -2.0
+      "x": 0.0,
+      "y": 20.0
     },
     {
       "id": "euphoria:ch1_p8_q75_seal_of_energy_craft1",
@@ -676,8 +676,8 @@
           "amount": 2
         }
       ],
-      "x": 39.0,
-      "y": -1.0
+      "x": 3.0,
+      "y": 20.0
     },
     {
       "id": "euphoria:ch1_p8_q75_seal_of_energy_craft2",
@@ -705,16 +705,16 @@
           "amount": 2
         }
       ],
-      "x": 42.0,
-      "y": -1.0
+      "x": 6.0,
+      "y": 20.0
     },
     {
       "id": "euphoria:ch1_p8_q75_seal_of_energy",
       "title": "Печать энергии",
       "subtitle": "Seal of Energy",
       "icon": "minecraft:beacon",
-      "x": 45.0,
-      "y": -1.0,
+      "x": 9.0,
+      "y": 20.0,
       "dependencies": [
         "euphoria:ch1_p8_q75_seal_of_energy_craft2"
       ],
@@ -784,8 +784,8 @@
           "amount": 2
         }
       ],
-      "x": 36.0,
-      "y": 2.0
+      "x": 0.0,
+      "y": 26.0
     },
     {
       "id": "euphoria:ch1_p8_q76_seal_of_life_gather1",
@@ -810,8 +810,8 @@
           "amount": 1
         }
       ],
-      "x": 36.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 24.0
     },
     {
       "id": "euphoria:ch1_p8_q76_seal_of_life_craft1",
@@ -846,8 +846,8 @@
           "amount": 2
         }
       ],
-      "x": 39.0,
-      "y": 1.0
+      "x": 3.0,
+      "y": 25.0
     },
     {
       "id": "euphoria:ch1_p8_q76_seal_of_life_craft2",
@@ -875,16 +875,16 @@
           "amount": 2
         }
       ],
-      "x": 42.0,
-      "y": 1.0
+      "x": 6.0,
+      "y": 25.0
     },
     {
       "id": "euphoria:ch1_p8_q76_seal_of_life",
       "title": "Печать жизни",
       "subtitle": "Seal of Life",
       "icon": "minecraft:flowering_azalea",
-      "x": 45.0,
-      "y": 1.0,
+      "x": 9.0,
+      "y": 25.0,
       "dependencies": [
         "euphoria:ch1_p8_q76_seal_of_life_craft2"
       ],
@@ -942,8 +942,8 @@
           "amount": 2
         }
       ],
-      "x": 36.0,
-      "y": 4.0
+      "x": 0.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch1_p8_q77_seal_of_space_e2",
@@ -977,8 +977,8 @@
           "amount": 2
         }
       ],
-      "x": 39.0,
-      "y": 3.0
+      "x": 3.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch1_p8_q77_seal_of_space_e3",
@@ -1011,16 +1011,16 @@
           "amount": 2
         }
       ],
-      "x": 42.0,
-      "y": 3.0
+      "x": 6.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch1_p8_q77_seal_of_space",
       "title": "Печать пространства",
       "subtitle": "Seal of Space",
       "icon": "minecraft:spectral_arrow",
-      "x": 45.0,
-      "y": 3.0,
+      "x": 9.0,
+      "y": 30.0,
       "dependencies": [
         "euphoria:ch1_p8_q77_seal_of_space_e3"
       ],
@@ -1072,8 +1072,8 @@
           "amount": 1
         }
       ],
-      "x": 51.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 34.0
     },
     {
       "id": "euphoria:ch1_p8_q78_four_keys_craft1",
@@ -1105,8 +1105,8 @@
           "amount": 2
         }
       ],
-      "x": 54.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 34.0
     },
     {
       "id": "euphoria:ch1_p8_q78_four_keys_craft2",
@@ -1139,8 +1139,8 @@
           "amount": 2
         }
       ],
-      "x": 57.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 34.0
     },
     {
       "id": "euphoria:ch1_p8_q78_four_keys_craft3",
@@ -1164,16 +1164,16 @@
           "amount": 1
         }
       ],
-      "x": 60.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 34.0
     },
     {
       "id": "euphoria:ch1_p8_q78_four_keys",
       "title": "Четыре ключа",
       "subtitle": "The Four Keys",
       "icon": "minecraft:trial_key",
-      "x": 63.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 34.0,
       "dependencies": [
         "euphoria:ch1_p8_q78_four_keys_craft3"
       ],
@@ -1222,8 +1222,8 @@
           "amount": 1
         }
       ],
-      "x": 66.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 38.0
     },
     {
       "id": "euphoria:ch1_p8_q79_colossus_awakening_craft1",
@@ -1256,8 +1256,8 @@
           "amount": 2
         }
       ],
-      "x": 69.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 38.0
     },
     {
       "id": "euphoria:ch1_p8_q79_colossus_awakening_craft2",
@@ -1291,16 +1291,16 @@
           "amount": 2
         }
       ],
-      "x": 72.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 38.0
     },
     {
       "id": "euphoria:ch1_p8_q79_colossus_awakening",
       "title": "Пробуждение колосса",
       "subtitle": "The Colossus Awakens",
       "icon": "minecraft:heavy_core",
-      "x": 75.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 38.0,
       "dependencies": [
         "euphoria:ch1_p8_q79_colossus_awakening_craft2"
       ],
@@ -1357,8 +1357,8 @@
           "amount": 2
         }
       ],
-      "x": 78.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 42.0
     },
     {
       "id": "euphoria:ch1_p8_q80_seal_of_the_past_intel2",
@@ -1390,8 +1390,8 @@
           "amount": 2
         }
       ],
-      "x": 81.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 42.0
     },
     {
       "id": "euphoria:ch1_p8_q80_seal_of_the_past_craft1",
@@ -1424,8 +1424,8 @@
           "amount": 2
         }
       ],
-      "x": 84.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 42.0
     },
     {
       "id": "euphoria:ch1_p8_q80_seal_of_the_past_craft2",
@@ -1450,8 +1450,8 @@
           "amount": 1
         }
       ],
-      "x": 87.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 42.0
     },
     {
       "id": "euphoria:ch1_p8_q80_seal_of_the_past",
@@ -1460,8 +1460,8 @@
       "icon": "minecraft:heart_of_the_sea",
       "shape": "diamond",
       "size": 1.25,
-      "x": 90.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 42.0,
       "dependencies": [
         "euphoria:ch1_p8_q80_seal_of_the_past_craft2"
       ],
@@ -1494,8 +1494,8 @@
       "subtitle": "The Master's Mark",
       "icon": "minecraft:anvil",
       "shape": "square",
-      "x": 51.0,
-      "y": -1.0,
+      "x": 14.5,
+      "y": 42.0,
       "dependencies": [
         "euphoria:ch1_p8_q74_seal_of_matter"
       ],
@@ -1556,8 +1556,8 @@
       "subtitle": "Light Without a Source",
       "icon": "minecraft:glow_ink_sac",
       "shape": "square",
-      "x": 48.0,
-      "y": -1.0,
+      "x": 0.0,
+      "y": 46.0,
       "dependencies": [
         "euphoria:ch1_p8_q75_seal_of_energy"
       ],
@@ -1603,8 +1603,8 @@
       "subtitle": "Seeds in the Crack",
       "icon": "minecraft:torchflower_seeds",
       "shape": "square",
-      "x": 48.0,
-      "y": 1.0,
+      "x": 2.5,
+      "y": 46.0,
       "dependencies": [
         "euphoria:ch1_p8_q76_seal_of_life"
       ],
@@ -1661,8 +1661,8 @@
       "subtitle": "Einar's Catalog",
       "icon": "minecraft:book",
       "shape": "square",
-      "x": 48.0,
-      "y": 3.0,
+      "x": 5.0,
+      "y": 46.0,
       "dependencies": [
         "euphoria:ch1_p8_q77_seal_of_space"
       ],
@@ -1712,8 +1712,8 @@
       "subtitle": "The Fifth Seal",
       "icon": "minecraft:ender_eye",
       "shape": "square",
-      "x": 93.0,
-      "y": 0.0,
+      "x": 7.5,
+      "y": 46.0,
       "dependencies": [
         "euphoria:ch1_p8_q80_seal_of_the_past"
       ],
@@ -1761,5 +1761,123 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Последняя экспедиция",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 11.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Башня на горизонте",
+      "x": -1.0,
+      "y": 5.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Закрытые врата",
+      "x": -1.0,
+      "y": 9.0,
+      "w": 11.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Печать материи",
+      "x": -1.0,
+      "y": 15.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Печать энергии",
+      "x": -1.0,
+      "y": 19.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Печать жизни",
+      "x": -1.0,
+      "y": 23.0,
+      "w": 11.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Печать пространства",
+      "x": -1.0,
+      "y": 29.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Четыре ключа",
+      "x": -1.0,
+      "y": 33.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Пробуждение колосса",
+      "x": -1.0,
+      "y": 37.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Печать прошлого",
+      "x": -1.0,
+      "y": 41.0,
+      "w": 16.5,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Свет без источника",
+      "x": -1.0,
+      "y": 45.0,
+      "w": 9.5,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:campfire",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

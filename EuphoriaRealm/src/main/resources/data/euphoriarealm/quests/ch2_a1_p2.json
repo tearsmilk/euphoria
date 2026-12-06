@@ -39,7 +39,7 @@
         }
       ],
       "x": 0.0,
-      "y": 1.0
+      "y": 2.0
     },
     {
       "id": "euphoria:ch2_a1_q09_gear_train_gather1",
@@ -81,7 +81,7 @@
         }
       ],
       "x": 0.0,
-      "y": -1.0
+      "y": 0.0
     },
     {
       "id": "euphoria:ch2_a1_q09_gear_train_gather2",
@@ -107,7 +107,7 @@
         }
       ],
       "x": 3.0,
-      "y": 0.0
+      "y": 1.0
     },
     {
       "id": "euphoria:ch2_a1_q09_gear_train_craft1",
@@ -144,7 +144,7 @@
         }
       ],
       "x": 6.0,
-      "y": 0.0
+      "y": 1.0
     },
     {
       "id": "euphoria:ch2_a1_q09_gear_train_craft2",
@@ -170,7 +170,7 @@
         }
       ],
       "x": 9.0,
-      "y": 0.0
+      "y": 1.0
     },
     {
       "id": "euphoria:ch2_a1_q09_gear_train",
@@ -178,7 +178,7 @@
       "subtitle": "Gear Train",
       "icon": "minecraft:iron_ingot",
       "x": 12.0,
-      "y": 0.0,
+      "y": 1.0,
       "description": [
         "Тимофей каждую осень режет деревянные шестерни для ворота, потому что дуб не держит зуб. Он покажет клееную заготовку с металлической ступицей на валу, а Лука объяснит, что две шестерни — это уже передача.",
         "",
@@ -226,8 +226,8 @@
           "amount": 1
         }
       ],
-      "x": 15.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch2_a1_q10_machine_casing_gather1",
@@ -271,8 +271,8 @@
           "amount": 2
         }
       ],
-      "x": 15.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 6.0
     },
     {
       "id": "euphoria:ch2_a1_q10_machine_casing_gather2",
@@ -300,8 +300,8 @@
           "amount": 1
         }
       ],
-      "x": 18.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 7.0
     },
     {
       "id": "euphoria:ch2_a1_q10_machine_casing_craft1",
@@ -337,16 +337,16 @@
           "amount": 2
         }
       ],
-      "x": 21.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 7.0
     },
     {
       "id": "euphoria:ch2_a1_q10_machine_casing",
       "title": "Корпус механизма",
       "subtitle": "Machine Casing",
       "icon": "minecraft:iron_block",
-      "x": 24.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 7.0,
       "description": [
         "Открытая шестерня опасна и быстро изнашивается. Лука сводит короб для шестерён в чертёж, а Варден требует усилить углы сплавом на заклёпках, чтобы корпус не развалился от вибрации.",
         "",
@@ -404,8 +404,8 @@
           "amount": 2
         }
       ],
-      "x": 27.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 14.0
     },
     {
       "id": "euphoria:ch2_a1_q11_first_rotation_gather1",
@@ -440,8 +440,8 @@
           "amount": 2
         }
       ],
-      "x": 27.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch2_a1_q11_first_rotation_craft1",
@@ -477,8 +477,8 @@
           "amount": 2
         }
       ],
-      "x": 30.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 13.0
     },
     {
       "id": "euphoria:ch2_a1_q11_first_rotation_craft2",
@@ -513,8 +513,8 @@
           "amount": 2
         }
       ],
-      "x": 33.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 13.0
     },
     {
       "id": "euphoria:ch2_a1_q11_first_rotation_craft3",
@@ -549,8 +549,8 @@
           "amount": 2
         }
       ],
-      "x": 36.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 13.0
     },
     {
       "id": "euphoria:ch2_a1_q11_first_rotation_craft4",
@@ -575,16 +575,16 @@
           "amount": 1
         }
       ],
-      "x": 39.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 13.0
     },
     {
       "id": "euphoria:ch2_a1_q11_first_rotation",
       "title": "Первое вращение",
       "subtitle": "First Rotation",
       "icon": "minecraft:lever",
-      "x": 42.0,
-      "y": 0.0,
+      "x": 15.0,
+      "y": 13.0,
       "description": [
         "Корпуса, шестерни и валы готовы — не хватает того, кто будет крутить. Лука даёт компас и свой колодочный тормоз, чтобы игрок собрал ручной привод и увидел скорость и запас нагрузки сети.",
         "",
@@ -652,8 +652,8 @@
           "amount": 2
         }
       ],
-      "x": 45.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 20.0
     },
     {
       "id": "euphoria:ch2_a1_q12_power_water_intel2",
@@ -678,8 +678,8 @@
           "amount": 1
         }
       ],
-      "x": 48.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 19.0
     },
     {
       "id": "euphoria:ch2_a1_q12_power_water_gather1",
@@ -717,8 +717,8 @@
           "amount": 2
         }
       ],
-      "x": 45.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 18.0
     },
     {
       "id": "euphoria:ch2_a1_q12_power_water_craft1",
@@ -754,8 +754,8 @@
           "amount": 2
         }
       ],
-      "x": 51.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 19.0
     },
     {
       "id": "euphoria:ch2_a1_q12_power_water_craft2",
@@ -790,16 +790,16 @@
           "amount": 2
         }
       ],
-      "x": 54.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 19.0
     },
     {
       "id": "euphoria:ch2_a1_q12_power_water",
       "title": "Сила воды",
       "subtitle": "The Power of Water",
       "icon": "minecraft:water_bucket",
-      "x": 57.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 19.0,
       "description": [
         "Рука устаёт, вода — нет. Старый мастер Еремей согласен показать своё водяное колесо и отдать чертёж, если игрок сам поймёт, почему оно крутится — текущая вода бьёт в лопасти с одной стороны.",
         "",
@@ -852,8 +852,8 @@
           "amount": 2
         }
       ],
-      "x": 60.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 26.0
     },
     {
       "id": "euphoria:ch2_a1_q13_transmission_gather1",
@@ -894,8 +894,8 @@
           "amount": 2
         }
       ],
-      "x": 60.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 24.0
     },
     {
       "id": "euphoria:ch2_a1_q13_transmission_gather2",
@@ -923,8 +923,8 @@
           "amount": 1
         }
       ],
-      "x": 63.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 25.0
     },
     {
       "id": "euphoria:ch2_a1_q13_transmission_craft1",
@@ -960,8 +960,8 @@
           "amount": 2
         }
       ],
-      "x": 66.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 25.0
     },
     {
       "id": "euphoria:ch2_a1_q13_transmission_craft2",
@@ -996,16 +996,16 @@
           "amount": 2
         }
       ],
-      "x": 69.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 25.0
     },
     {
       "id": "euphoria:ch2_a1_q13_transmission",
       "title": "Передача движения",
       "subtitle": "Transmission",
       "icon": "minecraft:lead",
-      "x": 72.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 25.0,
       "description": [
         "Колесо крутится у воды, а работать нужно у верстаков. Кожевница Нина даёт приводной ремень, а Лука — редуктор, чтобы протянуть силу через всю мастерскую и повернуть её за угол.",
         "",
@@ -1073,8 +1073,8 @@
           "amount": 2
         }
       ],
-      "x": 75.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 32.0
     },
     {
       "id": "euphoria:ch2_a1_q14_first_machine_gather1",
@@ -1115,8 +1115,8 @@
           "amount": 2
         }
       ],
-      "x": 75.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch2_a1_q14_first_machine_gather2",
@@ -1151,8 +1151,8 @@
           "amount": 2
         }
       ],
-      "x": 78.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 31.0
     },
     {
       "id": "euphoria:ch2_a1_q14_first_machine_gather3",
@@ -1182,8 +1182,8 @@
           "amount": 2
         }
       ],
-      "x": 81.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 31.0
     },
     {
       "id": "euphoria:ch2_a1_q14_first_machine_craft1",
@@ -1219,8 +1219,8 @@
           "amount": 2
         }
       ],
-      "x": 84.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 31.0
     },
     {
       "id": "euphoria:ch2_a1_q14_first_machine_craft2",
@@ -1250,16 +1250,16 @@
           "amount": 2
         }
       ],
-      "x": 87.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 31.0
     },
     {
       "id": "euphoria:ch2_a1_q14_first_machine",
       "title": "Первый станок",
       "subtitle": "The First Machine",
       "icon": "minecraft:piston",
-      "x": 90.0,
-      "y": 0.0,
+      "x": 15.0,
+      "y": 31.0,
       "description": [
         "Ремень держит, коробка поворачивает, колесо крутит — но силу пока нечем тратить с пользой. Варден отдаёт пять листов механического пресса, который бьёт сверху вниз вместо руки кузнеца.",
         "",
@@ -1312,8 +1312,8 @@
           "amount": 2
         }
       ],
-      "x": 93.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 36.0
     },
     {
       "id": "euphoria:ch2_a1_q15_birth_industry_craft1",
@@ -1348,8 +1348,8 @@
           "amount": 2
         }
       ],
-      "x": 96.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 36.0
     },
     {
       "id": "euphoria:ch2_a1_q15_birth_industry_craft2",
@@ -1374,16 +1374,16 @@
           "amount": 1
         }
       ],
-      "x": 99.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 36.0
     },
     {
       "id": "euphoria:ch2_a1_q15_birth_industry",
       "title": "Рождение промышленности",
       "subtitle": "The Birth of Industry",
       "icon": "minecraft:blast_furnace",
-      "x": 102.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 36.0,
       "shape": "circle",
       "size": 1.25,
       "description": [
@@ -1425,5 +1425,83 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Зубчатая передача",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Корпус механизма",
+      "x": -1.0,
+      "y": 5.0,
+      "w": 11.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Первое вращение",
+      "x": -1.0,
+      "y": 11.0,
+      "w": 17.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Сила воды",
+      "x": -1.0,
+      "y": 17.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Передача движения",
+      "x": -1.0,
+      "y": 23.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Первый станок",
+      "x": -1.0,
+      "y": 29.0,
+      "w": 17.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Рождение промышленности",
+      "x": -1.0,
+      "y": 35.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:iron_ingot",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

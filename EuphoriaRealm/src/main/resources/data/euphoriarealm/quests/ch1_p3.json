@@ -12,8 +12,8 @@
       "icon": "minecraft:map",
       "shape": "circle",
       "size": 1.25,
-      "x": 0,
-      "y": 0,
+      "x": 0.0,
+      "y": 0.0,
       "dependencies": [
         "euphoria:ch1_p2_q20_road_unknown"
       ],
@@ -70,8 +70,8 @@
       "icon": "minecraft:iron_door",
       "shape": "square",
       "size": 1.0,
-      "x": 2,
-      "y": 0,
+      "x": 2.5,
+      "y": 0.0,
       "dependencies": [
         "euphoria:ch1_p3_q21_old_map"
       ],
@@ -128,8 +128,8 @@
       "icon": "minecraft:chiseled_stone_bricks",
       "shape": "square",
       "size": 1.0,
-      "x": 4,
-      "y": 0,
+      "x": 5.0,
+      "y": 0.0,
       "dependencies": [
         "euphoria:ch1_p3_q22_sealed_gate"
       ],
@@ -181,8 +181,8 @@
       "icon": "minecraft:piston",
       "shape": "square",
       "size": 1.0,
-      "x": 6,
-      "y": 0,
+      "x": 7.5,
+      "y": 0.0,
       "dependencies": [
         "euphoria:ch1_p3_q23_architecture"
       ],
@@ -239,8 +239,8 @@
       "icon": "minecraft:iron_golem_spawn_egg",
       "shape": "square",
       "size": 1.0,
-      "x": 8,
-      "y": 0,
+      "x": 10.0,
+      "y": 0.0,
       "dependencies": [
         "euphoria:ch1_p3_q24_mechanisms"
       ],
@@ -294,8 +294,8 @@
       "icon": "minecraft:barrel",
       "shape": "square",
       "size": 1.0,
-      "x": 10,
-      "y": 0,
+      "x": 12.5,
+      "y": 0.0,
       "dependencies": [
         "euphoria:ch1_p3_q25_sentinel"
       ],
@@ -352,8 +352,8 @@
       "icon": "minecraft:chiseled_sandstone",
       "shape": "square",
       "size": 1.0,
-      "x": 12,
-      "y": 0,
+      "x": 15.0,
+      "y": 0.0,
       "dependencies": [
         "euphoria:ch1_p3_q26_remnants"
       ],
@@ -405,8 +405,8 @@
       "icon": "minecraft:stone_button",
       "shape": "square",
       "size": 1.0,
-      "x": 14,
-      "y": 0,
+      "x": 0.0,
+      "y": 4.0,
       "dependencies": [
         "euphoria:ch1_p3_q27_glyphs"
       ],
@@ -458,8 +458,8 @@
       "icon": "minecraft:jukebox",
       "shape": "square",
       "size": 1.0,
-      "x": 16,
-      "y": 0,
+      "x": 2.5,
+      "y": 4.0,
       "dependencies": [
         "euphoria:ch1_p3_q28_hidden_room"
       ],
@@ -511,8 +511,8 @@
       "icon": "minecraft:writable_book",
       "shape": "diamond",
       "size": 1.25,
-      "x": 18,
-      "y": 0,
+      "x": 5.0,
+      "y": 4.0,
       "dependencies": [
         "euphoria:ch1_p3_q29_last_record"
       ],
@@ -564,8 +564,8 @@
       "icon": "minecraft:minecart",
       "shape": "square",
       "size": 1.0,
-      "x": 0,
-      "y": 2,
+      "x": 7.5,
+      "y": 4.0,
       "dependencies": [
         "euphoria:ch1_p3_q21_old_map"
       ],
@@ -617,8 +617,8 @@
       "icon": "minecraft:magma_block",
       "shape": "square",
       "size": 1.0,
-      "x": 4,
-      "y": 2,
+      "x": 10.0,
+      "y": 4.0,
       "dependencies": [
         "euphoria:ch1_p3_q23_architecture"
       ],
@@ -665,8 +665,8 @@
       "icon": "minecraft:cartography_table",
       "shape": "square",
       "size": 1.0,
-      "x": 2,
-      "y": 2,
+      "x": 12.5,
+      "y": 4.0,
       "dependencies": [
         "euphoria:ch1_p3_q22_sealed_gate"
       ],
@@ -718,8 +718,8 @@
       "icon": "minecraft:arrow",
       "shape": "square",
       "size": 1.0,
-      "x": 2,
-      "y": 3,
+      "x": 15.0,
+      "y": 4.0,
       "dependencies": [
         "euphoria:ch1_p3_q22_sealed_gate"
       ],
@@ -759,5 +759,33 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "По старой карте",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Скрытая комната",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:campfire",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

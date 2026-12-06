@@ -230,6 +230,15 @@ public final class QuestLoader {
         if (chapter.group == null) chapter.group = "";
         if (chapter.title == null) chapter.title = chapter.id;
         if (chapter.icon == null) chapter.icon = "minecraft:book";
+        if (chapter.regions == null) chapter.regions = new ArrayList<>();
+        chapter.regions.removeIf(r -> r == null);
+        for (QuestBook.Region region : chapter.regions) {
+            if (region.title == null) region.title = "";
+            if (region.fill == null) region.fill = "";
+            if (region.borderItem == null) region.borderItem = "";
+            if (region.bgItem == null) region.bgItem = "";
+            if (region.bgTexture == null) region.bgTexture = "";
+        }
         for (QuestBook.Quest quest : chapter.quests) {
             if (quest.title == null) quest.title = "";
             if (quest.subtitle == null) quest.subtitle = "";

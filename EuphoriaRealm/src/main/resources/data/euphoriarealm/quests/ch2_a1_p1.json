@@ -151,8 +151,8 @@
           "amount": 2
         }
       ],
-      "x": 9.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 6.0
     },
     {
       "id": "euphoria:ch2_a1_q02_carpenter_s_craft_intel2",
@@ -182,8 +182,8 @@
           "amount": 2
         }
       ],
-      "x": 12.0,
-      "y": -1.0
+      "x": 3.0,
+      "y": 6.0
     },
     {
       "id": "euphoria:ch2_a1_q02_carpenter_s_craft_gather1",
@@ -227,8 +227,8 @@
           "amount": 2
         }
       ],
-      "x": 9.0,
-      "y": -3.0
+      "x": 0.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch2_a1_q02_carpenter_s_craft_gather2",
@@ -256,8 +256,8 @@
           "amount": 1
         }
       ],
-      "x": 12.0,
-      "y": -3.0
+      "x": 3.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch2_a1_q02_carpenter_s_craft_craft1",
@@ -293,8 +293,8 @@
           "amount": 2
         }
       ],
-      "x": 15.0,
-      "y": -1.0
+      "x": 6.0,
+      "y": 5.0
     },
     {
       "id": "euphoria:ch2_a1_q02_carpenter_s_craft_craft2",
@@ -329,16 +329,16 @@
           "amount": 2
         }
       ],
-      "x": 18.0,
-      "y": -1.0
+      "x": 9.0,
+      "y": 5.0
     },
     {
       "id": "euphoria:ch2_a1_q02_carpenter_s_craft",
       "title": "Искусство плотника",
       "subtitle": "The Carpenter's Craft",
       "icon": "minecraft:oak_planks",
-      "x": 21.0,
-      "y": -1.0,
+      "x": 12.0,
+      "y": 5.0,
       "description": [
         "Любой механизм начинается с правильного дерева. Плотник Тимофей научит распиливать бревно на брус и ровную доску и сделать пилу, которая режет, а не рвёт.",
         "",
@@ -396,8 +396,8 @@
           "amount": 2
         }
       ],
-      "x": 9.0,
-      "y": 3.0
+      "x": 0.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch2_a1_q03_stone_tool_intel2",
@@ -427,8 +427,8 @@
           "amount": 2
         }
       ],
-      "x": 12.0,
-      "y": 3.0
+      "x": 3.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch2_a1_q03_stone_tool_gather1",
@@ -472,8 +472,8 @@
           "amount": 2
         }
       ],
-      "x": 9.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 10.0
     },
     {
       "id": "euphoria:ch2_a1_q03_stone_tool_gather2",
@@ -509,8 +509,8 @@
           "amount": 2
         }
       ],
-      "x": 12.0,
-      "y": 1.0
+      "x": 3.0,
+      "y": 10.0
     },
     {
       "id": "euphoria:ch2_a1_q03_stone_tool_craft1",
@@ -546,8 +546,8 @@
           "amount": 2
         }
       ],
-      "x": 15.0,
-      "y": 1.0
+      "x": 6.0,
+      "y": 11.0
     },
     {
       "id": "euphoria:ch2_a1_q03_stone_tool_craft2",
@@ -577,16 +577,16 @@
           "amount": 2
         }
       ],
-      "x": 18.0,
-      "y": 1.0
+      "x": 9.0,
+      "y": 11.0
     },
     {
       "id": "euphoria:ch2_a1_q03_stone_tool",
       "title": "Камень и инструмент",
       "subtitle": "Stone and Tool",
       "icon": "minecraft:chiseled_stone_bricks",
-      "x": 21.0,
-      "y": 1.0,
+      "x": 12.0,
+      "y": 11.0,
       "description": [
         "Горн, наковальню и будущий станок ставят на камень. Каменщица Агния научит отличать гранит от андезита, слышать трещину в камне и тесать из него то, что держит вес.",
         "",
@@ -635,8 +635,8 @@
           "amount": 1
         }
       ],
-      "x": 24.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 18.0
     },
     {
       "id": "euphoria:ch2_a1_q04_first_workshop_gather1",
@@ -665,8 +665,8 @@
           "amount": 1
         }
       ],
-      "x": 24.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 16.0
     },
     {
       "id": "euphoria:ch2_a1_q04_first_workshop_craft1",
@@ -702,8 +702,8 @@
           "amount": 2
         }
       ],
-      "x": 27.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 17.0
     },
     {
       "id": "euphoria:ch2_a1_q04_first_workshop_craft2",
@@ -738,8 +738,8 @@
           "amount": 2
         }
       ],
-      "x": 30.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 17.0
     },
     {
       "id": "euphoria:ch2_a1_q04_first_workshop_craft3",
@@ -774,16 +774,16 @@
           "amount": 2
         }
       ],
-      "x": 33.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 17.0
     },
     {
       "id": "euphoria:ch2_a1_q04_first_workshop",
       "title": "Первая мастерская",
       "subtitle": "The First Workshop",
       "icon": "minecraft:crafting_table",
-      "x": 36.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 17.0,
       "shape": "circle",
       "size": 1.25,
       "description": [
@@ -843,8 +843,8 @@
           "amount": 2
         }
       ],
-      "x": 39.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 24.0
     },
     {
       "id": "euphoria:ch2_a1_q05_meeting_smith_gather1",
@@ -882,8 +882,8 @@
           "amount": 2
         }
       ],
-      "x": 39.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch2_a1_q05_meeting_smith_craft1",
@@ -919,8 +919,8 @@
           "amount": 2
         }
       ],
-      "x": 42.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 23.0
     },
     {
       "id": "euphoria:ch2_a1_q05_meeting_smith_craft2",
@@ -955,8 +955,8 @@
           "amount": 2
         }
       ],
-      "x": 45.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 23.0
     },
     {
       "id": "euphoria:ch2_a1_q05_meeting_smith_craft3",
@@ -986,16 +986,16 @@
           "amount": 2
         }
       ],
-      "x": 48.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 23.0
     },
     {
       "id": "euphoria:ch2_a1_q05_meeting_smith",
       "title": "Знакомство с кузнецом",
       "subtitle": "Meeting the Smith",
       "icon": "minecraft:furnace",
-      "x": 51.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 23.0,
       "description": [
         "Остап согласился показать, как работает кузня, не больше. Свой горн, своя наковальня и своё железо — забота игрока.",
         "",
@@ -1043,8 +1043,8 @@
           "amount": 1
         }
       ],
-      "x": 54.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch2_a1_q06_small_parts_gather1",
@@ -1085,8 +1085,8 @@
           "amount": 2
         }
       ],
-      "x": 54.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 28.0
     },
     {
       "id": "euphoria:ch2_a1_q06_small_parts_gather2",
@@ -1130,8 +1130,8 @@
           "amount": 2
         }
       ],
-      "x": 57.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 29.0
     },
     {
       "id": "euphoria:ch2_a1_q06_small_parts_gather3",
@@ -1164,8 +1164,8 @@
           "amount": 2
         }
       ],
-      "x": 60.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 29.0
     },
     {
       "id": "euphoria:ch2_a1_q06_small_parts_craft1",
@@ -1196,16 +1196,16 @@
           "amount": 2
         }
       ],
-      "x": 63.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 29.0
     },
     {
       "id": "euphoria:ch2_a1_q06_small_parts",
       "title": "Маленькие детали",
       "subtitle": "Small Parts",
       "icon": "minecraft:tripwire_hook",
-      "x": 66.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 29.0,
       "description": [
         "Любая машина держится на мелочи: колесо мельницы сползло с вала из-за сгнивших скоб. Остап покажет, как из одной полосы получить десяток одинаковых деталей.",
         "",
@@ -1263,8 +1263,8 @@
           "amount": 2
         }
       ],
-      "x": 69.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 36.0
     },
     {
       "id": "euphoria:ch2_a1_q07_andesite_alloy_intel2",
@@ -1294,8 +1294,8 @@
           "amount": 2
         }
       ],
-      "x": 72.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 35.0
     },
     {
       "id": "euphoria:ch2_a1_q07_andesite_alloy_gather1",
@@ -1320,8 +1320,8 @@
           "amount": 1
         }
       ],
-      "x": 69.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 34.0
     },
     {
       "id": "euphoria:ch2_a1_q07_andesite_alloy_craft1",
@@ -1357,8 +1357,8 @@
           "amount": 2
         }
       ],
-      "x": 75.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 35.0
     },
     {
       "id": "euphoria:ch2_a1_q07_andesite_alloy_craft2",
@@ -1388,16 +1388,16 @@
           "amount": 2
         }
       ],
-      "x": 78.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 35.0
     },
     {
       "id": "euphoria:ch2_a1_q07_andesite_alloy",
       "title": "Андезитовый сплав",
       "subtitle": "Andesite Alloy",
       "icon": "minecraft:andesite",
-      "x": 81.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 35.0,
       "description": [
         "Железа на все шестерни не хватит. Варден знает рецепт андезитового сплава — тёртый андезит, связанный глиной и железом, обожжённый и прокованный, — а Остап покажет огонь.",
         "",
@@ -1450,8 +1450,8 @@
           "amount": 2
         }
       ],
-      "x": 84.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 42.0
     },
     {
       "id": "euphoria:ch2_a1_q08_axis_rotation_gather1",
@@ -1495,8 +1495,8 @@
           "amount": 2
         }
       ],
-      "x": 84.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 40.0
     },
     {
       "id": "euphoria:ch2_a1_q08_axis_rotation_gather2",
@@ -1524,8 +1524,8 @@
           "amount": 1
         }
       ],
-      "x": 87.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 41.0
     },
     {
       "id": "euphoria:ch2_a1_q08_axis_rotation_craft1",
@@ -1561,8 +1561,8 @@
           "amount": 2
         }
       ],
-      "x": 90.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 41.0
     },
     {
       "id": "euphoria:ch2_a1_q08_axis_rotation_craft2",
@@ -1592,16 +1592,16 @@
           "amount": 2
         }
       ],
-      "x": 93.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 41.0
     },
     {
       "id": "euphoria:ch2_a1_q08_axis_rotation",
       "title": "Ось вращения",
       "subtitle": "Axis of Rotation",
       "icon": "minecraft:iron_ingot",
-      "x": 96.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 41.0,
       "description": [
         "Лука год назад нарисовал металлический вал из двух половин на муфте, но металла не было. Теперь есть андезитовый сплав, и пора выковать запас валов для ворота, мельницы и будущих приводов.",
         "",
@@ -1626,5 +1626,93 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Новое начало",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 8.0,
+      "h": 2.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Искусство плотника",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Камень и инструмент",
+      "x": -1.0,
+      "y": 9.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Первая мастерская",
+      "x": -1.0,
+      "y": 15.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Знакомство с кузнецом",
+      "x": -1.0,
+      "y": 21.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Маленькие детали",
+      "x": -1.0,
+      "y": 27.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Андезитовый сплав",
+      "x": -1.0,
+      "y": 33.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Ось вращения",
+      "x": -1.0,
+      "y": 39.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:iron_ingot",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

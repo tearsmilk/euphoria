@@ -52,7 +52,7 @@
       "title": "Следы исчезновения",
       "subtitle": "Traces of Vanishing",
       "icon": "minecraft:soul_torch",
-      "x": 2.0,
+      "x": 2.5,
       "y": 0.0,
       "description": [
         "Появляются первые следы того, как Алексия исчезла из прежней жизни. Они ведут прочь от обжитых мест.",
@@ -91,7 +91,7 @@
       "title": "Забытая экспедиция",
       "subtitle": "The Forgotten Expedition",
       "icon": "minecraft:leather_chestplate",
-      "x": 4.0,
+      "x": 5.0,
       "y": 0.0,
       "description": [
         "Выясняется, что когда-то была экспедиция, связанная с семьёй Алексии. О ней почти не осталось памяти.",
@@ -130,7 +130,7 @@
       "title": "Место последней остановки",
       "subtitle": "The Last Camp",
       "icon": "minecraft:campfire",
-      "x": 6.0,
+      "x": 7.5,
       "y": 0.0,
       "description": [
         "Следы приводят к месту последней стоянки экспедиции. Отсюда никто, похоже, не вернулся прежним путём.",
@@ -169,7 +169,7 @@
       "title": "Под землёй",
       "subtitle": "Underground",
       "icon": "minecraft:deepslate",
-      "x": 8.0,
+      "x": 10.0,
       "y": 0.0,
       "description": [
         "От стоянки вниз уходит старый подземный ход. Там и обрывается след экспедиции.",
@@ -208,7 +208,7 @@
       "title": "Закрытые помещения",
       "subtitle": "Sealed Chambers",
       "icon": "minecraft:chain",
-      "x": 10.0,
+      "x": 12.5,
       "y": 0.0,
       "description": [
         "Внизу - запертые помещения. Чтобы продвинуться, нужно найти способ их открыть.",
@@ -250,7 +250,7 @@
       "title": "Нарушенная тишина",
       "subtitle": "Broken Silence",
       "icon": "minecraft:sculk_sensor",
-      "x": 12.0,
+      "x": 15.0,
       "y": 0.0,
       "description": [
         "В тишине подземелья что-то отзывается на присутствие Алексии. Это не опасность, но и не случайность.",
@@ -289,8 +289,8 @@
       "title": "То, чего она боится",
       "subtitle": "What She Fears",
       "icon": "minecraft:soul_lantern",
-      "x": 14.0,
-      "y": 0.0,
+      "x": 0.0,
+      "y": 4.0,
       "description": [
         "Алексия признаётся, что боится узнать правду о том, что случилось. Игрок решает, поддержать её или дать время.",
         "",
@@ -328,8 +328,8 @@
       "title": "Уцелевшие свидетельства",
       "subtitle": "Surviving Evidence",
       "icon": "minecraft:tripwire_hook",
-      "x": 16.0,
-      "y": 0.0,
+      "x": 2.5,
+      "y": 4.0,
       "description": [
         "В открытых помещениях находятся уцелевшие свидетельства: записи, вещи, следы работы.",
         "",
@@ -370,8 +370,8 @@
       "title": "Не всё потеряно",
       "subtitle": "Not All Is Lost",
       "icon": "minecraft:glow_berries",
-      "x": 18.0,
-      "y": 0.0,
+      "x": 5.0,
+      "y": 4.0,
       "shape": "circle",
       "size": 1.25,
       "description": [
@@ -406,5 +406,33 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Вопрос без ответа",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    },
+    {
+      "title": "То, чего она боится",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:writable_book",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

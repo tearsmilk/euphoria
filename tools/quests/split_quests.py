@@ -207,50 +207,128 @@ def split_quest(q):
     return produced
 
 
-# --- раскладка слоями --------------------------------------------------------
+# --- раскладка: модули-«пачки» по рядам --------------------------------------
 
-def layout(quests):
-    ids = {q["id"] for q in quests}
-    deps = {q["id"]: [d for d in q.get("dependencies", []) if d in ids] for q in quests}
+GAP_X = 2.5     # зазор между модулями в ряду (клетки)
+GAP_Y = 4.0     # зазор между рядами-пачками
+BUDGET = 16.0   # ширина ряда, после которой перенос
+PAD = 1.0       # отступ зоны вокруг пачки
 
-    # глубина = самый длинный путь от корня (внутри главы)
+
+def layout_module(mod):
+    """Локальная раскладка одного модуля (этапы одного исходного квеста).
+    Проставляет _lx/_ly (нормализованы к 0,0), возвращает (ширина, высота)."""
+    ids = {q["id"] for q in mod}
+    deps = {q["id"]: [d for d in q.get("dependencies", []) if d in ids] for q in mod}
     depth = {}
 
-    def d(qid, stack):
+    def d(qid, st):
         if qid in depth:
             return depth[qid]
-        if qid in stack:
+        if qid in st:
             return 0
-        stack.add(qid)
-        val = 0 if not deps[qid] else 1 + max(d(p, stack) for p in deps[qid])
-        stack.discard(qid)
-        depth[qid] = val
-        return val
+        st.add(qid)
+        v = 0 if not deps[qid] else 1 + max(d(p, st) for p in deps[qid])
+        st.discard(qid)
+        depth[qid] = v
+        return v
 
-    for q in quests:
+    for q in mod:
         d(q["id"], set())
 
-    by_layer = collections.defaultdict(list)
-    for q in quests:
-        by_layer[depth[q["id"]]].append(q)
+    layers = collections.defaultdict(list)
+    for q in mod:
+        layers[depth[q["id"]]].append(q)
 
     pos = {}
-    for layer in sorted(by_layer):
-        nodes = by_layer[layer]
+    for layer in sorted(layers):
+        nodes = layers[layer]
 
-        def sortkey(q):
+        def sk(q):
             ps = deps[q["id"]]
             py = sum(pos[p][1] for p in ps) / len(ps) if ps and all(p in pos for p in ps) else 0.0
             return (py, q["id"])
 
-        nodes.sort(key=sortkey)
+        nodes.sort(key=sk)
         n = len(nodes)
         for i, q in enumerate(nodes):
             x = layer * 3.0
             y = (i - (n - 1) / 2.0) * 2.0
-            q["x"] = x
-            q["y"] = y
+            q["_lx"] = x
+            q["_ly"] = y
             pos[q["id"]] = (x, y)
+
+    minx = min(q["_lx"] for q in mod)
+    miny = min(q["_ly"] for q in mod)
+    for q in mod:
+        q["_lx"] -= minx
+        q["_ly"] -= miny
+    w = max(q["_lx"] for q in mod)
+    h = max(q["_ly"] for q in mod)
+    return w, h
+
+
+def theme(ch):
+    g = (ch.get("group", "") + " " + ch.get("id", "") + " " + ch.get("title", "")).lower()
+    cid = ch.get("id", "")
+    if cid.startswith("alc") or "алког" in g or "пив" in g:
+        return dict(item="minecraft:wheat", border="minecraft:wheat", fill="#1EE0B44A", alpha=0.10)
+    if cid.startswith("ch2") or "машин" in g:
+        return dict(item="minecraft:iron_ingot", border="minecraft:iron_nugget", fill="#1A4A5A74", alpha=0.08)
+    if cid.startswith("ch1") or "пробужд" in g:
+        return dict(item="minecraft:campfire", border="minecraft:oak_sapling", fill="#1E3A2A14", alpha=0.08)
+    if cid.startswith("alx") or "истори" in g:
+        return dict(item="minecraft:writable_book", border="minecraft:paper", fill="#1A5038A0", alpha=0.08)
+    return dict(item="minecraft:amethyst_shard", border="minecraft:amethyst_shard", fill="#1A5030A0", alpha=0.08)
+
+
+def arrange_chapter(ch, modules):
+    """Расставляет модули рядами-пачками, строит зоны и фон главы."""
+    th = theme(ch)
+    rows = []
+    cur, curw = [], 0.0
+    for m in modules:
+        if cur and curw + m["_w"] > BUDGET:
+            rows.append(cur)
+            cur, curw = [], 0.0
+        cur.append(m)
+        curw += m["_w"] + GAP_X
+    if cur:
+        rows.append(cur)
+
+    regions = []
+    cy = 0.0
+    for row in rows:
+        rowh = max(m["_h"] for m in row)
+        cx = 0.0
+        for m in row:
+            for q in m["quests"]:
+                q["x"] = round(cx + q["_lx"], 2)
+                q["y"] = round(cy + q["_ly"], 2)
+            cx += m["_w"] + GAP_X
+        xs = [q["x"] for m in row for q in m["quests"]]
+        ys = [q["y"] for m in row for q in m["quests"]]
+        anchor = row[0]["quests"][-1]
+        regions.append({
+            "title": anchor.get("title", ""),
+            "x": round(min(xs) - PAD, 2),
+            "y": round(min(ys) - PAD, 2),
+            "w": round(max(xs) - min(xs) + 2 * PAD, 2),
+            "h": round(max(ys) - min(ys) + 2 * PAD, 2),
+            "fill": th["fill"],
+            "borderItem": th["border"],
+            "alpha": th["alpha"],
+        })
+        cy += rowh + GAP_Y
+
+    ch["regions"] = regions
+    ch["background"] = {"type": "item", "item": th["item"], "alpha": max(0.05, th["alpha"] - 0.03), "tile": 3.0}
+
+    # убрать временные ключи
+    for m in modules:
+        for q in m["quests"]:
+            q.pop("_lx", None)
+            q.pop("_ly", None)
 
 
 # --- основной проход ---------------------------------------------------------
@@ -265,20 +343,19 @@ def main():
 
     for f in sorted(files):
         ch = json.load(open(f, encoding="utf-8"))
-        new_quests = []
-        changed = False
+        modules = []
         for q in ch.get("quests", []):
-            before = len(q.get("tasks", []))
             res = split_quest(q)
             if len(res) > 1:
-                changed = True
                 split_count += 1
-            new_quests.extend(res)
-        produced_total += len(new_quests)
-        ch["quests"] = new_quests
-        for q in new_quests:
+            w, h = layout_module(res)
+            modules.append({"quests": res, "_w": w, "_h": h})
+        flat = [q for m in modules for q in m["quests"]]
+        produced_total += len(flat)
+        ch["quests"] = flat
+        for q in flat:
             all_quest_ids.add(q["id"])
-        chapters[f] = (ch, changed)
+        chapters[f] = (ch, modules)
 
     # глобальная проверка графа: убрать висячие зависимости
     dangling = collections.Counter()
@@ -292,20 +369,17 @@ def main():
                     dangling[dep] += 1
             q["dependencies"] = keep
 
-    # раскладка изменённых глав + запись
-    for f, (ch, changed) in chapters.items():
-        if changed:
-            layout(ch["quests"])
+    # раскладка пачками + фон/зоны + запись
+    for f, (ch, modules) in chapters.items():
+        arrange_chapter(ch, modules)
         json.dump(ch, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
     print("глав:", len(files))
     print("разбито исходных квестов:", split_count)
     print("итого квестов после разбивки:", produced_total)
+    print("зон создано:", sum(len(ch["regions"]) for ch, _ in chapters.values()))
     if dangling:
-        print("убрано висячих зависимостей:", sum(dangling.values()),
-              "уникальных:", len(dangling))
-        for k, v in list(dangling.items())[:15]:
-            print("   нет цели:", k, "x", v)
+        print("убрано висячих зависимостей:", sum(dangling.values()))
 
 
 if __name__ == "__main__":

@@ -29,7 +29,7 @@
         }
       ],
       "x": 0.0,
-      "y": -5.0
+      "y": 2.0
     },
     {
       "id": "euphoria:ch2_a2_s15_second_life_stone_gather1",
@@ -66,7 +66,7 @@
         }
       ],
       "x": 0.0,
-      "y": -7.0
+      "y": 0.0
     },
     {
       "id": "euphoria:ch2_a2_s15_second_life_stone_craft1",
@@ -98,7 +98,7 @@
         }
       ],
       "x": 3.0,
-      "y": -4.0
+      "y": 1.0
     },
     {
       "id": "euphoria:ch2_a2_s15_second_life_stone",
@@ -106,7 +106,7 @@
       "subtitle": "Second Life of Stone",
       "icon": "minecraft:cobblestone",
       "x": 6.0,
-      "y": -4.0,
+      "y": 1.0,
       "description": [
         "Пустая порода - не мусор, а камень, который уже поднят наверх. Раздробите её, перемелите и найдите ей работу: дорога, закладка выработок, наполнитель для раствора.",
         "",
@@ -164,8 +164,8 @@
           "amount": 1
         }
       ],
-      "x": 0.0,
-      "y": -1.0
+      "x": 8.5,
+      "y": 2.0
     },
     {
       "id": "euphoria:ch2_a2_s16_big_order_gather1",
@@ -201,8 +201,8 @@
           "amount": 2
         }
       ],
-      "x": 0.0,
-      "y": -3.0
+      "x": 8.5,
+      "y": 0.0
     },
     {
       "id": "euphoria:ch2_a2_s16_big_order_craft1",
@@ -238,16 +238,16 @@
           "amount": 2
         }
       ],
-      "x": 3.0,
-      "y": -2.0
+      "x": 11.5,
+      "y": 1.0
     },
     {
       "id": "euphoria:ch2_a2_s16_big_order",
       "title": "Большой заказ",
       "subtitle": "The Big Order",
       "icon": "minecraft:chest",
-      "x": 6.0,
-      "y": -2.0,
+      "x": 14.5,
+      "y": 1.0,
       "description": [
         "Кузнечная артель заказала партию, какой Горная Падь не отгружала десять лет. Евстафий выдал ведомость: замерьте, сколько даёт каждый узел, найдите самый медленный и ускорьте его.",
         "",
@@ -296,7 +296,7 @@
         }
       ],
       "x": 0.0,
-      "y": 1.0
+      "y": 6.0
     },
     {
       "id": "euphoria:ch2_a2_s17_mechanical_dead_end_craft1",
@@ -332,7 +332,7 @@
         }
       ],
       "x": 3.0,
-      "y": 0.0
+      "y": 6.0
     },
     {
       "id": "euphoria:ch2_a2_s17_mechanical_dead_end_craft2",
@@ -363,7 +363,7 @@
         }
       ],
       "x": 6.0,
-      "y": 0.0
+      "y": 6.0
     },
     {
       "id": "euphoria:ch2_a2_s17_mechanical_dead_end",
@@ -371,7 +371,7 @@
       "subtitle": "Mechanical Dead End",
       "icon": "minecraft:comparator",
       "x": 9.0,
-      "y": -1.0,
+      "y": 6.0,
       "description": [
         "Учебный стенд Аглаи стоит: сеть перегружена. Измерьте скорость и нагрузку, посчитайте, сколько берёт каждая машина, и перестройте передачу так, чтобы работали все машины и оставался запас.",
         "",
@@ -430,7 +430,7 @@
         }
       ],
       "x": 0.0,
-      "y": 5.0
+      "y": 12.0
     },
     {
       "id": "euphoria:ch2_a2_s18_underground_finds_gather1",
@@ -459,7 +459,7 @@
         }
       ],
       "x": 0.0,
-      "y": 3.0
+      "y": 10.0
     },
     {
       "id": "euphoria:ch2_a2_s18_underground_finds_craft1",
@@ -496,7 +496,7 @@
         }
       ],
       "x": 3.0,
-      "y": 2.0
+      "y": 11.0
     },
     {
       "id": "euphoria:ch2_a2_s18_underground_finds",
@@ -504,7 +504,7 @@
       "subtitle": "Underground Finds",
       "icon": "minecraft:amethyst_shard",
       "x": 6.0,
-      "y": 2.0,
+      "y": 11.0,
       "description": [
         "Бур Тихона вскрыл пещеру на Тихом склоне. Укрепите вход, осветите залы и помогите Ирине описать пещеру: редкие минералы, натёки и следы старой разведочной партии.",
         "",
@@ -563,7 +563,7 @@
         }
       ],
       "x": 0.0,
-      "y": 7.0
+      "y": 16.0
     },
     {
       "id": "euphoria:ch2_a2_s19_day_underground_craft1",
@@ -599,7 +599,7 @@
         }
       ],
       "x": 3.0,
-      "y": 4.0
+      "y": 16.0
     },
     {
       "id": "euphoria:ch2_a2_s19_day_underground_craft2",
@@ -625,7 +625,7 @@
         }
       ],
       "x": 6.0,
-      "y": 4.0
+      "y": 16.0
     },
     {
       "id": "euphoria:ch2_a2_s19_day_underground",
@@ -633,7 +633,7 @@
       "subtitle": "A Day Underground",
       "icon": "minecraft:torch",
       "x": 9.0,
-      "y": 1.0,
+      "y": 16.0,
       "description": [
         "Алексия хочет провести один день под землёй - там, где камень никто не трогал. Прохор рассказал о Сухой щели: возьмите свет, верёвку и еду и спуститесь вместе.",
         "",
@@ -658,5 +658,53 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Вторая жизнь камня",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 16.5,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Механический тупик",
+      "x": -1.0,
+      "y": 5.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Подземные находки",
+      "x": -1.0,
+      "y": 9.0,
+      "w": 8.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "День под землёй",
+      "x": -1.0,
+      "y": 15.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:iron_ingot",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

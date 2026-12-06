@@ -52,7 +52,7 @@
       "title": "Комната, которая ждала",
       "subtitle": "The Room That Waited",
       "icon": "minecraft:purple_bed",
-      "x": 2.0,
+      "x": 2.5,
       "y": 0.0,
       "description": [
         "Игрок и Алексия заходят в её прежнюю комнату. Личные предметы, подарки и воспоминания; спокойная сцена, в которой Алексия осознаёт, что вернулась домой.",
@@ -91,7 +91,7 @@
       "title": "Последнее послание",
       "subtitle": "The Last Message",
       "icon": "minecraft:written_book",
-      "x": 4.0,
+      "x": 5.0,
       "y": 0.0,
       "description": [
         "Игрок находит оставленное родителями письмо или магическую запись. Оно объясняет оставшиеся вопросы, и Алексия узнаёт историю старого магического кольца.",
@@ -130,7 +130,7 @@
       "title": "Старое магическое кольцо",
       "subtitle": "The Ancient Magic Ring",
       "icon": "minecraft:gold_ingot",
-      "x": 6.0,
+      "x": 7.5,
       "y": 0.0,
       "shape": "circle",
       "size": 1.25,
@@ -174,7 +174,7 @@
       "title": "Там, где наш дом",
       "subtitle": "Where Our Home Is",
       "icon": "minecraft:amethyst_cluster",
-      "x": 8.0,
+      "x": 10.0,
       "y": 0.0,
       "shape": "circle",
       "size": 1.25,
@@ -210,5 +210,23 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "За знакомой дверью",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 12.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:writable_book",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

@@ -39,7 +39,49 @@ public final class QuestBook {
         public int order = 0;
         /** Отметка удалённой главы в папке квестов (см. QuestLoader). */
         public boolean removed = false;
+        /** Фон холста главы (водяной знак из айтема или текстуры). */
+        public Background background;
+        /** Оформленные зоны-«пачки» вокруг групп квестов. */
+        public List<Region> regions = new ArrayList<>();
         public List<Quest> quests = new ArrayList<>();
+    }
+
+    /**
+     * Фон холста: либо повтор ванильного айтема водяным знаком
+     * ({@code type="item"}, {@code item}), либо кастомная текстура
+     * ({@code type="texture"}, {@code texture} - путь вида
+     * {@code euphoria:textures/gui/quests/alcohol.png}).
+     */
+    public static final class Background {
+        public String type = "item";
+        public String item;
+        public String texture;
+        /** Прозрачность водяного знака 0..1. */
+        public float alpha = 0.10F;
+        /** Шаг тайла в клетках сетки (для type=item). */
+        public double tile = 3.0;
+    }
+
+    /**
+     * Оформленная зона на холсте (в клетках сетки): полупрозрачная подложка,
+     * рамка из айтема по периметру (например, пшеница вокруг «пивной» ветки),
+     * необязательный водяной знак внутри и подпись.
+     */
+    public static final class Region {
+        public String title = "";
+        public double x = 0;
+        public double y = 0;
+        public double w = 4;
+        public double h = 4;
+        /** Цвет заливки ARGB, например "#22402080". Пусто - без заливки. */
+        public String fill = "";
+        /** Айтем-рамка по периметру зоны. */
+        public String borderItem = "";
+        /** Айтем-водяной знак внутри зоны. */
+        public String bgItem = "";
+        /** Кастомная текстура внутри зоны. */
+        public String bgTexture = "";
+        public float alpha = 0.12F;
     }
 
     /** Квест - узел на холсте главы. */

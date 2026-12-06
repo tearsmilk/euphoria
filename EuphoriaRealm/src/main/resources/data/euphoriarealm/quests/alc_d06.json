@@ -11,7 +11,7 @@
       "subtitle": "Apple Cider",
       "icon": "minecraft:apple",
       "x": 0.0,
-      "y": -0.875,
+      "y": 0.0,
       "shape": "circle",
       "size": 1.25,
       "description": [
@@ -61,8 +61,8 @@
       "title": "Грушевый сидр",
       "subtitle": "Pear Cider",
       "icon": "minecraft:golden_apple",
-      "x": 2.0,
-      "y": -0.875,
+      "x": 2.5,
+      "y": 0.0,
       "description": [
         "Груша даёт мягкий сидр. Её отжимают позже, когда плод чуть отлежится.",
         "",
@@ -105,8 +105,8 @@
       "title": "Сухой и сладкий",
       "subtitle": "Dry and Sweet",
       "icon": "minecraft:sugar",
-      "x": 4.0,
-      "y": -0.875,
+      "x": 5.0,
+      "y": 0.0,
       "description": [
         "Сухой сидр дображивает полностью, сладкий снимают раньше. Это урок про окно готовности.",
         "",
@@ -149,8 +149,8 @@
       "title": "Ягодный сидр",
       "subtitle": "Berry Cider",
       "icon": "minecraft:sweet_berries",
-      "x": 6.0,
-      "y": -0.875,
+      "x": 7.5,
+      "y": 0.0,
       "description": [
         "Малина и смородина из сада добавляют цвет и кислинку.",
         "",
@@ -193,8 +193,8 @@
       "title": "Мёд и вода",
       "subtitle": "Honey and Water",
       "icon": "minecraft:honey_bottle",
-      "x": 0.0,
-      "y": 0.875,
+      "x": 10.0,
+      "y": 0.0,
       "description": [
         "Агафья учит разводить мёд чистой водой в нужной пропорции, указанной в её тетради.",
         "",
@@ -242,8 +242,8 @@
       "title": "Простая медовуха",
       "subtitle": "Simple Mead",
       "icon": "minecraft:honey_bottle",
-      "x": 2.0,
-      "y": 0.875,
+      "x": 12.5,
+      "y": 0.0,
       "description": [
         "Медовуха бродит долго и спокойно. Её главный враг - спешка.",
         "",
@@ -286,8 +286,8 @@
       "title": "Пряная медовуха",
       "subtitle": "Spiced Mead",
       "icon": "minecraft:fern",
-      "x": 4.0,
-      "y": 0.875,
+      "x": 15.0,
+      "y": 0.0,
       "description": [
         "Чабрец и мята с выгона дают медовухе аромат.",
         "",
@@ -330,8 +330,8 @@
       "title": "Выдержанная медовуха",
       "subtitle": "Aged Mead",
       "icon": "minecraft:barrel",
-      "x": 6.0,
-      "y": 0.875,
+      "x": 0.0,
+      "y": 4.0,
       "description": [
         "Медовуха в бочке становится мягче. Бочка после неё пригодится и для других напитков.",
         "",
@@ -376,8 +376,8 @@
       "title": "Игристый сидр",
       "subtitle": "Sparkling Cider",
       "icon": "minecraft:glass_bottle",
-      "x": 8.0,
-      "y": 0.0,
+      "x": 2.5,
+      "y": 4.0,
       "description": [
         "Сидр с вторичным брожением в крепкой таре - любимый напиток праздников Пади.",
         "",
@@ -422,8 +422,8 @@
       "title": "Сидровый двор",
       "subtitle": "Cider Yard",
       "icon": "minecraft:bell",
-      "x": 10.0,
-      "y": 0.0,
+      "x": 5.0,
+      "y": 4.0,
       "shape": "circle",
       "size": 1.25,
       "description": [
@@ -464,5 +464,33 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Яблочный сидр",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    },
+    {
+      "title": "Выдержанная медовуха",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:wheat",
+    "alpha": 0.07,
+    "tile": 3.0
+  }
 }

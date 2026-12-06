@@ -38,7 +38,7 @@
         }
       ],
       "x": 0.0,
-      "y": -4.0
+      "y": 0.0
     },
     {
       "id": "euphoria:ch1_p7_q61_man_and_machine_intel2",
@@ -64,7 +64,7 @@
         }
       ],
       "x": 3.0,
-      "y": -3.0
+      "y": 0.0
     },
     {
       "id": "euphoria:ch1_p7_q61_man_and_machine_craft1",
@@ -100,7 +100,7 @@
         }
       ],
       "x": 6.0,
-      "y": -3.0
+      "y": 0.0
     },
     {
       "id": "euphoria:ch1_p7_q61_man_and_machine",
@@ -110,7 +110,7 @@
       "shape": "circle",
       "size": 1.25,
       "x": 9.0,
-      "y": -3.0,
+      "y": 0.0,
       "description": [
         "Варден, мастер-механик из Кузнецкой Пади, двенадцать лет собирает Большую Машину и не верит словам. «Пусть ваш человек привезёт то, что светится, и покажет мне сам». Лиора отдаёт письмо и предупреждает: Варден верит только тому, что можно взвесить.",
         "",
@@ -178,8 +178,8 @@
           "amount": 2
         }
       ],
-      "x": 12.0,
-      "y": -4.0
+      "x": 0.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p7_q62_purposeless_mechanism_intel2",
@@ -207,8 +207,8 @@
           "amount": 2
         }
       ],
-      "x": 15.0,
-      "y": -5.0
+      "x": 3.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p7_q62_purposeless_mechanism_craft1",
@@ -242,8 +242,8 @@
           "amount": 2
         }
       ],
-      "x": 18.0,
-      "y": -4.0
+      "x": 6.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p7_q62_purposeless_mechanism_craft2",
@@ -276,16 +276,16 @@
           "amount": 2
         }
       ],
-      "x": 21.0,
-      "y": -3.0
+      "x": 9.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p7_q62_purposeless_mechanism",
       "title": "Механизм без назначения",
       "subtitle": "A Mechanism Without Purpose",
       "icon": "minecraft:comparator",
-      "x": 24.0,
-      "y": -3.0,
+      "x": 12.0,
+      "y": 4.0,
       "dependencies": [
         "euphoria:ch1_p7_q62_purposeless_mechanism_craft2"
       ],
@@ -353,7 +353,7 @@
         }
       ],
       "x": 0.0,
-      "y": -2.0
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p7_q63_beyond_explanation_craft1",
@@ -388,7 +388,7 @@
         }
       ],
       "x": 3.0,
-      "y": -1.0
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p7_q63_beyond_explanation_craft2",
@@ -418,7 +418,7 @@
         }
       ],
       "x": 6.0,
-      "y": -1.0
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p7_q63_beyond_explanation",
@@ -426,7 +426,7 @@
       "subtitle": "Beyond the Explicable",
       "icon": "minecraft:glow_lichen",
       "x": 9.0,
-      "y": -1.0,
+      "y": 8.0,
       "description": [
         "Селена пишет, что в Мшистой Пади начался Сезон Тихого Света: мох на камнях древнего святилища светится раз в семь лет и всего несколько ночей. Над ней смеялись в Торжке. Лиора просит не спорить с ней, а просто смотреть.",
         "",
@@ -493,8 +493,8 @@
           "amount": 2
         }
       ],
-      "x": 12.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 14.0
     },
     {
       "id": "euphoria:ch1_p7_q64_silence_of_runes_intel2",
@@ -519,8 +519,8 @@
           "amount": 1
         }
       ],
-      "x": 15.0,
-      "y": -1.0
+      "x": 3.0,
+      "y": 14.0
     },
     {
       "id": "euphoria:ch1_p7_q64_silence_of_runes_gather1",
@@ -555,8 +555,8 @@
           "amount": 2
         }
       ],
-      "x": 12.0,
-      "y": -2.0
+      "x": 0.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch1_p7_q64_silence_of_runes_gather2",
@@ -590,8 +590,8 @@
           "amount": 2
         }
       ],
-      "x": 15.0,
-      "y": -3.0
+      "x": 3.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch1_p7_q64_silence_of_runes_craft1",
@@ -626,16 +626,16 @@
           "amount": 2
         }
       ],
-      "x": 18.0,
-      "y": -2.0
+      "x": 6.0,
+      "y": 13.0
     },
     {
       "id": "euphoria:ch1_p7_q64_silence_of_runes",
       "title": "Молчание рун",
       "subtitle": "Silence of the Runes",
       "icon": "minecraft:chiseled_tuff",
-      "x": 21.0,
-      "y": -1.0,
+      "x": 9.0,
+      "y": 13.0,
       "dependencies": [
         "euphoria:ch1_p7_q64_silence_of_runes_craft1"
       ],
@@ -693,7 +693,7 @@
         }
       ],
       "x": 0.0,
-      "y": 0.0
+      "y": 18.0
     },
     {
       "id": "euphoria:ch1_p7_q65_nameless_roads_intel2",
@@ -718,7 +718,7 @@
         }
       ],
       "x": 3.0,
-      "y": 1.0
+      "y": 18.0
     },
     {
       "id": "euphoria:ch1_p7_q65_nameless_roads_craft1",
@@ -753,7 +753,7 @@
         }
       ],
       "x": 6.0,
-      "y": 1.0
+      "y": 18.0
     },
     {
       "id": "euphoria:ch1_p7_q65_nameless_roads_craft2",
@@ -788,7 +788,7 @@
         }
       ],
       "x": 9.0,
-      "y": 1.0
+      "y": 18.0
     },
     {
       "id": "euphoria:ch1_p7_q65_nameless_roads_craft3",
@@ -813,7 +813,7 @@
         }
       ],
       "x": 12.0,
-      "y": 2.0
+      "y": 18.0
     },
     {
       "id": "euphoria:ch1_p7_q65_nameless_roads",
@@ -821,7 +821,7 @@
       "subtitle": "Nameless Roads",
       "icon": "minecraft:lead",
       "x": 15.0,
-      "y": 1.0,
+      "y": 18.0,
       "description": [
         "Рейнар на письмо Лиоры не ответил: оно вернулось с отметкой постоялого двора «Три вяза». Хозяйка Грета отдаст записку Рейнара только тому, кто назовёт имя Эйнара.",
         "",
@@ -879,8 +879,8 @@
           "amount": 2
         }
       ],
-      "x": 18.0,
-      "y": 2.0
+      "x": 0.0,
+      "y": 24.0
     },
     {
       "id": "euphoria:ch1_p7_q66_where_nature_remembers_intel2",
@@ -910,8 +910,8 @@
           "amount": 2
         }
       ],
-      "x": 21.0,
-      "y": 1.0
+      "x": 3.0,
+      "y": 23.0
     },
     {
       "id": "euphoria:ch1_p7_q66_where_nature_remembers_gather1",
@@ -936,8 +936,8 @@
           "amount": 1
         }
       ],
-      "x": 18.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch1_p7_q66_where_nature_remembers_craft1",
@@ -972,16 +972,16 @@
           "amount": 2
         }
       ],
-      "x": 24.0,
-      "y": 1.0
+      "x": 6.0,
+      "y": 23.0
     },
     {
       "id": "euphoria:ch1_p7_q66_where_nature_remembers",
       "title": "Там, где природа помнит",
       "subtitle": "Where Nature Remembers",
       "icon": "minecraft:oak_leaves",
-      "x": 27.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 23.0,
       "dependencies": [
         "euphoria:ch1_p7_q66_where_nature_remembers_craft1"
       ],
@@ -1044,7 +1044,7 @@
         }
       ],
       "x": 0.0,
-      "y": 4.0
+      "y": 30.0
     },
     {
       "id": "euphoria:ch1_p7_q67_star_watcher_intel2",
@@ -1079,7 +1079,7 @@
         }
       ],
       "x": 3.0,
-      "y": 3.0
+      "y": 29.0
     },
     {
       "id": "euphoria:ch1_p7_q67_star_watcher_gather1",
@@ -1107,7 +1107,7 @@
         }
       ],
       "x": 0.0,
-      "y": 2.0
+      "y": 28.0
     },
     {
       "id": "euphoria:ch1_p7_q67_star_watcher_craft1",
@@ -1143,7 +1143,7 @@
         }
       ],
       "x": 6.0,
-      "y": 3.0
+      "y": 29.0
     },
     {
       "id": "euphoria:ch1_p7_q67_star_watcher_craft2",
@@ -1169,7 +1169,7 @@
         }
       ],
       "x": 9.0,
-      "y": 3.0
+      "y": 29.0
     },
     {
       "id": "euphoria:ch1_p7_q67_star_watcher",
@@ -1177,7 +1177,7 @@
       "subtitle": "The Star Watcher",
       "icon": "minecraft:spyglass",
       "x": 12.0,
-      "y": 4.0,
+      "y": 29.0,
       "description": [
         "Орион молчит: у него окно наблюдения, сорок ночей ясного неба. Его помощница Мира пишет, что гостей примут, если они умеют молчать до рассвета.",
         "",
@@ -1246,8 +1246,8 @@
           "amount": 2
         }
       ],
-      "x": 15.0,
-      "y": 5.0
+      "x": 0.0,
+      "y": 36.0
     },
     {
       "id": "euphoria:ch1_p7_q68_wrong_sky_intel2",
@@ -1282,8 +1282,8 @@
           "amount": 2
         }
       ],
-      "x": 18.0,
-      "y": 4.0
+      "x": 3.0,
+      "y": 35.0
     },
     {
       "id": "euphoria:ch1_p7_q68_wrong_sky_intel3",
@@ -1311,8 +1311,8 @@
           "amount": 2
         }
       ],
-      "x": 21.0,
-      "y": 3.0
+      "x": 6.0,
+      "y": 35.0
     },
     {
       "id": "euphoria:ch1_p7_q68_wrong_sky_gather1",
@@ -1339,8 +1339,8 @@
           "amount": 1
         }
       ],
-      "x": 15.0,
-      "y": 3.0
+      "x": 0.0,
+      "y": 34.0
     },
     {
       "id": "euphoria:ch1_p7_q68_wrong_sky_craft1",
@@ -1376,8 +1376,8 @@
           "amount": 2
         }
       ],
-      "x": 24.0,
-      "y": 3.0
+      "x": 9.0,
+      "y": 35.0
     },
     {
       "id": "euphoria:ch1_p7_q68_wrong_sky_craft2",
@@ -1402,16 +1402,16 @@
           "amount": 1
         }
       ],
-      "x": 27.0,
-      "y": 2.0
+      "x": 12.0,
+      "y": 35.0
     },
     {
       "id": "euphoria:ch1_p7_q68_wrong_sky",
       "title": "Неправильное небо",
       "subtitle": "The Wrong Sky",
       "icon": "minecraft:recovery_compass",
-      "x": 30.0,
-      "y": 1.0,
+      "x": 15.0,
+      "y": 35.0,
       "dependencies": [
         "euphoria:ch1_p7_q68_wrong_sky_craft2"
       ],
@@ -1472,8 +1472,8 @@
           "amount": 2
         }
       ],
-      "x": 33.0,
-      "y": -2.0
+      "x": 0.0,
+      "y": 40.0
     },
     {
       "id": "euphoria:ch1_p7_q69_four_parts_one_whole_craft1",
@@ -1508,8 +1508,8 @@
           "amount": 2
         }
       ],
-      "x": 36.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 40.0
     },
     {
       "id": "euphoria:ch1_p7_q69_four_parts_one_whole_craft2",
@@ -1544,8 +1544,8 @@
           "amount": 2
         }
       ],
-      "x": 39.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 40.0
     },
     {
       "id": "euphoria:ch1_p7_q69_four_parts_one_whole_craft3",
@@ -1574,16 +1574,16 @@
           "amount": 2
         }
       ],
-      "x": 42.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 40.0
     },
     {
       "id": "euphoria:ch1_p7_q69_four_parts_one_whole",
       "title": "Четыре части одного целого",
       "subtitle": "Four Parts of One Whole",
       "icon": "minecraft:cartography_table",
-      "x": 45.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 40.0,
       "dependencies": [
         "euphoria:ch1_p7_q69_four_parts_one_whole_craft3"
       ],
@@ -1642,8 +1642,8 @@
           "amount": 2
         }
       ],
-      "x": 48.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 46.0
     },
     {
       "id": "euphoria:ch1_p7_q70_observatory_intel2",
@@ -1679,8 +1679,8 @@
           "amount": 2
         }
       ],
-      "x": 51.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 45.0
     },
     {
       "id": "euphoria:ch1_p7_q70_observatory_intel3",
@@ -1715,8 +1715,8 @@
           "amount": 2
         }
       ],
-      "x": 54.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 45.0
     },
     {
       "id": "euphoria:ch1_p7_q70_observatory_gather1",
@@ -1743,8 +1743,8 @@
           "amount": 1
         }
       ],
-      "x": 48.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 44.0
     },
     {
       "id": "euphoria:ch1_p7_q70_observatory_craft1",
@@ -1778,8 +1778,8 @@
           "amount": 2
         }
       ],
-      "x": 57.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 45.0
     },
     {
       "id": "euphoria:ch1_p7_q70_observatory_craft2",
@@ -1803,8 +1803,8 @@
           "amount": 1
         }
       ],
-      "x": 60.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 45.0
     },
     {
       "id": "euphoria:ch1_p7_q70_observatory",
@@ -1813,8 +1813,8 @@
       "icon": "minecraft:chiseled_stone_bricks",
       "shape": "diamond",
       "size": 1.25,
-      "x": 63.0,
-      "y": 0.0,
+      "x": 15.0,
+      "y": 45.0,
       "dependencies": [
         "euphoria:ch1_p7_q70_observatory_craft2"
       ],
@@ -1851,8 +1851,8 @@
       "subtitle": "Varden's Apprentice",
       "icon": "minecraft:grindstone",
       "shape": "square",
-      "x": 27.0,
-      "y": -2.0,
+      "x": 0.0,
+      "y": 50.0,
       "dependencies": [
         "euphoria:ch1_p7_q62_purposeless_mechanism"
       ],
@@ -1903,8 +1903,8 @@
       "subtitle": "Letters to Nowhere",
       "icon": "minecraft:writable_book",
       "shape": "square",
-      "x": 24.0,
-      "y": -1.0,
+      "x": 2.5,
+      "y": 50.0,
       "dependencies": [
         "euphoria:ch1_p7_q64_silence_of_runes"
       ],
@@ -1951,8 +1951,8 @@
       "subtitle": "Einar's Diary",
       "icon": "minecraft:written_book",
       "shape": "square",
-      "x": 30.0,
-      "y": -1.0,
+      "x": 5.0,
+      "y": 50.0,
       "dependencies": [
         "euphoria:ch1_p7_q66_where_nature_remembers"
       ],
@@ -2002,8 +2002,8 @@
       "subtitle": "The Comet No One Saw",
       "icon": "minecraft:firework_rocket",
       "shape": "square",
-      "x": 33.0,
-      "y": 2.0,
+      "x": 7.5,
+      "y": 50.0,
       "dependencies": [
         "euphoria:ch1_p7_q68_wrong_sky"
       ],
@@ -2049,8 +2049,8 @@
       "subtitle": "The Wrong Star",
       "icon": "minecraft:nether_star",
       "shape": "square",
-      "x": 33.0,
-      "y": 0.0,
+      "x": 10.0,
+      "y": 50.0,
       "dependencies": [
         "euphoria:ch1_p7_q68_wrong_sky"
       ],
@@ -2092,5 +2092,123 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Человек и машина",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Механизм без назначения",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "За гранью объяснимого",
+      "x": -1.0,
+      "y": 7.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Молчание рун",
+      "x": -1.0,
+      "y": 11.0,
+      "w": 11.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Дороги без названий",
+      "x": -1.0,
+      "y": 17.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Там, где природа помнит",
+      "x": -1.0,
+      "y": 21.0,
+      "w": 11.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Наблюдатель звёзд",
+      "x": -1.0,
+      "y": 27.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Неправильное небо",
+      "x": -1.0,
+      "y": 33.0,
+      "w": 17.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Четыре части одного целого",
+      "x": -1.0,
+      "y": 39.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Обсерватория",
+      "x": -1.0,
+      "y": 43.0,
+      "w": 17.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Ученик Вардена",
+      "x": -1.0,
+      "y": 49.0,
+      "w": 12.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:campfire",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

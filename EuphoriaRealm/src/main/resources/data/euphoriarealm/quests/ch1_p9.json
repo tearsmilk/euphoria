@@ -248,8 +248,8 @@
           "amount": 2
         }
       ],
-      "x": 18.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p9_q82_forgotten_labs_intel2",
@@ -284,8 +284,8 @@
           "amount": 2
         }
       ],
-      "x": 21.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p9_q82_forgotten_labs_intel3",
@@ -315,8 +315,8 @@
           "amount": 2
         }
       ],
-      "x": 24.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p9_q82_forgotten_labs_craft1",
@@ -351,16 +351,16 @@
           "amount": 2
         }
       ],
-      "x": 27.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p9_q82_forgotten_labs",
       "title": "Забытые лаборатории",
       "subtitle": "The Forgotten Laboratories",
       "icon": "minecraft:brewing_stand",
-      "x": 30.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 4.0,
       "dependencies": [
         "euphoria:ch1_p9_q82_forgotten_labs_craft1"
       ],
@@ -435,8 +435,8 @@
           "amount": 2
         }
       ],
-      "x": 33.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p9_q83_dead_complex_voice_intel2",
@@ -471,8 +471,8 @@
           "amount": 2
         }
       ],
-      "x": 36.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p9_q83_dead_complex_voice_craft1",
@@ -507,8 +507,8 @@
           "amount": 2
         }
       ],
-      "x": 39.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p9_q83_dead_complex_voice_craft2",
@@ -543,8 +543,8 @@
           "amount": 2
         }
       ],
-      "x": 42.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p9_q83_dead_complex_voice_craft3",
@@ -574,16 +574,16 @@
           "amount": 2
         }
       ],
-      "x": 45.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p9_q83_dead_complex_voice",
       "title": "Голос мёртвого комплекса",
       "subtitle": "Voice of the Dead Complex",
       "icon": "minecraft:observer",
-      "x": 48.0,
-      "y": 0.0,
+      "x": 15.0,
+      "y": 8.0,
       "dependencies": [
         "euphoria:ch1_p9_q83_dead_complex_voice_craft3"
       ],
@@ -643,8 +643,8 @@
           "amount": 2
         }
       ],
-      "x": 51.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 14.0
     },
     {
       "id": "euphoria:ch1_p9_q84_protocol_breach_intel2",
@@ -679,8 +679,8 @@
           "amount": 2
         }
       ],
-      "x": 54.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 13.0
     },
     {
       "id": "euphoria:ch1_p9_q84_protocol_breach_intel3",
@@ -705,8 +705,8 @@
           "amount": 1
         }
       ],
-      "x": 57.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 13.0
     },
     {
       "id": "euphoria:ch1_p9_q84_protocol_breach_gather1",
@@ -731,8 +731,8 @@
           "amount": 1
         }
       ],
-      "x": 51.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch1_p9_q84_protocol_breach_craft1",
@@ -768,8 +768,8 @@
           "amount": 2
         }
       ],
-      "x": 60.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 13.0
     },
     {
       "id": "euphoria:ch1_p9_q84_protocol_breach_craft2",
@@ -799,16 +799,16 @@
           "amount": 2
         }
       ],
-      "x": 63.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 13.0
     },
     {
       "id": "euphoria:ch1_p9_q84_protocol_breach",
       "title": "Нарушение протокола",
       "subtitle": "Protocol Breach",
       "icon": "minecraft:bell",
-      "x": 66.0,
-      "y": 0.0,
+      "x": 15.0,
+      "y": 13.0,
       "dependencies": [
         "euphoria:ch1_p9_q84_protocol_breach_craft2"
       ],
@@ -868,8 +868,8 @@
           "amount": 2
         }
       ],
-      "x": 69.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 20.0
     },
     {
       "id": "euphoria:ch1_p9_q85_last_days_eliari_intel2",
@@ -904,8 +904,8 @@
           "amount": 2
         }
       ],
-      "x": 72.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 19.0
     },
     {
       "id": "euphoria:ch1_p9_q85_last_days_eliari_intel3",
@@ -940,8 +940,8 @@
           "amount": 2
         }
       ],
-      "x": 75.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 19.0
     },
     {
       "id": "euphoria:ch1_p9_q85_last_days_eliari_intel4",
@@ -966,8 +966,8 @@
           "amount": 1
         }
       ],
-      "x": 78.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 19.0
     },
     {
       "id": "euphoria:ch1_p9_q85_last_days_eliari_gather1",
@@ -992,8 +992,8 @@
           "amount": 1
         }
       ],
-      "x": 69.0,
-      "y": -2.0
+      "x": 0.0,
+      "y": 18.0
     },
     {
       "id": "euphoria:ch1_p9_q85_last_days_eliari_craft1",
@@ -1029,16 +1029,16 @@
           "amount": 2
         }
       ],
-      "x": 81.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 19.0
     },
     {
       "id": "euphoria:ch1_p9_q85_last_days_eliari",
       "title": "Последние дни Элиари",
       "subtitle": "The Last Days of the Eliari",
       "icon": "minecraft:lectern",
-      "x": 84.0,
-      "y": 0.0,
+      "x": 15.0,
+      "y": 19.0,
       "dependencies": [
         "euphoria:ch1_p9_q85_last_days_eliari_craft1"
       ],
@@ -1098,8 +1098,8 @@
           "amount": 2
         }
       ],
-      "x": 87.0,
-      "y": -2.0
+      "x": 0.0,
+      "y": 24.0
     },
     {
       "id": "euphoria:ch1_p9_q86_heart_of_machine_intel2",
@@ -1134,8 +1134,8 @@
           "amount": 2
         }
       ],
-      "x": 90.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 24.0
     },
     {
       "id": "euphoria:ch1_p9_q86_heart_of_machine_intel3",
@@ -1160,8 +1160,8 @@
           "amount": 1
         }
       ],
-      "x": 93.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 24.0
     },
     {
       "id": "euphoria:ch1_p9_q86_heart_of_machine_craft1",
@@ -1196,8 +1196,8 @@
           "amount": 2
         }
       ],
-      "x": 96.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 24.0
     },
     {
       "id": "euphoria:ch1_p9_q86_heart_of_machine_craft2",
@@ -1232,8 +1232,8 @@
           "amount": 2
         }
       ],
-      "x": 99.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 24.0
     },
     {
       "id": "euphoria:ch1_p9_q86_heart_of_machine_craft3",
@@ -1268,16 +1268,16 @@
           "amount": 2
         }
       ],
-      "x": 102.0,
-      "y": 0.0
+      "x": 15.0,
+      "y": 24.0
     },
     {
       "id": "euphoria:ch1_p9_q86_heart_of_machine",
       "title": "Сердце машины",
       "subtitle": "Heart of the Machine",
       "icon": "minecraft:beacon",
-      "x": 105.0,
-      "y": 0.0,
+      "x": 18.0,
+      "y": 24.0,
       "dependencies": [
         "euphoria:ch1_p9_q86_heart_of_machine_craft3"
       ],
@@ -1337,8 +1337,8 @@
           "amount": 2
         }
       ],
-      "x": 108.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 28.0
     },
     {
       "id": "euphoria:ch1_p9_q87_last_line_intel2",
@@ -1368,8 +1368,8 @@
           "amount": 2
         }
       ],
-      "x": 111.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 28.0
     },
     {
       "id": "euphoria:ch1_p9_q87_last_line_craft1",
@@ -1404,8 +1404,8 @@
           "amount": 2
         }
       ],
-      "x": 114.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 28.0
     },
     {
       "id": "euphoria:ch1_p9_q87_last_line_craft2",
@@ -1440,8 +1440,8 @@
           "amount": 2
         }
       ],
-      "x": 117.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 28.0
     },
     {
       "id": "euphoria:ch1_p9_q87_last_line_craft3",
@@ -1476,8 +1476,8 @@
           "amount": 2
         }
       ],
-      "x": 120.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 28.0
     },
     {
       "id": "euphoria:ch1_p9_q87_last_line_craft4",
@@ -1502,16 +1502,16 @@
           "amount": 1
         }
       ],
-      "x": 123.0,
-      "y": 0.0
+      "x": 15.0,
+      "y": 28.0
     },
     {
       "id": "euphoria:ch1_p9_q87_last_line",
       "title": "Последний рубеж",
       "subtitle": "The Last Line",
       "icon": "minecraft:armor_stand",
-      "x": 126.0,
-      "y": 0.0,
+      "x": 18.0,
+      "y": 28.0,
       "dependencies": [
         "euphoria:ch1_p9_q87_last_line_craft4"
       ],
@@ -1561,8 +1561,8 @@
           "amount": 1
         }
       ],
-      "x": 129.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 32.0
     },
     {
       "id": "euphoria:ch1_p9_q88_last_guardian_craft1",
@@ -1597,8 +1597,8 @@
           "amount": 2
         }
       ],
-      "x": 132.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 32.0
     },
     {
       "id": "euphoria:ch1_p9_q88_last_guardian_craft2",
@@ -1633,16 +1633,16 @@
           "amount": 2
         }
       ],
-      "x": 135.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 32.0
     },
     {
       "id": "euphoria:ch1_p9_q88_last_guardian",
       "title": "Последний хранитель",
       "subtitle": "The Last Guardian",
       "icon": "minecraft:netherite_sword",
-      "x": 138.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 32.0,
       "dependencies": [
         "euphoria:ch1_p9_q88_last_guardian_craft2"
       ],
@@ -1707,8 +1707,8 @@
           "amount": 2
         }
       ],
-      "x": 141.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 36.0
     },
     {
       "id": "euphoria:ch1_p9_q89_right_to_know_craft1",
@@ -1743,8 +1743,8 @@
           "amount": 2
         }
       ],
-      "x": 144.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 36.0
     },
     {
       "id": "euphoria:ch1_p9_q89_right_to_know_craft2",
@@ -1779,8 +1779,8 @@
           "amount": 2
         }
       ],
-      "x": 147.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 36.0
     },
     {
       "id": "euphoria:ch1_p9_q89_right_to_know_craft3",
@@ -1810,16 +1810,16 @@
           "amount": 2
         }
       ],
-      "x": 150.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 36.0
     },
     {
       "id": "euphoria:ch1_p9_q89_right_to_know",
       "title": "Право на знание",
       "subtitle": "The Right to Know",
       "icon": "minecraft:heart_of_the_sea",
-      "x": 153.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 36.0,
       "dependencies": [
         "euphoria:ch1_p9_q89_right_to_know_craft3"
       ],
@@ -1879,8 +1879,8 @@
           "amount": 2
         }
       ],
-      "x": 156.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 40.0
     },
     {
       "id": "euphoria:ch1_p9_q90_day_everything_changed_intel2",
@@ -1915,8 +1915,8 @@
           "amount": 2
         }
       ],
-      "x": 159.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 40.0
     },
     {
       "id": "euphoria:ch1_p9_q90_day_everything_changed_craft1",
@@ -1951,8 +1951,8 @@
           "amount": 2
         }
       ],
-      "x": 162.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 40.0
     },
     {
       "id": "euphoria:ch1_p9_q90_day_everything_changed_craft2",
@@ -1987,8 +1987,8 @@
           "amount": 2
         }
       ],
-      "x": 165.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 40.0
     },
     {
       "id": "euphoria:ch1_p9_q90_day_everything_changed_craft3",
@@ -2013,8 +2013,8 @@
           "amount": 1
         }
       ],
-      "x": 168.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 40.0
     },
     {
       "id": "euphoria:ch1_p9_q90_day_everything_changed",
@@ -2023,8 +2023,8 @@
       "icon": "minecraft:music_disc_11",
       "shape": "diamond",
       "size": 1.25,
-      "x": 171.0,
-      "y": 0.0,
+      "x": 15.0,
+      "y": 40.0,
       "dependencies": [
         "euphoria:ch1_p9_q90_day_everything_changed_craft3"
       ],
@@ -2057,8 +2057,8 @@
       "subtitle": "An Ordinary Life",
       "icon": "minecraft:flower_pot",
       "shape": "square",
-      "x": 87.0,
-      "y": 0.0,
+      "x": 0.0,
+      "y": 44.0,
       "dependencies": [
         "euphoria:ch1_p9_q85_last_days_eliari"
       ],
@@ -2104,8 +2104,8 @@
       "subtitle": "The Unfinished Experiment",
       "icon": "minecraft:glow_berries",
       "shape": "square",
-      "x": 69.0,
-      "y": 2.0,
+      "x": 2.5,
+      "y": 44.0,
       "dependencies": [
         "euphoria:ch1_p9_q84_protocol_breach"
       ],
@@ -2156,8 +2156,8 @@
       "subtitle": "The Evacuation Order",
       "icon": "minecraft:paper",
       "shape": "square",
-      "x": 87.0,
-      "y": 2.0,
+      "x": 5.0,
+      "y": 44.0,
       "dependencies": [
         "euphoria:ch1_p9_q85_last_days_eliari"
       ],
@@ -2208,8 +2208,8 @@
       "subtitle": "The Machine That Remembers",
       "icon": "minecraft:iron_golem_spawn_egg",
       "shape": "square",
-      "x": 108.0,
-      "y": 1.0,
+      "x": 7.5,
+      "y": 44.0,
       "dependencies": [
         "euphoria:ch1_p9_q86_heart_of_machine"
       ],
@@ -2260,8 +2260,8 @@
       "subtitle": "The Zero Record",
       "icon": "minecraft:music_disc_13",
       "shape": "square",
-      "x": 174.0,
-      "y": 0.0,
+      "x": 10.0,
+      "y": 44.0,
       "dependencies": [
         "euphoria:ch1_p9_q90_day_everything_changed"
       ],
@@ -2301,5 +2301,123 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "За порогом",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Забытые лаборатории",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Голос мёртвого комплекса",
+      "x": -1.0,
+      "y": 7.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Нарушение протокола",
+      "x": -1.0,
+      "y": 11.0,
+      "w": 17.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Последние дни Элиари",
+      "x": -1.0,
+      "y": 17.0,
+      "w": 17.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Сердце машины",
+      "x": -1.0,
+      "y": 23.0,
+      "w": 20.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Последний рубеж",
+      "x": -1.0,
+      "y": 27.0,
+      "w": 20.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Последний хранитель",
+      "x": -1.0,
+      "y": 31.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Право на знание",
+      "x": -1.0,
+      "y": 35.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "День, когда всё изменилось",
+      "x": -1.0,
+      "y": 39.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Обычная жизнь",
+      "x": -1.0,
+      "y": 43.0,
+      "w": 12.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:campfire",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

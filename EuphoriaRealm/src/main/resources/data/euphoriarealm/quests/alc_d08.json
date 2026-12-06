@@ -11,7 +11,7 @@
       "subtitle": "Grain Base",
       "icon": "minecraft:wheat",
       "x": 0.0,
-      "y": -1.75,
+      "y": 0.0,
       "shape": "circle",
       "size": 1.25,
       "description": [
@@ -52,7 +52,7 @@
       "title": "Фруктовая основа",
       "subtitle": "Fruit Base",
       "icon": "minecraft:apple",
-      "x": 0.0,
+      "x": 2.5,
       "y": 0.0,
       "description": [
         "Фруктовые дистилляты на колонне - основа для настоек и пустынной основы.",
@@ -93,8 +93,8 @@
       "title": "Виноградная основа",
       "subtitle": "Grape Base",
       "icon": "minecraft:sweet_berries",
-      "x": 0.0,
-      "y": 1.75,
+      "x": 5.0,
+      "y": 0.0,
       "description": [
         "Виноградный дистиллят для выдержанных напитков.",
         "",
@@ -134,8 +134,8 @@
       "title": "Травяной сбор",
       "subtitle": "Herb Gathering",
       "icon": "minecraft:fern",
-      "x": 2.0,
-      "y": -2.625,
+      "x": 7.5,
+      "y": 0.0,
       "description": [
         "Травница Зинаида Горечь показывает травяной склон: можжевельник, анис, полынь.",
         "",
@@ -185,8 +185,8 @@
       "title": "Можжевеловый настой",
       "subtitle": "Juniper Infusion",
       "icon": "minecraft:spruce_sapling",
-      "x": 4.0,
-      "y": -1.75,
+      "x": 10.0,
+      "y": 0.0,
       "description": [
         "Можжевельник в зерновой основе, затем повторная перегонка.",
         "",
@@ -229,7 +229,7 @@
       "title": "Анисовая основа",
       "subtitle": "Anise Base",
       "icon": "minecraft:fern",
-      "x": 4.0,
+      "x": 12.5,
       "y": 0.0,
       "description": [
         "Анис даёт пряную основу для крепких напитков Пади.",
@@ -268,8 +268,8 @@
       "title": "Тростниковый дистиллят",
       "subtitle": "Cane Spirit",
       "icon": "minecraft:sugar_cane",
-      "x": 2.0,
-      "y": -0.875,
+      "x": 15.0,
+      "y": 0.0,
       "description": [
         "Сахарный тростник с выгона - сырьё для отдельной категории.",
         "",
@@ -317,8 +317,8 @@
       "title": "Пустынная основа",
       "subtitle": "Desert Base",
       "icon": "minecraft:cactus",
-      "x": 2.0,
-      "y": 0.875,
+      "x": 0.0,
+      "y": 4.0,
       "description": [
         "Зинаида привозит отросток «пустынного сердца» - сочного растения с юга. Его сердцевина даёт необычную основу.",
         "",
@@ -361,8 +361,8 @@
       "title": "Горький настой",
       "subtitle": "Bitter Infusion",
       "icon": "minecraft:fern",
-      "x": 4.0,
-      "y": 1.75,
+      "x": 2.5,
+      "y": 4.0,
       "description": [
         "Полынь и травы дают горький настой. Его добавляют по капле.",
         "",
@@ -400,8 +400,8 @@
       "title": "Ягодная настойка",
       "subtitle": "Berry Infusion",
       "icon": "minecraft:sweet_berries",
-      "x": 2.0,
-      "y": 2.625,
+      "x": 5.0,
+      "y": 4.0,
       "description": [
         "Ягоды сада на фруктовой основе.",
         "",
@@ -439,8 +439,8 @@
       "title": "Ликёрная основа",
       "subtitle": "Liqueur Base",
       "icon": "minecraft:sugar",
-      "x": 6.0,
-      "y": -0.875,
+      "x": 7.5,
+      "y": 4.0,
       "description": [
         "Сироп из мёда и сахара смешивают с настоем в механическом смесителе.",
         "",
@@ -484,8 +484,8 @@
       "title": "Сливочный ликёр",
       "subtitle": "Cream Liqueur",
       "icon": "minecraft:milk_bucket",
-      "x": 8.0,
-      "y": -1.75,
+      "x": 10.0,
+      "y": 4.0,
       "description": [
         "Сливки и мёд на ликёрной основе. Храниться долго не может.",
         "",
@@ -526,8 +526,8 @@
       "title": "Кофейный ликёр",
       "subtitle": "Coffee Liqueur",
       "icon": "minecraft:cocoa_beans",
-      "x": 8.0,
-      "y": 0.0,
+      "x": 12.5,
+      "y": 4.0,
       "description": [
         "Горный кофейник дал первые зёрна. Их обжаривают и настаивают.",
         "",
@@ -570,8 +570,8 @@
       "title": "Ореховый ликёр",
       "subtitle": "Nut Liqueur",
       "icon": "minecraft:brown_dye",
-      "x": 8.0,
-      "y": 1.75,
+      "x": 15.0,
+      "y": 4.0,
       "description": [
         "Лещина даёт ореховый ликёр.",
         "",
@@ -614,8 +614,8 @@
       "title": "Шесть крепких",
       "subtitle": "Six Spirits",
       "icon": "minecraft:glass_bottle",
-      "x": 6.0,
-      "y": 0.875,
+      "x": 0.0,
+      "y": 8.0,
       "description": [
         "Фёдор Обозов берёт на пробу набор из шести крепких напитков разных основ.",
         "",
@@ -672,8 +672,8 @@
       "title": "Мастер крепкого",
       "subtitle": "Spirits Master",
       "icon": "minecraft:enchanted_book",
-      "x": 10.0,
-      "y": 0.0,
+      "x": 2.5,
+      "y": 8.0,
       "shape": "circle",
       "size": 1.25,
       "description": [
@@ -721,5 +721,43 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Зерновая основа",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    },
+    {
+      "title": "Пустынная основа",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    },
+    {
+      "title": "Шесть крепких",
+      "x": -1.0,
+      "y": 7.0,
+      "w": 4.5,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:wheat",
+    "alpha": 0.07,
+    "tile": 3.0
+  }
 }

@@ -29,7 +29,7 @@
         }
       ],
       "x": 0.0,
-      "y": -6.0
+      "y": 2.0
     },
     {
       "id": "euphoria:ch2_a2_s10_mineral_collector_gather1",
@@ -66,7 +66,7 @@
         }
       ],
       "x": 0.0,
-      "y": -8.0
+      "y": 0.0
     },
     {
       "id": "euphoria:ch2_a2_s10_mineral_collector_craft1",
@@ -103,7 +103,7 @@
         }
       ],
       "x": 3.0,
-      "y": -3.0
+      "y": 1.0
     },
     {
       "id": "euphoria:ch2_a2_s10_mineral_collector_craft2",
@@ -129,7 +129,7 @@
         }
       ],
       "x": 6.0,
-      "y": -3.0
+      "y": 1.0
     },
     {
       "id": "euphoria:ch2_a2_s10_mineral_collector",
@@ -137,7 +137,7 @@
       "subtitle": "The Mineral Collector",
       "icon": "minecraft:bookshelf",
       "x": 9.0,
-      "y": -2.0,
+      "y": 1.0,
       "description": [
         "Ирина Лемешева восстанавливает эталонную коллекцию пород и минералов округа. Соберите 16 разных образцов геологическим молотком, изготовьте каталожный шкаф и карточки и определите класс каждого образца.",
         "",
@@ -194,7 +194,7 @@
         }
       ],
       "x": 0.0,
-      "y": -2.0
+      "y": 8.0
     },
     {
       "id": "euphoria:ch2_a2_s11_abandoned_adit_intel2",
@@ -220,7 +220,7 @@
         }
       ],
       "x": 3.0,
-      "y": -1.0
+      "y": 7.0
     },
     {
       "id": "euphoria:ch2_a2_s11_abandoned_adit_gather1",
@@ -257,7 +257,7 @@
         }
       ],
       "x": 0.0,
-      "y": -4.0
+      "y": 6.0
     },
     {
       "id": "euphoria:ch2_a2_s11_abandoned_adit_craft1",
@@ -294,7 +294,7 @@
         }
       ],
       "x": 6.0,
-      "y": -1.0
+      "y": 7.0
     },
     {
       "id": "euphoria:ch2_a2_s11_abandoned_adit_craft2",
@@ -325,7 +325,7 @@
         }
       ],
       "x": 9.0,
-      "y": 0.0
+      "y": 7.0
     },
     {
       "id": "euphoria:ch2_a2_s11_abandoned_adit",
@@ -333,7 +333,7 @@
       "subtitle": "The Abandoned Adit",
       "icon": "minecraft:lantern",
       "x": 12.0,
-      "y": -1.0,
+      "y": 7.0,
       "description": [
         "Прохор и Савелий хотят вернуть архив старой штольни, закрытой после обвала. Получите разрешение Ирины, подготовьте крепь и свет, вскройте устье и пройдите до нарядной камеры - кровля ненадёжна.",
         "",
@@ -385,7 +385,7 @@
         }
       ],
       "x": 0.0,
-      "y": 2.0
+      "y": 14.0
     },
     {
       "id": "euphoria:ch2_a2_s12_safety_underground_gather1",
@@ -430,7 +430,7 @@
         }
       ],
       "x": 0.0,
-      "y": 0.0
+      "y": 12.0
     },
     {
       "id": "euphoria:ch2_a2_s12_safety_underground_gather2",
@@ -459,7 +459,7 @@
         }
       ],
       "x": 3.0,
-      "y": 1.0
+      "y": 13.0
     },
     {
       "id": "euphoria:ch2_a2_s12_safety_underground_craft1",
@@ -496,7 +496,7 @@
         }
       ],
       "x": 6.0,
-      "y": 1.0
+      "y": 13.0
     },
     {
       "id": "euphoria:ch2_a2_s12_safety_underground_craft2",
@@ -532,7 +532,7 @@
         }
       ],
       "x": 9.0,
-      "y": 2.0
+      "y": 13.0
     },
     {
       "id": "euphoria:ch2_a2_s12_safety_underground_craft3",
@@ -558,7 +558,7 @@
         }
       ],
       "x": 12.0,
-      "y": 1.0
+      "y": 13.0
     },
     {
       "id": "euphoria:ch2_a2_s12_safety_underground",
@@ -566,7 +566,7 @@
       "subtitle": "Safety Underground",
       "icon": "minecraft:oak_log",
       "x": 15.0,
-      "y": 0.0,
+      "y": 13.0,
       "description": [
         "В угольной дудке Прохора после дождей повреждена крепь. Найдите три опасных участка и устраните каждую причину, восстановите освещение и запасной выход и пройдите с Прохором проверку.",
         "",
@@ -618,7 +618,7 @@
         }
       ],
       "x": 0.0,
-      "y": 6.0
+      "y": 20.0
     },
     {
       "id": "euphoria:ch2_a2_s13_broken_hoist_gather1",
@@ -647,7 +647,7 @@
         }
       ],
       "x": 0.0,
-      "y": 4.0
+      "y": 18.0
     },
     {
       "id": "euphoria:ch2_a2_s13_broken_hoist_craft1",
@@ -684,7 +684,7 @@
         }
       ],
       "x": 3.0,
-      "y": 3.0
+      "y": 19.0
     },
     {
       "id": "euphoria:ch2_a2_s13_broken_hoist",
@@ -692,7 +692,7 @@
       "subtitle": "The Broken Hoist",
       "icon": "minecraft:chain",
       "x": 6.0,
-      "y": 3.0,
+      "y": 19.0,
       "description": [
         "Посёлковый грузовой подъёмник сломан: у каната лопнула прядь. Осмотрите узлы ключом, определите настоящую неисправность, изготовьте замену и проведите испытания с грузом и тормозом.",
         "",
@@ -727,8 +727,8 @@
       "title": "Угольная пыль",
       "subtitle": "Coal Dust",
       "icon": "minecraft:coal",
-      "x": 0.0,
-      "y": 8.0,
+      "x": 8.5,
+      "y": 18.0,
       "description": [
         "Там, где идёт уголь, скапливается угольная пыль и становится опасной. Соберите пыль, найдите ей применение и наладьте защиту переработки.",
         "",
@@ -784,5 +784,53 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Коллекционер минералов",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 11.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Заброшенная штольня",
+      "x": -1.0,
+      "y": 5.0,
+      "w": 14.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Подземная безопасность",
+      "x": -1.0,
+      "y": 11.0,
+      "w": 17.0,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    },
+    {
+      "title": "Сломанный подъёмник",
+      "x": -1.0,
+      "y": 17.0,
+      "w": 10.5,
+      "h": 4.0,
+      "fill": "#1A4A5A74",
+      "borderItem": "minecraft:iron_nugget",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:iron_ingot",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

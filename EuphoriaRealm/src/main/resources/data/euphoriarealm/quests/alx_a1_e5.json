@@ -52,7 +52,7 @@
       "title": "Незнакомый символ",
       "subtitle": "An Unknown Symbol",
       "icon": "minecraft:flow_banner_pattern",
-      "x": 2.0,
+      "x": 2.5,
       "y": 0.0,
       "description": [
         "На вещах семьи повторяется один символ. Алексия не помнит его значения, но узнаёт очертания.",
@@ -91,7 +91,7 @@
       "title": "История одного знака",
       "subtitle": "The Story of a Sign",
       "icon": "minecraft:loom",
-      "x": 4.0,
+      "x": 5.0,
       "y": 0.0,
       "description": [
         "Эдрик и Селена помогают понять, что символ - семейный знак, принятый не в этом мире.",
@@ -130,7 +130,7 @@
       "title": "Люди из воспоминаний",
       "subtitle": "People from Memories",
       "icon": "minecraft:painting",
-      "x": 6.0,
+      "x": 7.5,
       "y": 0.0,
       "description": [
         "Образы родных становятся яснее. Алексия начинает различать отдельных людей, пусть пока без имён.",
@@ -169,7 +169,7 @@
       "title": "Тепло родного дома",
       "subtitle": "The Warmth of Home",
       "icon": "minecraft:campfire",
-      "x": 8.0,
+      "x": 10.0,
       "y": 0.0,
       "description": [
         "Приходит тёплое воспоминание: дом, где её любили. Оно и греет, и причиняет боль.",
@@ -208,7 +208,7 @@
       "title": "Слова, которые остались",
       "subtitle": "The Words That Stayed",
       "icon": "minecraft:written_book",
-      "x": 10.0,
+      "x": 12.5,
       "y": 0.0,
       "description": [
         "Алексия вспоминает несколько фраз, сказанных ей родными. Они - всё, что осталось от их голосов.",
@@ -247,7 +247,7 @@
       "title": "Письмо семье",
       "subtitle": "A Letter to Family",
       "icon": "minecraft:writable_book",
-      "x": 12.0,
+      "x": 15.0,
       "y": 0.0,
       "description": [
         "Алексия хочет написать письмо родным, даже не зная, живы ли они. Игрок помогает ей собраться с мыслями.",
@@ -289,8 +289,8 @@
       "title": "За пределами известных земель",
       "subtitle": "Beyond Known Lands",
       "icon": "minecraft:filled_map",
-      "x": 14.0,
-      "y": 0.0,
+      "x": 0.0,
+      "y": 4.0,
       "description": [
         "Все следы семьи ведут за край известных земель - туда, куда обычные дороги не доходят.",
         "",
@@ -328,8 +328,8 @@
       "title": "Неизвестная традиция",
       "subtitle": "An Unknown Custom",
       "icon": "minecraft:flower_banner_pattern",
-      "x": 16.0,
-      "y": 0.0,
+      "x": 2.5,
+      "y": 4.0,
       "description": [
         "В воспоминаниях Алексии оживает обычай, незнакомый этому миру. Он связан с её родным краем.",
         "",
@@ -367,8 +367,8 @@
       "title": "Семья, которую предстоит найти",
       "subtitle": "The Family Yet to Find",
       "icon": "minecraft:compass",
-      "x": 18.0,
-      "y": 0.0,
+      "x": 5.0,
+      "y": 4.0,
       "shape": "circle",
       "size": 1.25,
       "description": [
@@ -403,5 +403,33 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Семейный след",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    },
+    {
+      "title": "За пределами известных земель",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:writable_book",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

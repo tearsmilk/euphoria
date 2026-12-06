@@ -52,7 +52,7 @@
       "title": "Следы магической энергии",
       "subtitle": "Traces of Magic",
       "icon": "minecraft:glowstone_dust",
-      "x": 2.0,
+      "x": 2.5,
       "y": 0.0,
       "description": [
         "В найденных местах остаются следы магической энергии. Игрок учится их замечать, не владея магией.",
@@ -91,7 +91,7 @@
       "title": "Символы другого мира",
       "subtitle": "Symbols of Another World",
       "icon": "minecraft:enchanting_table",
-      "x": 4.0,
+      "x": 5.0,
       "y": 0.0,
       "description": [
         "Семейный знак оказывается частью письма другого мира. Эти символы нигде в обычном мире не встречаются.",
@@ -130,7 +130,7 @@
       "title": "Знакомый свет",
       "subtitle": "A Familiar Light",
       "icon": "minecraft:soul_lantern",
-      "x": 6.0,
+      "x": 7.5,
       "y": 0.0,
       "description": [
         "Алексия узнаёт особый свет, который помнит с детства. Такой свет бывает только в её родном краю.",
@@ -169,7 +169,7 @@
       "title": "Человек, знающий больше",
       "subtitle": "The One Who Knows More",
       "icon": "minecraft:ender_eye",
-      "x": 8.0,
+      "x": 10.0,
       "y": 0.0,
       "description": [
         "Есть тот, кто понимает межмировые явления, - магический NPC Нем Арун. К нему и стоит обратиться.",
@@ -208,7 +208,7 @@
       "title": "Разговор о невозможном",
       "subtitle": "A Talk of the Impossible",
       "icon": "minecraft:amethyst_cluster",
-      "x": 10.0,
+      "x": 12.5,
       "y": 0.0,
       "description": [
         "Нем Арун подтверждает: Алексия родом из другого мира, из Нифльхейма. Для обычного мира это звучит невозможно.",
@@ -247,7 +247,7 @@
       "title": "Воспоминание о городе",
       "subtitle": "A Memory of the City",
       "icon": "minecraft:lodestone",
-      "x": 12.0,
+      "x": 15.0,
       "y": 0.0,
       "description": [
         "При словах о Нифльхейме у Алексии оживает образ города - улицы, башни, свет над крышами.",
@@ -286,8 +286,8 @@
       "title": "Город без карты",
       "subtitle": "The City Off the Map",
       "icon": "minecraft:filled_map",
-      "x": 14.0,
-      "y": 0.0,
+      "x": 0.0,
+      "y": 4.0,
       "description": [
         "Город Алексии нельзя найти на обычных картах. Он существует за границей известного мира.",
         "",
@@ -325,8 +325,8 @@
       "title": "Последнее сомнение",
       "subtitle": "The Last Doubt",
       "icon": "minecraft:amethyst_shard",
-      "x": 16.0,
-      "y": 0.0,
+      "x": 2.5,
+      "y": 4.0,
       "description": [
         "Перед решающим шагом Алексия сомневается: готова ли она узнать всё до конца? Игрок помогает ей решиться.",
         "",
@@ -364,8 +364,8 @@
       "title": "След Нифльхейма",
       "subtitle": "The Trail of Niflheim",
       "icon": "minecraft:respawn_anchor",
-      "x": 18.0,
-      "y": 0.0,
+      "x": 5.0,
+      "y": 4.0,
       "shape": "circle",
       "size": 1.25,
       "description": [
@@ -400,5 +400,33 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "За гранью обычного",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    },
+    {
+      "title": "Город без карты",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:writable_book",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

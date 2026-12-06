@@ -91,7 +91,7 @@
           "amount": 2
         }
       ],
-      "x": 3.0,
+      "x": 2.5,
       "y": 0.0
     },
     {
@@ -122,7 +122,7 @@
           "amount": 2
         }
       ],
-      "x": 6.0,
+      "x": 5.5,
       "y": 0.0
     },
     {
@@ -158,7 +158,7 @@
           "amount": 2
         }
       ],
-      "x": 9.0,
+      "x": 8.5,
       "y": 0.0
     },
     {
@@ -166,7 +166,7 @@
       "title": "Дорога между поселениями",
       "subtitle": "The Road Between",
       "icon": "minecraft:minecart",
-      "x": 12.0,
+      "x": 11.5,
       "y": 0.0,
       "dependencies": [
         "euphoria:ch1_p2_q12_road_between_craft1"
@@ -197,8 +197,8 @@
       "title": "Новые лица",
       "subtitle": "New Faces",
       "icon": "minecraft:emerald",
-      "x": 15.0,
-      "y": -1.0,
+      "x": 14.0,
+      "y": 0.0,
       "dependencies": [
         "euphoria:ch1_p2_q12_road_between"
       ],
@@ -281,8 +281,8 @@
           "amount": 2
         }
       ],
-      "x": 18.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p2_q14_other_troubles_intel2",
@@ -307,8 +307,8 @@
           "amount": 1
         }
       ],
-      "x": 21.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p2_q14_other_troubles_craft1",
@@ -338,16 +338,16 @@
           "amount": 2
         }
       ],
-      "x": 24.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p2_q14_other_troubles",
       "title": "Чужие заботы",
       "subtitle": "Other People's Troubles",
       "icon": "minecraft:bundle",
-      "x": 27.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 4.0,
       "dependencies": [
         "euphoria:ch1_p2_q14_other_troubles_craft1"
       ],
@@ -377,8 +377,8 @@
       "title": "Несовпадающие истории",
       "subtitle": "Stories That Don't Agree",
       "icon": "minecraft:book",
-      "x": 30.0,
-      "y": 0.0,
+      "x": 11.5,
+      "y": 4.0,
       "dependencies": [
         "euphoria:ch1_p2_q14_other_troubles"
       ],
@@ -428,8 +428,8 @@
       "title": "Следы на дороге",
       "subtitle": "Tracks on the Road",
       "icon": "minecraft:leather_boots",
-      "x": 33.0,
-      "y": -1.0,
+      "x": 14.0,
+      "y": 4.0,
       "dependencies": [
         "euphoria:ch1_p2_q15_stories_disagree"
       ],
@@ -484,8 +484,8 @@
       "title": "Забытое место",
       "subtitle": "A Forgotten Place",
       "icon": "minecraft:mossy_stone_bricks",
-      "x": 36.0,
-      "y": 1.0,
+      "x": 0.0,
+      "y": 8.0,
       "dependencies": [
         "euphoria:ch1_p2_q16_tracks_on_road"
       ],
@@ -558,8 +558,8 @@
           "amount": 1
         }
       ],
-      "x": 39.0,
-      "y": 0.0
+      "x": 2.5,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p2_q18_should_not_be_craft1",
@@ -594,8 +594,8 @@
           "amount": 2
         }
       ],
-      "x": 42.0,
-      "y": 0.0
+      "x": 5.5,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p2_q18_should_not_be_craft2",
@@ -625,16 +625,16 @@
           "amount": 2
         }
       ],
-      "x": 45.0,
-      "y": 0.0
+      "x": 8.5,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p2_q18_should_not_be",
       "title": "То, чего здесь быть не должно",
       "subtitle": "What Should Not Be Here",
       "icon": "minecraft:echo_shard",
-      "x": 48.0,
-      "y": 0.0,
+      "x": 11.5,
+      "y": 8.0,
       "dependencies": [
         "euphoria:ch1_p2_q18_should_not_be_craft2"
       ],
@@ -682,8 +682,8 @@
           "amount": 1
         }
       ],
-      "x": 51.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch1_p2_q19_locals_answers_craft1",
@@ -708,16 +708,16 @@
           "amount": 1
         }
       ],
-      "x": 54.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch1_p2_q19_locals_answers",
       "title": "Ответы местных",
       "subtitle": "The Locals' Answers",
       "icon": "minecraft:bell",
-      "x": 57.0,
-      "y": 0.0,
+      "x": 6.0,
+      "y": 12.0,
       "dependencies": [
         "euphoria:ch1_p2_q19_locals_answers_craft1"
       ],
@@ -769,8 +769,8 @@
       "icon": "minecraft:filled_map",
       "shape": "diamond",
       "size": 1.25,
-      "x": 60.0,
-      "y": 0.0,
+      "x": 8.5,
+      "y": 12.0,
       "dependencies": [
         "euphoria:ch1_p2_q19_locals_answers"
       ],
@@ -826,8 +826,8 @@
       "subtitle": "Hravn's Wheel",
       "icon": "minecraft:iron_ingot",
       "shape": "square",
-      "x": 15.0,
-      "y": 1.0,
+      "x": 11.0,
+      "y": 12.0,
       "dependencies": [
         "euphoria:ch1_p2_q12_road_between"
       ],
@@ -873,8 +873,8 @@
       "subtitle": "The Missing Sign",
       "icon": "minecraft:oak_sign",
       "shape": "square",
-      "x": 18.0,
-      "y": 1.0,
+      "x": 13.5,
+      "y": 12.0,
       "dependencies": [
         "euphoria:ch1_p2_q13_new_faces"
       ],
@@ -920,8 +920,8 @@
       "subtitle": "Tovi's Debt",
       "icon": "minecraft:bundle",
       "shape": "square",
-      "x": 33.0,
-      "y": 1.0,
+      "x": 16.0,
+      "y": 12.0,
       "dependencies": [
         "euphoria:ch1_p2_q15_stories_disagree"
       ],
@@ -967,8 +967,8 @@
       "subtitle": "The Man with the Green Armband",
       "icon": "minecraft:lime_dye",
       "shape": "square",
-      "x": 36.0,
-      "y": -1.0,
+      "x": 0.0,
+      "y": 16.0,
       "dependencies": [
         "euphoria:ch1_p2_q16_tracks_on_road"
       ],
@@ -1010,5 +1010,63 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Продолжение путешествия",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 16.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Чужие заботы",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 16.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Забытое место",
+      "x": -1.0,
+      "y": 7.0,
+      "w": 13.5,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Ответы местных",
+      "x": -1.0,
+      "y": 11.0,
+      "w": 18.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Человек с зелёной повязкой",
+      "x": -1.0,
+      "y": 15.0,
+      "w": 2.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:campfire",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

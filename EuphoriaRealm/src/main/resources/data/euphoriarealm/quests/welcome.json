@@ -12,8 +12,8 @@
       "icon": "minecraft:writable_book",
       "shape": "circle",
       "size": 1.25,
-      "x": 0,
-      "y": 0,
+      "x": 0.0,
+      "y": 0.0,
       "description": [
         "Это книга квестов Euphoria. Она открывается клавишей G.",
         "",
@@ -36,5 +36,23 @@
       ],
       "dependencies": []
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Книга квестов",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 2.0,
+      "h": 2.0,
+      "fill": "#1A5030A0",
+      "borderItem": "minecraft:amethyst_shard",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:amethyst_shard",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

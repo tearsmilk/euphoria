@@ -152,8 +152,8 @@
           "amount": 2
         }
       ],
-      "x": 9.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p4_q32_unknown_tongue_intel2",
@@ -183,8 +183,8 @@
           "amount": 2
         }
       ],
-      "x": 12.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p4_q32_unknown_tongue_craft1",
@@ -218,8 +218,8 @@
           "amount": 2
         }
       ],
-      "x": 15.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p4_q32_unknown_tongue_craft2",
@@ -244,8 +244,8 @@
           "amount": 1
         }
       ],
-      "x": 18.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p4_q32_unknown_tongue",
@@ -254,8 +254,8 @@
       "icon": "minecraft:book",
       "shape": "square",
       "size": 1.0,
-      "x": 21.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 4.0,
       "dependencies": [
         "euphoria:ch1_p4_q32_unknown_tongue_craft2"
       ],
@@ -314,8 +314,8 @@
           "amount": 2
         }
       ],
-      "x": 24.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p4_q33_tools_craft1",
@@ -350,8 +350,8 @@
           "amount": 2
         }
       ],
-      "x": 27.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p4_q33_tools_craft2",
@@ -386,8 +386,8 @@
           "amount": 2
         }
       ],
-      "x": 30.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p4_q33_tools",
@@ -396,8 +396,8 @@
       "icon": "minecraft:brush",
       "shape": "square",
       "size": 1.0,
-      "x": 33.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 8.0,
       "dependencies": [
         "euphoria:ch1_p4_q33_tools_craft2"
       ],
@@ -454,8 +454,8 @@
           "amount": 2
         }
       ],
-      "x": 36.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch1_p4_q34_careful_hand_craft1",
@@ -490,8 +490,8 @@
           "amount": 2
         }
       ],
-      "x": 39.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch1_p4_q34_careful_hand_craft2",
@@ -526,8 +526,8 @@
           "amount": 2
         }
       ],
-      "x": 42.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch1_p4_q34_careful_hand_craft3",
@@ -552,8 +552,8 @@
           "amount": 1
         }
       ],
-      "x": 45.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch1_p4_q34_careful_hand",
@@ -562,8 +562,8 @@
       "icon": "minecraft:suspicious_sand",
       "shape": "square",
       "size": 1.0,
-      "x": 48.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 12.0,
       "dependencies": [
         "euphoria:ch1_p4_q34_careful_hand_craft3"
       ],
@@ -619,8 +619,8 @@
           "amount": 2
         }
       ],
-      "x": 51.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 16.0
     },
     {
       "id": "euphoria:ch1_p4_q35_pieces_intel2",
@@ -650,8 +650,8 @@
           "amount": 2
         }
       ],
-      "x": 54.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 16.0
     },
     {
       "id": "euphoria:ch1_p4_q35_pieces_craft1",
@@ -686,8 +686,8 @@
           "amount": 2
         }
       ],
-      "x": 57.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 16.0
     },
     {
       "id": "euphoria:ch1_p4_q35_pieces_craft2",
@@ -717,8 +717,8 @@
           "amount": 2
         }
       ],
-      "x": 60.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 16.0
     },
     {
       "id": "euphoria:ch1_p4_q35_pieces",
@@ -727,8 +727,8 @@
       "icon": "minecraft:decorated_pot",
       "shape": "square",
       "size": 1.0,
-      "x": 63.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 16.0,
       "dependencies": [
         "euphoria:ch1_p4_q35_pieces_craft2"
       ],
@@ -780,8 +780,8 @@
           "amount": 2
         }
       ],
-      "x": 66.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 20.0
     },
     {
       "id": "euphoria:ch1_p4_q36_matching_signs_craft1",
@@ -816,8 +816,8 @@
           "amount": 2
         }
       ],
-      "x": 69.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 20.0
     },
     {
       "id": "euphoria:ch1_p4_q36_matching_signs_craft2",
@@ -852,8 +852,8 @@
           "amount": 2
         }
       ],
-      "x": 72.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 20.0
     },
     {
       "id": "euphoria:ch1_p4_q36_matching_signs_craft3",
@@ -882,8 +882,8 @@
           "amount": 2
         }
       ],
-      "x": 75.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 20.0
     },
     {
       "id": "euphoria:ch1_p4_q36_matching_signs",
@@ -892,8 +892,8 @@
       "icon": "minecraft:lectern",
       "shape": "square",
       "size": 1.0,
-      "x": 78.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 20.0,
       "dependencies": [
         "euphoria:ch1_p4_q36_matching_signs_craft3"
       ],
@@ -941,8 +941,8 @@
           "amount": 1
         }
       ],
-      "x": 81.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 24.0
     },
     {
       "id": "euphoria:ch1_p4_q37_eliari_script_craft1",
@@ -977,8 +977,8 @@
           "amount": 2
         }
       ],
-      "x": 84.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 24.0
     },
     {
       "id": "euphoria:ch1_p4_q37_eliari_script_craft2",
@@ -1013,8 +1013,8 @@
           "amount": 2
         }
       ],
-      "x": 87.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 24.0
     },
     {
       "id": "euphoria:ch1_p4_q37_eliari_script_craft3",
@@ -1043,8 +1043,8 @@
           "amount": 2
         }
       ],
-      "x": 90.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 24.0
     },
     {
       "id": "euphoria:ch1_p4_q37_eliari_script",
@@ -1053,8 +1053,8 @@
       "icon": "minecraft:note_block",
       "shape": "square",
       "size": 1.0,
-      "x": 93.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 24.0,
       "dependencies": [
         "euphoria:ch1_p4_q37_eliari_script_craft3"
       ],
@@ -1111,8 +1111,8 @@
           "amount": 2
         }
       ],
-      "x": 96.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 28.0
     },
     {
       "id": "euphoria:ch1_p4_q38_lost_chronicle_intel2",
@@ -1146,8 +1146,8 @@
           "amount": 2
         }
       ],
-      "x": 99.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 28.0
     },
     {
       "id": "euphoria:ch1_p4_q38_lost_chronicle_craft1",
@@ -1182,8 +1182,8 @@
           "amount": 2
         }
       ],
-      "x": 102.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 28.0
     },
     {
       "id": "euphoria:ch1_p4_q38_lost_chronicle_craft2",
@@ -1207,8 +1207,8 @@
           "amount": 1
         }
       ],
-      "x": 105.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 28.0
     },
     {
       "id": "euphoria:ch1_p4_q38_lost_chronicle",
@@ -1217,8 +1217,8 @@
       "icon": "minecraft:bookshelf",
       "shape": "square",
       "size": 1.0,
-      "x": 108.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 28.0,
       "dependencies": [
         "euphoria:ch1_p4_q38_lost_chronicle_craft2"
       ],
@@ -1266,8 +1266,8 @@
           "amount": 1
         }
       ],
-      "x": 111.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 32.0
     },
     {
       "id": "euphoria:ch1_p4_q39_unknown_civ_craft1",
@@ -1302,8 +1302,8 @@
           "amount": 2
         }
       ],
-      "x": 114.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 32.0
     },
     {
       "id": "euphoria:ch1_p4_q39_unknown_civ_craft2",
@@ -1338,8 +1338,8 @@
           "amount": 2
         }
       ],
-      "x": 117.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 32.0
     },
     {
       "id": "euphoria:ch1_p4_q39_unknown_civ_craft3",
@@ -1373,8 +1373,8 @@
           "amount": 2
         }
       ],
-      "x": 120.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 32.0
     },
     {
       "id": "euphoria:ch1_p4_q39_unknown_civ",
@@ -1383,8 +1383,8 @@
       "icon": "minecraft:cartography_table",
       "shape": "square",
       "size": 1.0,
-      "x": 123.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 32.0,
       "dependencies": [
         "euphoria:ch1_p4_q39_unknown_civ_craft3"
       ],
@@ -1442,8 +1442,8 @@
           "amount": 2
         }
       ],
-      "x": 126.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 38.0
     },
     {
       "id": "euphoria:ch1_p4_q40_deep_signal_gather1",
@@ -1468,8 +1468,8 @@
           "amount": 1
         }
       ],
-      "x": 126.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 36.0
     },
     {
       "id": "euphoria:ch1_p4_q40_deep_signal_craft1",
@@ -1505,8 +1505,8 @@
           "amount": 2
         }
       ],
-      "x": 129.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 37.0
     },
     {
       "id": "euphoria:ch1_p4_q40_deep_signal_craft2",
@@ -1541,8 +1541,8 @@
           "amount": 2
         }
       ],
-      "x": 132.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 37.0
     },
     {
       "id": "euphoria:ch1_p4_q40_deep_signal_craft3",
@@ -1567,8 +1567,8 @@
           "amount": 1
         }
       ],
-      "x": 135.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 37.0
     },
     {
       "id": "euphoria:ch1_p4_q40_deep_signal",
@@ -1577,8 +1577,8 @@
       "icon": "minecraft:recovery_compass",
       "shape": "diamond",
       "size": 1.25,
-      "x": 138.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 37.0,
       "dependencies": [
         "euphoria:ch1_p4_q40_deep_signal_craft3"
       ],
@@ -1609,8 +1609,8 @@
       "icon": "minecraft:gold_nugget",
       "shape": "square",
       "size": 1.0,
-      "x": 81.0,
-      "y": 1.0,
+      "x": 14.5,
+      "y": 36.0,
       "dependencies": [
         "euphoria:ch1_p4_q36_matching_signs"
       ],
@@ -1661,8 +1661,8 @@
       "icon": "minecraft:written_book",
       "shape": "square",
       "size": 1.0,
-      "x": 66.0,
-      "y": 1.0,
+      "x": 0.0,
+      "y": 42.0,
       "dependencies": [
         "euphoria:ch1_p4_q35_pieces"
       ],
@@ -1718,8 +1718,8 @@
       "icon": "minecraft:charcoal",
       "shape": "square",
       "size": 1.0,
-      "x": 111.0,
-      "y": 1.0,
+      "x": 2.5,
+      "y": 42.0,
       "dependencies": [
         "euphoria:ch1_p4_q38_lost_chronicle"
       ],
@@ -1770,8 +1770,8 @@
       "icon": "minecraft:arrow",
       "shape": "square",
       "size": 1.0,
-      "x": 141.0,
-      "y": 0.0,
+      "x": 5.0,
+      "y": 42.0,
       "dependencies": [
         "euphoria:ch1_p4_q40_deep_signal"
       ],
@@ -1811,5 +1811,123 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Поиск знаний",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 8.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Незнакомый язык",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Археологические инструменты",
+      "x": -1.0,
+      "y": 7.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Осторожная работа",
+      "x": -1.0,
+      "y": 11.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Части единого целого",
+      "x": -1.0,
+      "y": 15.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Сравнение символов",
+      "x": -1.0,
+      "y": 19.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Письмена Элиари",
+      "x": -1.0,
+      "y": 23.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Потерянная история",
+      "x": -1.0,
+      "y": 27.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Неизвестная цивилизация",
+      "x": -1.0,
+      "y": 31.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Глубинный сигнал",
+      "x": -1.0,
+      "y": 35.0,
+      "w": 16.5,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Дневник Эйнара",
+      "x": -1.0,
+      "y": 41.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:campfire",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

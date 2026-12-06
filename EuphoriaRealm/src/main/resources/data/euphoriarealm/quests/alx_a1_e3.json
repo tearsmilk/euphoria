@@ -52,7 +52,7 @@
       "title": "Неизвестное происхождение",
       "subtitle": "Unknown Origin",
       "icon": "minecraft:clay_ball",
-      "x": 2.0,
+      "x": 2.5,
       "y": 0.0,
       "description": [
         "Одна из вещей Алексии сделана не местными руками. Эдрик не узнаёт ни материал, ни работу.",
@@ -91,7 +91,7 @@
       "title": "Письмо без адреса",
       "subtitle": "A Letter with No Address",
       "icon": "minecraft:paper",
-      "x": 4.0,
+      "x": 5.0,
       "y": 0.0,
       "description": [
         "Среди вещей находится письмо без адреса, написанное незнакомым почерком. Кому оно предназначалось?",
@@ -133,7 +133,7 @@
       "title": "Потерянные страницы",
       "subtitle": "The Lost Pages",
       "icon": "minecraft:book",
-      "x": 6.0,
+      "x": 7.5,
       "y": 0.0,
       "description": [
         "От письма уцелели не все страницы. Остальные нужно отыскать среди собрания Эдрика.",
@@ -175,7 +175,7 @@
       "title": "Чужие воспоминания",
       "subtitle": "Others' Memories",
       "icon": "minecraft:painting",
-      "x": 8.0,
+      "x": 10.0,
       "y": 0.0,
       "description": [
         "В записях упомянуты люди, которых Алексия будто знала. Но их лица в её памяти без имён.",
@@ -214,7 +214,7 @@
       "title": "Закрытый архив",
       "subtitle": "The Sealed Archive",
       "icon": "minecraft:iron_door",
-      "x": 10.0,
+      "x": 12.5,
       "y": 0.0,
       "description": [
         "Часть записей хранится в запертом архиве. Чтобы попасть внутрь, нужно разрешение хранителя.",
@@ -253,7 +253,7 @@
       "title": "Имя, которого не вспомнить",
       "subtitle": "A Name Unremembered",
       "icon": "minecraft:name_tag",
-      "x": 12.0,
+      "x": 15.0,
       "y": 0.0,
       "description": [
         "В архиве встречается имя, которое, возможно, принадлежало самой Алексии. Но она не чувствует отклика.",
@@ -292,8 +292,8 @@
       "title": "Предмет из другой жизни",
       "subtitle": "An Object from Another Life",
       "icon": "minecraft:gold_ingot",
-      "x": 14.0,
-      "y": 0.0,
+      "x": 0.0,
+      "y": 4.0,
       "description": [
         "В архиве хранится вещь, явно связанная с Алексией и с другим, непохожим миром.",
         "",
@@ -331,8 +331,8 @@
       "title": "Первый ясный образ",
       "subtitle": "The First Clear Image",
       "icon": "minecraft:glow_ink_sac",
-      "x": 16.0,
-      "y": 0.0,
+      "x": 2.5,
+      "y": 4.0,
       "description": [
         "Впервые воспоминание приходит чётко: дом, свет, люди рядом. Алексия понимает, что у неё была семья.",
         "",
@@ -370,8 +370,8 @@
       "title": "Нити одной истории",
       "subtitle": "Threads of One Story",
       "icon": "minecraft:string",
-      "x": 18.0,
-      "y": 0.0,
+      "x": 5.0,
+      "y": 4.0,
       "shape": "circle",
       "size": 1.25,
       "description": [
@@ -406,5 +406,33 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Хранитель старых вещей",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    },
+    {
+      "title": "Предмет из другой жизни",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:writable_book",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

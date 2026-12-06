@@ -50,7 +50,7 @@
       "title": "То, что осталось внутри",
       "subtitle": "What Remains Within",
       "icon": "minecraft:ender_pearl",
-      "x": 2.0,
+      "x": 2.5,
       "y": 0.0,
       "description": [
         "Алексия пытается понять, настоящий это образ или выдумка. Она боится довериться собственной памяти.",
@@ -89,7 +89,7 @@
       "title": "Разговор с Лиорой",
       "subtitle": "Talking to Liora",
       "icon": "minecraft:candle",
-      "x": 4.0,
+      "x": 5.0,
       "y": 0.0,
       "description": [
         "Лиора, давшая Алексии имя, лучше других поймёт, с чего начать. Игрок и Алексия идут к ней за советом.",
@@ -128,7 +128,7 @@
       "title": "Старые записи",
       "subtitle": "Old Notes",
       "icon": "minecraft:paper",
-      "x": 6.0,
+      "x": 7.5,
       "y": 0.0,
       "description": [
         "Лиора хранит старые записи о появлении Алексии. Среди них может найтись первая зацепка.",
@@ -170,7 +170,7 @@
       "title": "Возвращение к началу",
       "subtitle": "Return to the Beginning",
       "icon": "minecraft:torch",
-      "x": 8.0,
+      "x": 10.0,
       "y": 0.0,
       "description": [
         "Всё началось в подземелье, где игрок впервые встретил Алексию. Стоит вернуться туда с новым взглядом.",
@@ -209,7 +209,7 @@
       "title": "Знакомые стены",
       "subtitle": "Familiar Walls",
       "icon": "minecraft:cobblestone",
-      "x": 10.0,
+      "x": 12.5,
       "y": 0.0,
       "description": [
         "Алексия чувствует смутное узнавание в очертаниях камня, но не может вспомнить почему.",
@@ -248,7 +248,7 @@
       "title": "Оставленный след",
       "subtitle": "A Left Trace",
       "icon": "minecraft:trail_ruins_pottery_sherd",
-      "x": 12.0,
+      "x": 15.0,
       "y": 0.0,
       "description": [
         "В подземелье находится след, который Алексия могла оставить сама до потери памяти.",
@@ -290,8 +290,8 @@
       "title": "Голос из прошлого",
       "subtitle": "A Voice from the Past",
       "icon": "minecraft:note_block",
-      "x": 14.0,
-      "y": 0.0,
+      "x": 0.0,
+      "y": 4.0,
       "description": [
         "Короткий звук или напев пробуждает у Алексии обрывок голоса, который она когда-то слышала.",
         "",
@@ -329,8 +329,8 @@
       "title": "Тихий вечер",
       "subtitle": "A Quiet Evening",
       "icon": "minecraft:campfire",
-      "x": 16.0,
-      "y": 0.0,
+      "x": 2.5,
+      "y": 4.0,
       "description": [
         "Спокойный вечер у костра. Алексия впервые говорит о том, каково это - не помнить себя.",
         "",
@@ -368,8 +368,8 @@
       "title": "Решение искать дальше",
       "subtitle": "The Choice to Search On",
       "icon": "minecraft:lantern",
-      "x": 18.0,
-      "y": 0.0,
+      "x": 5.0,
+      "y": 4.0,
       "shape": "circle",
       "size": 1.25,
       "description": [
@@ -404,5 +404,33 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Неожиданное воспоминание",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    },
+    {
+      "title": "Голос из прошлого",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:writable_book",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

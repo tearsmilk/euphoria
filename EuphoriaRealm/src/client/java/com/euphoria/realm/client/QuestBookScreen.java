@@ -2,6 +2,7 @@ package com.euphoria.realm.client;
 
 import com.euphoria.realm.quest.PlayerProgress;
 import com.euphoria.realm.quest.QuestBook;
+import net.minecraft.client.gl.RenderPipelines;
 import net.minecraft.client.gui.Click;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
@@ -429,6 +430,8 @@ public class QuestBookScreen extends Screen {
             context.drawText(this.textRenderer, chapter.title, 0, 0, 0x30F2D27E, false);
             context.getMatrices().popMatrix();
 
+            renderDecor(context, chapter);
+
             Map<String, QuestBook.Quest> byId = new HashMap<>();
             for (QuestBook.Quest q : chapter.quests) {
                 byId.put(q.id, q);
@@ -528,6 +531,141 @@ public class QuestBookScreen extends Screen {
         if (s == State.LOCKED) {
             Rpg.shape(context, q.shape, cx, cy, inner, 0x9910081A);
         }
+    }
+
+    // ------------------------------------------------------------------ фон и зоны
+
+    /** Экранные координаты точки сетки (как {@link #nodeX}, но для любой клетки). */
+    private int gridX(double gx) {
+        return (int) Math.round(canvasCenterX() + (gx * GRID + this.panX) * this.zoom);
+    }
+
+    private int gridY(double gy) {
+        return (int) Math.round(canvasCenterY() + (gy * GRID + this.panY) * this.zoom);
+    }
+
+    private static float clamp01(float v) {
+        return Math.max(0.0F, Math.min(1.0F, v));
+    }
+
+    private static int parseColor(String s) {
+        if (s == null || s.isEmpty()) {
+            return 0;
+        }
+        String t = s.startsWith("#") ? s.substring(1) : s;
+        try {
+            long v = Long.parseLong(t, 16);
+            return t.length() <= 6 ? (0xFF000000 | (int) v) : (int) v;
+        } catch (NumberFormatException e) {
+            return 0;
+        }
+    }
+
+    /** Фон холста главы и оформленные зоны. Рисуется под связями и узлами. */
+    private void renderDecor(DrawContext ctx, QuestBook.Chapter ch) {
+        int cx0 = canvasX0();
+        int cy0 = top();
+        int cx1 = right();
+        int cy1 = canvasY1();
+        if (ch.background != null) {
+            QuestBook.Background bg = ch.background;
+            if ("texture".equals(bg.type) && bg.texture != null && !bg.texture.isEmpty()) {
+                drawTextureFaint(ctx, bg.texture, cx0, cy0, cx1, cy1, bg.alpha);
+            } else if (bg.item != null && !bg.item.isEmpty()) {
+                drawItemWatermark(ctx, bg.item, cx0, cy0, cx1, cy1, bg.alpha, bg.tile);
+            }
+        }
+        for (QuestBook.Region reg : ch.regions) {
+            int rx0 = gridX(reg.x);
+            int ry0 = gridY(reg.y);
+            int rx1 = gridX(reg.x + reg.w);
+            int ry1 = gridY(reg.y + reg.h);
+            if (rx1 <= cx0 || rx0 >= cx1 || ry1 <= cy0 || ry0 >= cy1) {
+                continue; // зона вне видимой области
+            }
+            int fill = parseColor(reg.fill);
+            if ((fill >>> 24) != 0) {
+                ctx.fill(rx0, ry0, rx1, ry1, fill);
+            }
+            if (reg.bgTexture != null && !reg.bgTexture.isEmpty()) {
+                drawTextureFaint(ctx, reg.bgTexture, rx0, ry0, rx1, ry1, reg.alpha);
+            } else if (reg.bgItem != null && !reg.bgItem.isEmpty()) {
+                drawItemWatermark(ctx, reg.bgItem, rx0, ry0, rx1, ry1, reg.alpha, 2.0);
+            }
+            if (reg.borderItem != null && !reg.borderItem.isEmpty()) {
+                drawItemBorder(ctx, reg.borderItem, rx0, ry0, rx1, ry1);
+            }
+            if (reg.title != null && !reg.title.isEmpty()) {
+                ctx.drawText(this.textRenderer, Text.literal(reg.title), rx0 + 6, ry0 + 4, 0xC0F2D27E, true);
+            }
+        }
+    }
+
+    private void drawItemAt(DrawContext ctx, ItemStack st, int cx, int cy, float scale) {
+        ctx.getMatrices().pushMatrix();
+        ctx.getMatrices().translate(cx, cy);
+        ctx.getMatrices().scale(scale, scale);
+        ctx.drawItem(st, -8, -8);
+        ctx.getMatrices().popMatrix();
+    }
+
+    /** Замостить область айтемом и притушить вуалью - водяной знак. */
+    private void drawItemWatermark(DrawContext ctx, String itemId, int x0, int y0, int x1, int y1,
+                                   float alpha, double tileCells) {
+        if (x1 <= x0 || y1 <= y0) {
+            return;
+        }
+        ItemStack st = icon(itemId);
+        if (st.isEmpty()) {
+            return;
+        }
+        int clipX0 = Math.max(canvasX0(), x0);
+        int clipY0 = Math.max(top(), y0);
+        int clipX1 = Math.min(right(), x1);
+        int clipY1 = Math.min(canvasY1(), y1);
+        if (clipX1 <= clipX0 || clipY1 <= clipY0) {
+            return;
+        }
+        int tile = Math.max(16, (int) Math.round(tileCells * GRID * this.zoom));
+        float sc = tile / 16.0F;
+        ctx.enableScissor(clipX0, clipY0, clipX1, clipY1);
+        for (int yy = y0; yy < y1; yy += tile) {
+            for (int xx = x0; xx < x1; xx += tile) {
+                drawItemAt(ctx, st, xx + tile / 2, yy + tile / 2, sc);
+            }
+        }
+        ctx.disableScissor();
+        int veilA = Math.round((1.0F - clamp01(alpha)) * 255.0F) & 0xFF;
+        ctx.fill(clipX0, clipY0, clipX1, clipY1, (veilA << 24) | 0x120A1E);
+    }
+
+    /** Рамка из айтема по периметру зоны (например, пшеница вокруг «пивной» ветки). */
+    private void drawItemBorder(DrawContext ctx, String itemId, int x0, int y0, int x1, int y1) {
+        ItemStack st = icon(itemId);
+        if (st.isEmpty() || x1 <= x0 || y1 <= y0) {
+            return;
+        }
+        int size = Math.max(10, (int) Math.round(0.9 * GRID * this.zoom));
+        float sc = size / 16.0F;
+        for (int x = x0; x <= x1 - size; x += size) {
+            drawItemAt(ctx, st, x + size / 2, y0 + size / 2, sc);
+            drawItemAt(ctx, st, x + size / 2, y1 - size / 2, sc);
+        }
+        for (int y = y0 + size; y <= y1 - size; y += size) {
+            drawItemAt(ctx, st, x0 + size / 2, y + size / 2, sc);
+            drawItemAt(ctx, st, x1 - size / 2, y + size / 2, sc);
+        }
+    }
+
+    private void drawTextureFaint(DrawContext ctx, String texId, int x0, int y0, int x1, int y1, float alpha) {
+        Identifier id = Identifier.tryParse(texId);
+        if (id == null || x1 <= x0 || y1 <= y0) {
+            return;
+        }
+        int a = Math.round(clamp01(alpha) * 255.0F) & 0xFF;
+        int color = (a << 24) | 0xFFFFFF;
+        ctx.drawTexture(RenderPipelines.GUI_TEXTURED, id, x0, y0, 0.0F, 0.0F,
+                x1 - x0, y1 - y0, 128, 128, 128, 128, color);
     }
 
     private static void drawLine(DrawContext context, int x1, int y1, int x2, int y2, int thickness, int color) {

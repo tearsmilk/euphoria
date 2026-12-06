@@ -217,8 +217,8 @@
           "amount": 2
         }
       ],
-      "x": 15.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p10_q92_map_of_unknown_intel2",
@@ -253,8 +253,8 @@
           "amount": 2
         }
       ],
-      "x": 18.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p10_q92_map_of_unknown_intel3",
@@ -289,8 +289,8 @@
           "amount": 2
         }
       ],
-      "x": 21.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p10_q92_map_of_unknown_craft1",
@@ -325,8 +325,8 @@
           "amount": 2
         }
       ],
-      "x": 24.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p10_q92_map_of_unknown_craft2",
@@ -356,16 +356,16 @@
           "amount": 2
         }
       ],
-      "x": 27.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p10_q92_map_of_unknown",
       "title": "Карта неизвестного",
       "subtitle": "Map of the Unknown",
       "icon": "minecraft:filled_map",
-      "x": 30.0,
-      "y": 0.0,
+      "x": 15.0,
+      "y": 4.0,
       "dependencies": [
         "euphoria:ch1_p10_q92_map_of_unknown_craft2"
       ],
@@ -420,8 +420,8 @@
           "amount": 2
         }
       ],
-      "x": 33.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p10_q93_beyond_understanding_craft1",
@@ -456,8 +456,8 @@
           "amount": 2
         }
       ],
-      "x": 36.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p10_q93_beyond_understanding_craft2",
@@ -492,8 +492,8 @@
           "amount": 2
         }
       ],
-      "x": 39.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p10_q93_beyond_understanding_craft3",
@@ -518,16 +518,16 @@
           "amount": 1
         }
       ],
-      "x": 42.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p10_q93_beyond_understanding",
       "title": "За гранью понимания",
       "subtitle": "Beyond Understanding",
       "icon": "minecraft:lantern",
-      "x": 45.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 8.0,
       "dependencies": [
         "euphoria:ch1_p10_q93_beyond_understanding_craft3"
       ],
@@ -612,8 +612,8 @@
           "amount": 2
         }
       ],
-      "x": 48.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch1_p10_q94_stranger_intel2",
@@ -648,8 +648,8 @@
           "amount": 2
         }
       ],
-      "x": 51.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch1_p10_q94_stranger_intel3",
@@ -674,8 +674,8 @@
           "amount": 1
         }
       ],
-      "x": 54.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch1_p10_q94_stranger_craft1",
@@ -710,8 +710,8 @@
           "amount": 2
         }
       ],
-      "x": 57.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch1_p10_q94_stranger_craft2",
@@ -741,16 +741,16 @@
           "amount": 2
         }
       ],
-      "x": 60.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 12.0
     },
     {
       "id": "euphoria:ch1_p10_q94_stranger",
       "title": "Незнакомец",
       "subtitle": "The Stranger",
       "icon": "minecraft:clock",
-      "x": 63.0,
-      "y": 0.0,
+      "x": 15.0,
+      "y": 12.0,
       "dependencies": [
         "euphoria:ch1_p10_q94_stranger_craft2"
       ],
@@ -810,8 +810,8 @@
           "amount": 2
         }
       ],
-      "x": 66.0,
-      "y": 1.0
+      "x": 0.0,
+      "y": 18.0
     },
     {
       "id": "euphoria:ch1_p10_q95_power_beyond_knowledge_gather1",
@@ -842,8 +842,8 @@
           "amount": 2
         }
       ],
-      "x": 66.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 16.0
     },
     {
       "id": "euphoria:ch1_p10_q95_power_beyond_knowledge_craft1",
@@ -879,8 +879,8 @@
           "amount": 2
         }
       ],
-      "x": 69.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 17.0
     },
     {
       "id": "euphoria:ch1_p10_q95_power_beyond_knowledge_craft2",
@@ -915,16 +915,16 @@
           "amount": 2
         }
       ],
-      "x": 72.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 17.0
     },
     {
       "id": "euphoria:ch1_p10_q95_power_beyond_knowledge",
       "title": "Сила за пределами знаний",
       "subtitle": "Power Beyond Knowledge",
       "icon": "minecraft:glowstone_dust",
-      "x": 75.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 17.0,
       "dependencies": [
         "euphoria:ch1_p10_q95_power_beyond_knowledge_craft2"
       ],
@@ -984,8 +984,8 @@
           "amount": 2
         }
       ],
-      "x": 78.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch1_p10_q96_beyond_reality_intel2",
@@ -1020,8 +1020,8 @@
           "amount": 2
         }
       ],
-      "x": 81.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch1_p10_q96_beyond_reality_intel3",
@@ -1056,8 +1056,8 @@
           "amount": 2
         }
       ],
-      "x": 84.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch1_p10_q96_beyond_reality_intel4",
@@ -1087,8 +1087,8 @@
           "amount": 2
         }
       ],
-      "x": 87.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch1_p10_q96_beyond_reality_craft1",
@@ -1123,8 +1123,8 @@
           "amount": 2
         }
       ],
-      "x": 90.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch1_p10_q96_beyond_reality_craft2",
@@ -1159,8 +1159,8 @@
           "amount": 2
         }
       ],
-      "x": 93.0,
-      "y": 0.0
+      "x": 15.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch1_p10_q96_beyond_reality_craft3",
@@ -1195,8 +1195,8 @@
           "amount": 2
         }
       ],
-      "x": 96.0,
-      "y": 0.0
+      "x": 18.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch1_p10_q96_beyond_reality_craft4",
@@ -1231,8 +1231,8 @@
           "amount": 2
         }
       ],
-      "x": 99.0,
-      "y": 0.0
+      "x": 21.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch1_p10_q96_beyond_reality_craft5",
@@ -1267,8 +1267,8 @@
           "amount": 2
         }
       ],
-      "x": 102.0,
-      "y": 0.0
+      "x": 24.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch1_p10_q96_beyond_reality_craft6",
@@ -1298,16 +1298,16 @@
           "amount": 2
         }
       ],
-      "x": 105.0,
-      "y": 0.0
+      "x": 27.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch1_p10_q96_beyond_reality",
       "title": "По ту сторону реальности",
       "subtitle": "Beyond Reality",
       "icon": "minecraft:blue_ice",
-      "x": 108.0,
-      "y": 0.0,
+      "x": 30.0,
+      "y": 22.0,
       "dependencies": [
         "euphoria:ch1_p10_q96_beyond_reality_craft6"
       ],
@@ -1367,8 +1367,8 @@
           "amount": 2
         }
       ],
-      "x": 111.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 26.0
     },
     {
       "id": "euphoria:ch1_p10_q97_impossible_possible_intel2",
@@ -1393,8 +1393,8 @@
           "amount": 1
         }
       ],
-      "x": 114.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 26.0
     },
     {
       "id": "euphoria:ch1_p10_q97_impossible_possible_craft1",
@@ -1429,8 +1429,8 @@
           "amount": 2
         }
       ],
-      "x": 117.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 26.0
     },
     {
       "id": "euphoria:ch1_p10_q97_impossible_possible_craft2",
@@ -1465,8 +1465,8 @@
           "amount": 2
         }
       ],
-      "x": 120.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 26.0
     },
     {
       "id": "euphoria:ch1_p10_q97_impossible_possible_craft3",
@@ -1501,16 +1501,16 @@
           "amount": 2
         }
       ],
-      "x": 123.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 26.0
     },
     {
       "id": "euphoria:ch1_p10_q97_impossible_possible",
       "title": "Невозможное становится возможным",
       "subtitle": "The Impossible Becomes Possible",
       "icon": "minecraft:cartography_table",
-      "x": 126.0,
-      "y": 0.0,
+      "x": 15.0,
+      "y": 26.0,
       "dependencies": [
         "euphoria:ch1_p10_q97_impossible_possible_craft3"
       ],
@@ -1570,8 +1570,8 @@
           "amount": 2
         }
       ],
-      "x": 129.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch1_p10_q98_one_who_stayed_intel2",
@@ -1606,8 +1606,8 @@
           "amount": 2
         }
       ],
-      "x": 132.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch1_p10_q98_one_who_stayed_intel3",
@@ -1642,8 +1642,8 @@
           "amount": 2
         }
       ],
-      "x": 135.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch1_p10_q98_one_who_stayed_intel4",
@@ -1673,8 +1673,8 @@
           "amount": 2
         }
       ],
-      "x": 138.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch1_p10_q98_one_who_stayed_craft1",
@@ -1709,8 +1709,8 @@
           "amount": 2
         }
       ],
-      "x": 141.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch1_p10_q98_one_who_stayed_craft2",
@@ -1745,8 +1745,8 @@
           "amount": 2
         }
       ],
-      "x": 144.0,
-      "y": 0.0
+      "x": 15.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch1_p10_q98_one_who_stayed_craft3",
@@ -1781,8 +1781,8 @@
           "amount": 2
         }
       ],
-      "x": 147.0,
-      "y": 0.0
+      "x": 18.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch1_p10_q98_one_who_stayed_craft4",
@@ -1817,8 +1817,8 @@
           "amount": 2
         }
       ],
-      "x": 150.0,
-      "y": 0.0
+      "x": 21.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch1_p10_q98_one_who_stayed_craft5",
@@ -1843,16 +1843,16 @@
           "amount": 1
         }
       ],
-      "x": 153.0,
-      "y": 0.0
+      "x": 24.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch1_p10_q98_one_who_stayed",
       "title": "Та, что осталась",
       "subtitle": "The One Who Stayed",
       "icon": "minecraft:candle",
-      "x": 156.0,
-      "y": 0.0,
+      "x": 27.0,
+      "y": 30.0,
       "dependencies": [
         "euphoria:ch1_p10_q98_one_who_stayed_craft5"
       ],
@@ -1912,8 +1912,8 @@
           "amount": 2
         }
       ],
-      "x": 159.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 34.0
     },
     {
       "id": "euphoria:ch1_p10_q99_not_alone_intel2",
@@ -1948,8 +1948,8 @@
           "amount": 2
         }
       ],
-      "x": 162.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 34.0
     },
     {
       "id": "euphoria:ch1_p10_q99_not_alone_intel3",
@@ -1984,8 +1984,8 @@
           "amount": 2
         }
       ],
-      "x": 165.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 34.0
     },
     {
       "id": "euphoria:ch1_p10_q99_not_alone_craft1",
@@ -2020,8 +2020,8 @@
           "amount": 2
         }
       ],
-      "x": 168.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 34.0
     },
     {
       "id": "euphoria:ch1_p10_q99_not_alone_craft2",
@@ -2056,8 +2056,8 @@
           "amount": 2
         }
       ],
-      "x": 171.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 34.0
     },
     {
       "id": "euphoria:ch1_p10_q99_not_alone_craft3",
@@ -2087,16 +2087,16 @@
           "amount": 2
         }
       ],
-      "x": 174.0,
-      "y": 0.0
+      "x": 15.0,
+      "y": 34.0
     },
     {
       "id": "euphoria:ch1_p10_q99_not_alone",
       "title": "Больше не одна",
       "subtitle": "Not Alone Anymore",
       "icon": "minecraft:name_tag",
-      "x": 177.0,
-      "y": 0.0,
+      "x": 18.0,
+      "y": 34.0,
       "dependencies": [
         "euphoria:ch1_p10_q99_not_alone_craft3"
       ],
@@ -2171,8 +2171,8 @@
           "amount": 2
         }
       ],
-      "x": 180.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 38.0
     },
     {
       "id": "euphoria:ch1_p10_q100_road_begins_intel2",
@@ -2207,8 +2207,8 @@
           "amount": 2
         }
       ],
-      "x": 183.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 38.0
     },
     {
       "id": "euphoria:ch1_p10_q100_road_begins_craft1",
@@ -2243,8 +2243,8 @@
           "amount": 2
         }
       ],
-      "x": 186.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 38.0
     },
     {
       "id": "euphoria:ch1_p10_q100_road_begins_craft2",
@@ -2279,8 +2279,8 @@
           "amount": 2
         }
       ],
-      "x": 189.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 38.0
     },
     {
       "id": "euphoria:ch1_p10_q100_road_begins_craft3",
@@ -2315,8 +2315,8 @@
           "amount": 2
         }
       ],
-      "x": 192.0,
-      "y": 0.0
+      "x": 12.0,
+      "y": 38.0
     },
     {
       "id": "euphoria:ch1_p10_q100_road_begins_craft4",
@@ -2351,8 +2351,8 @@
           "amount": 2
         }
       ],
-      "x": 195.0,
-      "y": 0.0
+      "x": 15.0,
+      "y": 38.0
     },
     {
       "id": "euphoria:ch1_p10_q100_road_begins",
@@ -2361,8 +2361,8 @@
       "icon": "minecraft:compass",
       "shape": "diamond",
       "size": 1.25,
-      "x": 198.0,
-      "y": 0.0,
+      "x": 18.0,
+      "y": 38.0,
       "dependencies": [
         "euphoria:ch1_p10_q100_road_begins_craft4"
       ],
@@ -2389,5 +2389,113 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Наследие Элиари",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Карта неизвестного",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "За гранью понимания",
+      "x": -1.0,
+      "y": 7.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Незнакомец",
+      "x": -1.0,
+      "y": 11.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Сила за пределами знаний",
+      "x": -1.0,
+      "y": 15.0,
+      "w": 11.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "По ту сторону реальности",
+      "x": -1.0,
+      "y": 21.0,
+      "w": 32.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Невозможное становится возможным",
+      "x": -1.0,
+      "y": 25.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Та, что осталась",
+      "x": -1.0,
+      "y": 29.0,
+      "w": 29.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Больше не одна",
+      "x": -1.0,
+      "y": 33.0,
+      "w": 20.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Начало пути",
+      "x": -1.0,
+      "y": 37.0,
+      "w": 20.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:campfire",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }

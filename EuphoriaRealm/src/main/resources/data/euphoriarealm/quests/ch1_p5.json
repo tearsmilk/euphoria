@@ -199,8 +199,8 @@
           "amount": 2
         }
       ],
-      "x": 15.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p5_q42_dry_sinkhole_intel2",
@@ -224,8 +224,8 @@
           "amount": 1
         }
       ],
-      "x": 18.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p5_q42_dry_sinkhole_craft1",
@@ -259,8 +259,8 @@
           "amount": 2
         }
       ],
-      "x": 21.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p5_q42_dry_sinkhole_craft2",
@@ -289,8 +289,8 @@
           "amount": 2
         }
       ],
-      "x": 24.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 4.0
     },
     {
       "id": "euphoria:ch1_p5_q42_dry_sinkhole",
@@ -298,8 +298,8 @@
       "subtitle": "The Dry Sinkhole",
       "icon": "minecraft:lead",
       "shape": "square",
-      "x": 27.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 4.0,
       "dependencies": [
         "euphoria:ch1_p5_q42_dry_sinkhole_craft2"
       ],
@@ -356,8 +356,8 @@
           "amount": 2
         }
       ],
-      "x": 30.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 10.0
     },
     {
       "id": "euphoria:ch1_p5_q43_crystal_depths_gather1",
@@ -382,8 +382,8 @@
           "amount": 1
         }
       ],
-      "x": 30.0,
-      "y": -2.0
+      "x": 0.0,
+      "y": 8.0
     },
     {
       "id": "euphoria:ch1_p5_q43_crystal_depths_craft1",
@@ -418,8 +418,8 @@
           "amount": 2
         }
       ],
-      "x": 33.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 9.0
     },
     {
       "id": "euphoria:ch1_p5_q43_crystal_depths",
@@ -427,8 +427,8 @@
       "subtitle": "The Crystal Depths",
       "icon": "minecraft:amethyst_shard",
       "shape": "square",
-      "x": 36.0,
-      "y": 0.0,
+      "x": 6.0,
+      "y": 9.0,
       "dependencies": [
         "euphoria:ch1_p5_q43_crystal_depths_craft1"
       ],
@@ -488,8 +488,8 @@
           "amount": 2
         }
       ],
-      "x": 39.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 14.0
     },
     {
       "id": "euphoria:ch1_p5_q44_ancient_workings_intel2",
@@ -518,8 +518,8 @@
           "amount": 2
         }
       ],
-      "x": 42.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 14.0
     },
     {
       "id": "euphoria:ch1_p5_q44_ancient_workings_craft1",
@@ -552,8 +552,8 @@
           "amount": 2
         }
       ],
-      "x": 45.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 14.0
     },
     {
       "id": "euphoria:ch1_p5_q44_ancient_workings",
@@ -561,8 +561,8 @@
       "subtitle": "The Ancient Workings",
       "icon": "minecraft:iron_pickaxe",
       "shape": "square",
-      "x": 48.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 14.0,
       "dependencies": [
         "euphoria:ch1_p5_q44_ancient_workings_craft1"
       ],
@@ -622,8 +622,8 @@
           "amount": 2
         }
       ],
-      "x": 51.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 18.0
     },
     {
       "id": "euphoria:ch1_p5_q45_node_shaft_craft1",
@@ -656,8 +656,8 @@
           "amount": 2
         }
       ],
-      "x": 54.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 18.0
     },
     {
       "id": "euphoria:ch1_p5_q45_node_shaft_craft2",
@@ -691,8 +691,8 @@
           "amount": 2
         }
       ],
-      "x": 57.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 18.0
     },
     {
       "id": "euphoria:ch1_p5_q45_node_shaft",
@@ -700,8 +700,8 @@
       "subtitle": "The Node Shaft",
       "icon": "minecraft:chain",
       "shape": "square",
-      "x": 60.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 18.0,
       "dependencies": [
         "euphoria:ch1_p5_q45_node_shaft_craft2"
       ],
@@ -756,8 +756,8 @@
           "amount": 2
         }
       ],
-      "x": 63.0,
-      "y": -1.0
+      "x": 0.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch1_p5_q46_hall_of_machines_intel2",
@@ -786,8 +786,8 @@
           "amount": 2
         }
       ],
-      "x": 66.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch1_p5_q46_hall_of_machines_craft1",
@@ -819,8 +819,8 @@
           "amount": 2
         }
       ],
-      "x": 69.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 22.0
     },
     {
       "id": "euphoria:ch1_p5_q46_hall_of_machines",
@@ -828,8 +828,8 @@
       "subtitle": "The Hall of Machines",
       "icon": "minecraft:piston",
       "shape": "square",
-      "x": 72.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 22.0,
       "dependencies": [
         "euphoria:ch1_p5_q46_hall_of_machines_craft1"
       ],
@@ -885,8 +885,8 @@
           "amount": 2
         }
       ],
-      "x": 75.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 26.0
     },
     {
       "id": "euphoria:ch1_p5_q47_heart_of_node_craft1",
@@ -919,8 +919,8 @@
           "amount": 2
         }
       ],
-      "x": 78.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 26.0
     },
     {
       "id": "euphoria:ch1_p5_q47_heart_of_node",
@@ -928,8 +928,8 @@
       "subtitle": "The Heart of the Node",
       "icon": "minecraft:redstone_block",
       "shape": "square",
-      "x": 81.0,
-      "y": 0.0,
+      "x": 6.0,
+      "y": 26.0,
       "dependencies": [
         "euphoria:ch1_p5_q47_heart_of_node_craft1"
       ],
@@ -979,8 +979,8 @@
           "amount": 2
         }
       ],
-      "x": 84.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch1_p5_q48_three_bolts_craft1",
@@ -1012,8 +1012,8 @@
           "amount": 2
         }
       ],
-      "x": 87.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch1_p5_q48_three_bolts_craft2",
@@ -1042,8 +1042,8 @@
           "amount": 2
         }
       ],
-      "x": 90.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 30.0
     },
     {
       "id": "euphoria:ch1_p5_q48_three_bolts",
@@ -1051,8 +1051,8 @@
       "subtitle": "Three Bolts",
       "icon": "minecraft:iron_door",
       "shape": "square",
-      "x": 93.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 30.0,
       "dependencies": [
         "euphoria:ch1_p5_q48_three_bolts_craft2"
       ],
@@ -1099,8 +1099,8 @@
           "amount": 1
         }
       ],
-      "x": 96.0,
-      "y": 2.0
+      "x": 0.0,
+      "y": 36.0
     },
     {
       "id": "euphoria:ch1_p5_q49_that_which_waits_gather1",
@@ -1129,8 +1129,8 @@
           "amount": 2
         }
       ],
-      "x": 96.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 34.0
     },
     {
       "id": "euphoria:ch1_p5_q49_that_which_waits_craft1",
@@ -1164,8 +1164,8 @@
           "amount": 2
         }
       ],
-      "x": 99.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 35.0
     },
     {
       "id": "euphoria:ch1_p5_q49_that_which_waits_craft2",
@@ -1189,8 +1189,8 @@
           "amount": 1
         }
       ],
-      "x": 102.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 35.0
     },
     {
       "id": "euphoria:ch1_p5_q49_that_which_waits",
@@ -1198,8 +1198,8 @@
       "subtitle": "That Which Waits",
       "icon": "minecraft:echo_shard",
       "shape": "square",
-      "x": 105.0,
-      "y": 0.0,
+      "x": 9.0,
+      "y": 35.0,
       "dependencies": [
         "euphoria:ch1_p5_q49_that_which_waits_craft2"
       ],
@@ -1255,8 +1255,8 @@
           "amount": 2
         }
       ],
-      "x": 108.0,
-      "y": 0.0
+      "x": 0.0,
+      "y": 40.0
     },
     {
       "id": "euphoria:ch1_p5_q50_quiet_mode_craft1",
@@ -1288,8 +1288,8 @@
           "amount": 2
         }
       ],
-      "x": 111.0,
-      "y": 0.0
+      "x": 3.0,
+      "y": 40.0
     },
     {
       "id": "euphoria:ch1_p5_q50_quiet_mode_craft2",
@@ -1321,8 +1321,8 @@
           "amount": 2
         }
       ],
-      "x": 114.0,
-      "y": 0.0
+      "x": 6.0,
+      "y": 40.0
     },
     {
       "id": "euphoria:ch1_p5_q50_quiet_mode_craft3",
@@ -1355,8 +1355,8 @@
           "amount": 2
         }
       ],
-      "x": 117.0,
-      "y": 0.0
+      "x": 9.0,
+      "y": 40.0
     },
     {
       "id": "euphoria:ch1_p5_q50_quiet_mode",
@@ -1365,8 +1365,8 @@
       "icon": "minecraft:redstone_torch",
       "shape": "diamond",
       "size": 1.25,
-      "x": 120.0,
-      "y": 0.0,
+      "x": 12.0,
+      "y": 40.0,
       "dependencies": [
         "euphoria:ch1_p5_q50_quiet_mode_craft3"
       ],
@@ -1397,8 +1397,8 @@
       "subtitle": "Einar's Camp",
       "icon": "minecraft:campfire",
       "shape": "square",
-      "x": 30.0,
-      "y": 2.0,
+      "x": 14.5,
+      "y": 40.0,
       "dependencies": [
         "euphoria:ch1_p5_q42_dry_sinkhole"
       ],
@@ -1442,8 +1442,8 @@
       "subtitle": "Crystal Resonance",
       "icon": "minecraft:bell",
       "shape": "square",
-      "x": 39.0,
-      "y": 1.0,
+      "x": 0.0,
+      "y": 44.0,
       "dependencies": [
         "euphoria:ch1_p5_q43_crystal_depths"
       ],
@@ -1484,8 +1484,8 @@
       "subtitle": "The Shift Log",
       "icon": "minecraft:writable_book",
       "shape": "square",
-      "x": 63.0,
-      "y": 1.0,
+      "x": 2.5,
+      "y": 44.0,
       "dependencies": [
         "euphoria:ch1_p5_q45_node_shaft"
       ],
@@ -1531,8 +1531,8 @@
       "subtitle": "Empty Cradles",
       "icon": "minecraft:cracked_stone_bricks",
       "shape": "square",
-      "x": 96.0,
-      "y": -2.0,
+      "x": 5.0,
+      "y": 44.0,
       "dependencies": [
         "euphoria:ch1_p5_q48_three_bolts"
       ],
@@ -1565,5 +1565,123 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "title": "Подготовка к глубинам",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Сухой провал",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Кристаллические глубины",
+      "x": -1.0,
+      "y": 7.0,
+      "w": 8.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Древняя выработка",
+      "x": -1.0,
+      "y": 13.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Шахта узла",
+      "x": -1.0,
+      "y": 17.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Зал машин",
+      "x": -1.0,
+      "y": 21.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Сердце узла",
+      "x": -1.0,
+      "y": 25.0,
+      "w": 8.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Три засова",
+      "x": -1.0,
+      "y": 29.0,
+      "w": 11.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "То, что ждёт",
+      "x": -1.0,
+      "y": 33.0,
+      "w": 11.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Тихий режим",
+      "x": -1.0,
+      "y": 39.0,
+      "w": 16.5,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Резонанс кристаллов",
+      "x": -1.0,
+      "y": 43.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:campfire",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
 }
