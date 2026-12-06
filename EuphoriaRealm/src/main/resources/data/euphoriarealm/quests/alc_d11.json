@@ -1,0 +1,660 @@
+{
+  "id": "alc_d11",
+  "group": "Ветка. Алкогольная промышленность",
+  "title": "XI. Промышленное производство",
+  "icon": "minecraft:hopper",
+  "order": 1110,
+  "quests": [
+    {
+      "id": "euphoria:alc_q125",
+      "title": "Склад тары",
+      "subtitle": "Container Depot",
+      "icon": "minecraft:chest",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Бочонков и кувшинов стало столько, что они не помещаются в погребах. Инженер Аркадий Счётов предлагает Заводскую площадку у дороги и склад тары на ней.",
+        "",
+        "Аркадий: «Сначала склад, потом станки. Станок без склада - это куча бутылок на полу».",
+        "",
+        "Требуется: завершённый Акт VI Главы II.",
+        "Связь с другими направлениями: ALC_Q049."
+      ],
+      "dependencies": [
+        "euphoria:alc_q049"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Аркадием Счётовым",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разметить Заводскую площадку",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "item",
+          "title": "Заготовить брёвна для склада",
+          "item": "minecraft:oak_log",
+          "count": 32,
+          "consume": false,
+          "icon": "minecraft:oak_log"
+        },
+        {
+          "type": "checkmark",
+          "title": "Построить склад тары",
+          "icon": "minecraft:chest"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перевезти бочонки из погребов",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Завести складскую книгу",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q126",
+      "title": "Стекольная мастерская",
+      "subtitle": "Glassworks",
+      "icon": "minecraft:glass",
+      "x": 2.5,
+      "y": 0.0,
+      "description": [
+        "Глиняные кувшины тяжёлые и бьются. Для розлива нужно своё стекло: печь, песок и мастер, который умеет выдувать бутылку.",
+        "",
+        "Требуется: завершённый Акт VI Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q125"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Привезти песок с реки",
+          "item": "minecraft:sand",
+          "count": 64,
+          "consume": false,
+          "icon": "minecraft:sand"
+        },
+        {
+          "type": "item",
+          "title": "Привезти уголь для печи",
+          "item": "minecraft:coal",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:coal"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать стекольную печь",
+          "icon": "minecraft:furnace"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сварить стекло",
+          "icon": "minecraft:glass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выдуть первые бутылки (0/16)",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать бутылки на склад тары",
+          "icon": "minecraft:chest"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q127",
+      "title": "Конвейерный розлив",
+      "subtitle": "Conveyor Filling",
+      "icon": "minecraft:hopper",
+      "x": 5.0,
+      "y": 0.0,
+      "description": [
+        "Механизация Акта VI позволяет пустить бутылки по ленте под розлив. Аркадий рисует схему: склад, лента, розлив, приёмный ящик.",
+        "",
+        "Требуется: завершённый Акт VI Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q126"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Проложить ленту от склада тары",
+          "icon": "minecraft:hopper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить розлив над лентой",
+          "icon": "minecraft:bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подвести вращение к ленте",
+          "icon": "minecraft:water_bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить приёмный ящик",
+          "icon": "minecraft:chest"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить партию на ленте",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить, что ни одна бутылка не пропущена",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q128",
+      "title": "Этикетка и пробка",
+      "subtitle": "Label and Cork",
+      "icon": "minecraft:paper",
+      "x": 7.5,
+      "y": 0.0,
+      "description": [
+        "Бутылка без этикетки - безымянная. На этикетке напиток, номер партии и дата розлива, как в журнале.",
+        "",
+        "Требуется: завершённый Акт VI Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q127"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сделать этикетки с номером партии",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Нарезать пробки",
+          "icon": "minecraft:oak_button"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать этикеточный пресс",
+          "icon": "minecraft:piston"
+        },
+        {
+          "type": "checkmark",
+          "title": "Оформить партию",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сверить этикетки с журналом",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q129",
+      "title": "Укупорочная машина",
+      "subtitle": "Capper",
+      "icon": "minecraft:piston",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Пробки вручную - самое медленное место линии. Аркадий собирает машину, которая ставит их сама.",
+        "",
+        "Требуется: завершённый Акт VI Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q128"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Принести железо на механизм",
+          "item": "minecraft:iron_ingot",
+          "count": 12,
+          "consume": false,
+          "icon": "minecraft:iron_ingot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать укупорочную машину",
+          "icon": "minecraft:piston"
+        },
+        {
+          "type": "checkmark",
+          "title": "Встроить машину в ленту",
+          "icon": "minecraft:hopper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Укупорить партию на машине",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить пробки на всей партии",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q130",
+      "title": "Паровая мойка тары",
+      "subtitle": "Steam Washer",
+      "icon": "minecraft:blast_furnace",
+      "x": 12.5,
+      "y": 0.0,
+      "description": [
+        "Возвратную тару моют вручную. С паром Акта VII мойка становится частью линии, и грязная бутылка больше не портит партию.",
+        "",
+        "Требуется: завершённый Акт VII Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q129"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать паровую мойку тары",
+          "icon": "minecraft:blast_furnace"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подключить мойку к паровой линии",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить мойку перед розливом",
+          "icon": "minecraft:hopper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Промыть партию возвратной тары",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить чистоту тары",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q131",
+      "title": "Холодильный цех",
+      "subtitle": "Cold Hall",
+      "icon": "minecraft:blue_ice",
+      "x": 15.0,
+      "y": 0.0,
+      "description": [
+        "Лагерному пиву нужен холод. Одной холодильной камеры мало для завода, нужен цех.",
+        "",
+        "Требуется: завершённый Акт VIII Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q130"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Построить зал холодильного цеха",
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить холодильные камеры (0/4)",
+          "icon": "minecraft:blue_ice"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подключить камеры к сети",
+          "icon": "minecraft:redstone_torch"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить партии лагерного пива",
+          "icon": "minecraft:snow_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить режим через игровой день",
+          "icon": "minecraft:clock"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q132",
+      "title": "Учёт партий",
+      "subtitle": "Batch Accounting",
+      "icon": "minecraft:writable_book",
+      "x": 0.0,
+      "y": 4.0,
+      "description": [
+        "Журнал на пюпитре больше не справляется. Аркадий и Алексия переводят учёт на анализатор: каждая партия получает номер и путь от поля до склада.",
+        "",
+        "Алексия: «Теперь каждая бутылка знает, откуда она. Если что-то пойдёт не так, мы найдём, где».",
+        "",
+        "Требуется: завершённый Акт VIII Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q131"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Включить режим учёта на анализаторе",
+          "icon": "minecraft:observer"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перенести старый журнал в учёт",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Провести 10 партий через учёт (0/10)",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сверить учёт со складом",
+          "icon": "minecraft:chest"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q133",
+      "title": "Отгрузка по заказам",
+      "subtitle": "Order Shipping",
+      "icon": "minecraft:minecart",
+      "x": 2.5,
+      "y": 4.0,
+      "description": [
+        "Фёдор Обозов приносит заказы из соседних мест. Отгружать их нужно со склада по учёту, а не по памяти.",
+        "",
+        "Требуется: завершённый Акт VIII Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q132"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Принять три заказа у Фёдора Обозова",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать заказы на складе",
+          "icon": "minecraft:chest"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проложить путь от склада к дороге",
+          "icon": "minecraft:rail"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отгрузить заказы",
+          "icon": "minecraft:minecart"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить оплату по всем трём",
+          "icon": "minecraft:emerald"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q134",
+      "title": "Своя марка",
+      "subtitle": "Own Brand",
+      "icon": "minecraft:name_tag",
+      "x": 5.0,
+      "y": 4.0,
+      "description": [
+        "Напитки игрока узнают по вкусу. Пора дать им имя: марку, девиз и фирменную бутылку. Название до 24 знаков, девиз до 48.",
+        "",
+        "Требуется: завершённый Акт VI Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q128"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Придумать название марки",
+          "icon": "minecraft:name_tag"
+        },
+        {
+          "type": "checkmark",
+          "title": "Придумать девиз",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заказать фирменную бутылку в стекольной мастерской",
+          "icon": "minecraft:glass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выпустить первую партию под маркой",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать марку Ульяне",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q135",
+      "title": "Автоматическая линия",
+      "subtitle": "Automatic Line",
+      "icon": "minecraft:comparator",
+      "x": 7.5,
+      "y": 4.0,
+      "description": [
+        "Полная автоматизация Акта XII: линия сама берёт сырьё, бродит, разливает, укупоривает и сдаёт на склад. Игрок только задаёт программу.",
+        "",
+        "Требуется: завершённый Акт XII Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q133"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать контроллер автоматической линии",
+          "icon": "minecraft:comparator"
+        },
+        {
+          "type": "checkmark",
+          "title": "Связать мельницу, чаны и розлив",
+          "icon": "minecraft:hopper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Связать укупорку, мойку и склад",
+          "icon": "minecraft:piston"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пройти полный цикл без участия игрока",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить качество партии из линии",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q136",
+      "title": "Завод Пади",
+      "subtitle": "Padi Works",
+      "icon": "minecraft:bell",
+      "x": 10.0,
+      "y": 4.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Пивоварня, винодельня, перегонный цех и розлив работают как один завод под маркой игрока. Аркадий зовёт всю Падь на открытие.",
+        "",
+        "Требуется: завершённый Акт XII Главы II.",
+        "Связь с другими направлениями: ALC_Q066, ALC_Q088."
+      ],
+      "dependencies": [
+        "euphoria:alc_q066",
+        "euphoria:alc_q088",
+        "euphoria:alc_q134",
+        "euphoria:alc_q135"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выпустить партию пива на заводе",
+          "icon": "minecraft:honey_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выпустить партию вина на заводе",
+          "icon": "minecraft:red_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выпустить партию крепкого на заводе",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Оформить все партии под своей маркой",
+          "icon": "minecraft:name_tag"
+        },
+        {
+          "type": "checkmark",
+          "title": "Открыть завод вместе с Аркадием",
+          "icon": "minecraft:bell"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "title": "Склад тары",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    },
+    {
+      "title": "Учёт партий",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 12.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:wheat",
+    "alpha": 0.07,
+    "tile": 3.0
+  }
+}

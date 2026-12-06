@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "euphoriabuilds",
+  "version": "${version}",
+  "name": "EuphoriaBuilds",
+  "description": "Мод EuphoriaBuilds сборки Euphoria.",
+  "authors": [
+    "tearsmilk"
+  ],
+  "contact": {},
+  "license": "ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.euphoria.builds.EuphoriaBuilds"
+    ],
+    "client": [
+      "com.euphoria.builds.client.EuphoriaBuildsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

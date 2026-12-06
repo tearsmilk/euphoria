@@ -1,0 +1,2501 @@
+{
+  "id": "ch1_p10",
+  "group": "Глава I. Пробуждение",
+  "title": "Акт X. Начало пути",
+  "icon": "minecraft:compass",
+  "order": 100,
+  "quests": [
+    {
+      "id": "euphoria:ch1_p10_q91_eliari_legacy_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Наследие Элиари",
+      "icon": "minecraft:spyglass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p9_q90_day_everything_changed"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть входной зал: колонна, перила, мозаика купола (0/3)",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Лиорой у колонны-хранилища",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти центральный терминал",
+          "icon": "minecraft:lodestone"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q91_eliari_legacy_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Наследие Элиари",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q91_eliari_legacy_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти сведения об исследовательской сети",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изучить перечень удалённых объектов",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть неизвестные знаки",
+          "icon": "minecraft:ender_eye"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q91_eliari_legacy_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Наследие Элиари",
+      "icon": "minecraft:trial_key",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q91_eliari_legacy_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Вставить центральный ключ в терминал",
+          "icon": "minecraft:trial_key"
+        },
+        {
+          "type": "checkmark",
+          "title": "Запустить проекционную установку",
+          "icon": "minecraft:beacon"
+        },
+        {
+          "type": "checkmark",
+          "title": "Открыть категории проекции: Люди, Наблюдения, Сеть, Переходы, Запретное (0/5)",
+          "icon": "minecraft:chiseled_bookshelf"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q91_eliari_legacy_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Наследие Элиари",
+      "icon": "minecraft:smooth_stone_slab",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q91_eliari_legacy_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Скопировать данные на пластину",
+          "icon": "minecraft:smooth_stone_slab"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обсудить находку со всеми у проекции",
+          "icon": "minecraft:campfire"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 9.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q91_eliari_legacy",
+      "title": "Наследие Элиари",
+      "subtitle": "Legacy of the Eliari",
+      "icon": "minecraft:chiseled_bookshelf",
+      "shape": "circle",
+      "size": 1.25,
+      "x": 12.0,
+      "y": 0.0,
+      "description": [
+        "Дверь центрального архива приоткрыта и ждёт. За ней то, ради чего Элиари строили обсерваторию, и то, о чём предупреждал Нем Арун. Войди первым, но смотри внимательно: не всё, что здесь хранится, предназначено для нас сейчас.",
+        "",
+        "Экспедиция провела у двери ночь. Варден до утра простукивал раму и понял: механизм не заклинило, дверь ждёт второго поворота ключа, как шлюз. «Первый поворот значит „я здесь“, второй значит „я вхожу“».",
+        "",
+        "Внутри - хранилище на 61 процент целостности, проекция с пятью категориями, перечень девяти удалённых узлов сети и пять знаков, которых нет в словаре. Уровень доступа экспедиции: наблюдатель, не хозяин.",
+        "",
+        "Награда по сюжету: пластина с копией данных архива, постоянный доступ в залы архива A10-01 - A10-06, запись «Центральный архив»."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Повернуть центральный ключ второй раз и войти в архив",
+          "icon": "minecraft:trial_key"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить состояние архива",
+          "icon": "minecraft:observer"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 33
+        }
+      ],
+      "dependencies": [
+        "euphoria:ch1_p10_q91_eliari_legacy_craft2"
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p10_q92_map_of_unknown_intel1",
+      "title": "Разведка 1/3",
+      "subtitle": "Карта неизвестного",
+      "icon": "minecraft:cartography_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q91_eliari_legacy"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти картографический терминал",
+          "icon": "minecraft:cartography_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть проекционное кольцо",
+          "icon": "minecraft:lodestone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Орионом",
+          "icon": "minecraft:spyglass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 4.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q92_map_of_unknown_intel2",
+      "title": "Разведка 2/3",
+      "subtitle": "Карта неизвестного",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q92_map_of_unknown_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть узлы, которых нет на картах",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Прочитать легенду карты",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изучить синий огонь: Нифльхейм",
+          "icon": "minecraft:soul_lantern"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 4.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q92_map_of_unknown_intel3",
+      "title": "Разведка 3/3",
+      "subtitle": "Карта неизвестного",
+      "icon": "minecraft:lantern",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q92_map_of_unknown_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Изучить янтарный огонь: Астерион",
+          "icon": "minecraft:lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изучить зелёный огонь: Люмера",
+          "icon": "minecraft:glow_berries"
+        },
+        {
+          "type": "checkmark",
+          "title": "Изучить фиолетовый огонь: Нексарис",
+          "icon": "minecraft:amethyst_cluster"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 4.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q92_map_of_unknown_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Карта неизвестного",
+      "icon": "minecraft:map",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q92_map_of_unknown_intel3"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сопоставить узлы 1-3 с картами экспедиции (0/3)",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Восстановить фрагменты пространственных данных (0/3)",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Запустить пространственную карту",
+          "icon": "minecraft:beacon"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 9.0,
+      "y": 4.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q92_map_of_unknown_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Карта неизвестного",
+      "icon": "minecraft:filled_map",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q92_map_of_unknown_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Записать увиденное в журнал и взять слепок карты",
+          "icon": "minecraft:filled_map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обсудить карту со специалистами",
+          "icon": "minecraft:campfire"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 12.0,
+      "y": 4.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q92_map_of_unknown",
+      "title": "Карта неизвестного",
+      "subtitle": "Map of the Unknown",
+      "icon": "minecraft:filled_map",
+      "x": 15.0,
+      "y": 4.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q92_map_of_unknown_craft2"
+      ],
+      "description": [
+        "Девять узлов сети, и только три из них на этой земле. В картографическом секторе архива стоит кольцо, которое когда-то показывало их все. Орион уже там и не собирается уходить.",
+        "",
+        "Три узла ложатся на карты экспедиции: обсерватория, Седло Венца и Сизые холмы. Шесть фишек скатываются за край листа. Восстановив треснувшие кристаллы, игрок запускает пространственную карту - и над кольцом загораются огни.",
+        "",
+        "Синий - Нифльхейм, где воздух отвечает словам. Янтарный - Астерион, пустыня под двумя солнцами. Зелёный - Люмера, мир, который светится сам. Фиолетовый - Нексарис, где расстояние ведёт себя иначе. А узел 9 помечен: «[запись удалена]».",
+        "",
+        "Награда по сюжету: слепок карты сети, запись «Пять огней», страницы миров в журнале, достижение «Дальше, чем небо», +1 к отношениям с Орионом."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог: «Карта неизвестного»",
+          "icon": "minecraft:filled_map"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 38
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p10_q93_beyond_understanding_intel1",
+      "title": "Разведка",
+      "subtitle": "За гранью понимания",
+      "icon": "minecraft:book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q92_map_of_unknown"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Прочитать отчёты о необъяснимых явлениях",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти заметку о проводнике в этом мире",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 8.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q93_beyond_understanding_craft1",
+      "title": "Работа 1/3",
+      "subtitle": "За гранью понимания",
+      "icon": "minecraft:paper",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q93_beyond_understanding_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Взять у Селены копии данных для специалистов (5 шт.)",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перечитать фрагмент записи 047 о проводниках",
+          "icon": "minecraft:music_disc_11"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сверить запись с легендой карты в зале A10-04",
+          "icon": "minecraft:filled_map"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 8.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q93_beyond_understanding_craft2",
+      "title": "Работа 2/3",
+      "subtitle": "За гранью понимания",
+      "icon": "minecraft:lantern",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q93_beyond_understanding_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Спросить Рейнара о фонарщике из Вересковки",
+          "icon": "minecraft:lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Посидеть у костра на совете",
+          "icon": "minecraft:campfire"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить Вересковку на карте лагеря",
+          "icon": "minecraft:white_banner"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 8.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q93_beyond_understanding_craft3",
+      "title": "Работа 3/3",
+      "subtitle": "За гранью понимания",
+      "icon": "minecraft:compass",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q93_beyond_understanding_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Отправиться в Вересковку",
+          "icon": "minecraft:compass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 9.0,
+      "y": 8.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q93_beyond_understanding",
+      "title": "За гранью понимания",
+      "subtitle": "Beyond Understanding",
+      "icon": "minecraft:lantern",
+      "x": 12.0,
+      "y": 8.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q93_beyond_understanding_craft3"
+      ],
+      "description": [
+        "Элиари знали людей, которые ходили между мирами без машин. Одного из них видели у вересковых холмов, где огни ходят по земле. Если это правда, он может быть жив. Если это сказка, мы хотя бы узнаем, откуда она взялась.",
+        "",
+        "Селена нашла одно и то же слово в записи 047 и в легенде карты: проводники. Нем Арун писал, что часть ушедших увели «проводники, которым не нужна станция». А Рейнар помнит с детства рассказы Вересковки про фонарщика, который зажигает огни без масла.",
+        "",
+        "Раздайте копии данных специалистам, перечитайте наблюдения архива, выслушайте совет у костра и отправляйтесь в Вересковку - как гость, а не как охотник.",
+        "",
+        "Награда по сюжету: запись «Проводники», маркер Вересковки на карте, +1 к отношениям с Рейнаром (и с Лиорой при ответе «Почему я?»)."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Показать данные Вардену",
+          "icon": "minecraft:anvil"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать данные Селене",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать данные Рейнару",
+          "icon": "minecraft:bow"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать данные Ориону",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать данные Ивару",
+          "icon": "minecraft:glistering_melon_slice"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 33
+        },
+        {
+          "type": "item",
+          "item": "minecraft:bread",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p10_q94_stranger_intel1",
+      "title": "Разведка 1/3",
+      "subtitle": "Незнакомец",
+      "icon": "minecraft:hay_block",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q93_beyond_understanding"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Добраться до Вересковки",
+          "icon": "minecraft:hay_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить со старостой Бором",
+          "icon": "minecraft:oak_fence"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с кузнечихой Мартой",
+          "icon": "minecraft:anvil"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 12.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q94_stranger_intel2",
+      "title": "Разведка 2/3",
+      "subtitle": "Незнакомец",
+      "icon": "minecraft:white_wool",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q94_stranger_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с пастухом Тилем",
+          "icon": "minecraft:white_wool"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть часы без стрелок",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть сад с незнакомыми цветами",
+          "icon": "minecraft:blue_orchid"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 12.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q94_stranger_intel3",
+      "title": "Разведка 3/3",
+      "subtitle": "Незнакомец",
+      "icon": "minecraft:stone",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q94_stranger_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть камень у порога",
+          "icon": "minecraft:stone"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 6.0,
+      "y": 12.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q94_stranger_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Незнакомец",
+      "icon": "minecraft:grass_block",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q94_stranger_intel3"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подняться на Ведьмин холм",
+          "icon": "minecraft:grass_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Войти в дом на холме",
+          "icon": "minecraft:spruce_door"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дождаться хозяина",
+          "icon": "minecraft:lantern"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 9.0,
+      "y": 12.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q94_stranger_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Незнакомец",
+      "icon": "minecraft:book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q94_stranger_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Рассказать Ирвену об обсерватории",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Договориться о встрече на рассвете",
+          "icon": "minecraft:sunflower"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 12.0,
+      "y": 12.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q94_stranger",
+      "title": "Незнакомец",
+      "subtitle": "The Stranger",
+      "icon": "minecraft:clock",
+      "x": 15.0,
+      "y": 12.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q94_stranger_craft2"
+      ],
+      "description": [
+        "В Вересковке рассказывают про фонарщика с Ведьмина холма. Расспроси жителей и поднимись к нему. Лиора просила идти как гость, а не как охотник.",
+        "",
+        "Вересковка - деревня из двенадцати домов в вересковых холмах. Староста Бор не любит лишних вопросов, кузнечиха Марта вспоминает вылеченную корову, пастух Тиль видел над холмом синие огни без фонарей. В доме на холме - часы без стрелок, цветы, которые закрываются под взглядом, и камень, висящий на палец над землёй.",
+        "",
+        "Хозяин, Ирвен Сайр, узнаёт на пластине синий огонь Нифльхейма. «Но о таком не разговаривают на пороге». Он зовёт к каменному кругу на рассвете.",
+        "",
+        "Награда по сюжету: запись «Ирвен Сайр», точка быстрого перемещения в Вересковке, ночёвка на сеновале Марты, отношения с Ирвеном 1."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Показать Ирвену пластину данных",
+          "icon": "minecraft:filled_map"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 38
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p10_q95_power_beyond_knowledge_intel1",
+      "title": "Разведка",
+      "subtitle": "Сила за пределами знаний",
+      "icon": "minecraft:cobblestone_wall",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q94_stranger"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Прийти к каменному кругу на рассвете",
+          "icon": "minecraft:cobblestone_wall"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Ирвеном",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать предложение Ирвена",
+          "icon": "minecraft:book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 18.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q95_power_beyond_knowledge_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Сила за пределами знаний",
+      "icon": "minecraft:bread",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q94_stranger"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать еду в дорогу: любая еда (0/4)",
+          "icon": "minecraft:bread"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:torch",
+          "count": 8,
+          "title": "Собрать факелы"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 16.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q95_power_beyond_knowledge_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Сила за пределами знаний",
+      "icon": "minecraft:glowstone_dust",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q95_power_beyond_knowledge_intel1",
+        "euphoria:ch1_p10_q95_power_beyond_knowledge_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Смотреть на демонстрацию силы",
+          "icon": "minecraft:glowstone_dust"
+        },
+        {
+          "type": "checkmark",
+          "title": "Спросить, что это было",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Спросить о Нифльхейме",
+          "icon": "minecraft:soul_lantern"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 17.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q95_power_beyond_knowledge_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Сила за пределами знаний",
+      "icon": "minecraft:enchanted_book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q95_power_beyond_knowledge_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Спросить, можно ли этому научиться",
+          "icon": "minecraft:enchanted_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Взять бинты (0/3)",
+          "icon": "minecraft:white_wool"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сказать, что готов",
+          "icon": "minecraft:compass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 17.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q95_power_beyond_knowledge",
+      "title": "Сила за пределами знаний",
+      "subtitle": "Power Beyond Knowledge",
+      "icon": "minecraft:glowstone_dust",
+      "x": 9.0,
+      "y": 17.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q95_power_beyond_knowledge_craft2"
+      ],
+      "description": [
+        "Ирвен ждёт на рассвете у каменного круга за холмом. Он не обещал объяснить. Он обещал показать.",
+        "",
+        "Камни поднимаются над его ладонью, в пустой руке рождается свет без пламени, сухая ветка зеленеет и снова желтеет, в воздухе проступают знаки, похожие на письмо Элиари, но другие. «Я не делаю ничего, чего мир не умеет сам. Я только прошу его сделать это сейчас и здесь».",
+        "",
+        "Ирвен предлагает показать Нифльхейм - один раз и ненадолго. Взять с собой нужно обычные вещи: еду, факелы и бинты. И помнить три правила: держаться так, чтобы видеть его плащ, ничего не брать, не спросив, и не кричать.",
+        "",
+        "Награда по сюжету: записи «Свет без огня» и «Три правила», +1 к отношениям с Ирвеном. Бинты дают Марта или Ивар, либо их можно скрафтить."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Вернуться к Ирвену в центр круга",
+          "icon": "minecraft:lodestone"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p10_q96_beyond_reality_intel1",
+      "title": "Разведка 1/4",
+      "subtitle": "По ту сторону реальности",
+      "icon": "minecraft:snowball",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q95_power_beyond_knowledge"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреться в Нифльхейме",
+          "icon": "minecraft:snowball"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть стеклянную сосну",
+          "icon": "minecraft:glass_pane"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дойти до Поющих Озёр",
+          "icon": "minecraft:ice"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 22.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q96_beyond_reality_intel2",
+      "title": "Разведка 2/4",
+      "subtitle": "По ту сторону реальности",
+      "icon": "minecraft:stone_bricks",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q96_beyond_reality_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Дойти до Круга Восьми Арок",
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть арки (0/4)",
+          "icon": "minecraft:chiseled_stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дойти до Тёплой Ложбины",
+          "icon": "minecraft:campfire"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 22.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q96_beyond_reality_intel3",
+      "title": "Разведка 3/4",
+      "subtitle": "По ту сторону реальности",
+      "icon": "minecraft:book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q96_beyond_reality_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выслушать Ирвена у горячего источника",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Память I: посмотреть на небо трёх лун",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Память III: осмотреть кольцо мачты",
+          "icon": "minecraft:lodestone"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 22.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q96_beyond_reality_intel4",
+      "title": "Разведка 4/4",
+      "subtitle": "По ту сторону реальности",
+      "icon": "minecraft:book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q96_beyond_reality_intel3"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Ирвеном после памяти",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пройти мимо Стражей-Колонн",
+          "icon": "minecraft:quartz_pillar"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 9.0,
+      "y": 22.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q96_beyond_reality_craft1",
+      "title": "Работа 1/6",
+      "subtitle": "По ту сторону реальности",
+      "icon": "minecraft:end_portal_frame",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q96_beyond_reality_intel4"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Войти в кольцо света",
+          "icon": "minecraft:end_portal_frame"
+        },
+        {
+          "type": "checkmark",
+          "title": "Идти за Ирвеном в Лес Стеклянных Сосен",
+          "icon": "minecraft:glass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Тихо смотреть на оленей из инея",
+          "icon": "minecraft:packed_ice"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 12.0,
+      "y": 22.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q96_beyond_reality_craft2",
+      "title": "Работа 2/6",
+      "subtitle": "По ту сторону реальности",
+      "icon": "minecraft:torch",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q96_beyond_reality_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Зажечь факелы на тёмной тропе (0/3)",
+          "icon": "minecraft:torch"
+        },
+        {
+          "type": "checkmark",
+          "title": "Послушать пение льда",
+          "icon": "minecraft:note_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Рассмотреть светящихся рыб подо льдом",
+          "icon": "minecraft:tropical_fish"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 15.0,
+      "y": 22.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q96_beyond_reality_craft3",
+      "title": "Работа 3/6",
+      "subtitle": "По ту сторону реальности",
+      "icon": "minecraft:blue_ice",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q96_beyond_reality_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Перейти озеро по льду вслед за Ирвеном",
+          "icon": "minecraft:blue_ice"
+        },
+        {
+          "type": "checkmark",
+          "title": "Увидеть черепаху с лесом на панцире",
+          "icon": "minecraft:turtle_scute"
+        },
+        {
+          "type": "checkmark",
+          "title": "Спросить Ирвена о пере птицы-огонька",
+          "icon": "minecraft:feather"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 18.0,
+      "y": 22.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q96_beyond_reality_craft4",
+      "title": "Работа 4/6",
+      "subtitle": "По ту сторону реальности",
+      "icon": "minecraft:filled_map",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q96_beyond_reality_craft3"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сверить знаки арок с картой архива",
+          "icon": "minecraft:filled_map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перевязать Ирвену порезанную руку",
+          "icon": "minecraft:white_wool"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поделиться с Ирвеном едой",
+          "icon": "minecraft:bread"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 21.0,
+      "y": 22.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q96_beyond_reality_craft5",
+      "title": "Работа 5/6",
+      "subtitle": "По ту сторону реальности",
+      "icon": "minecraft:ender_eye",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q96_beyond_reality_craft4"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Согласиться увидеть его память",
+          "icon": "minecraft:ender_eye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Встать на Плиту Отражений",
+          "icon": "minecraft:obsidian"
+        },
+        {
+          "type": "checkmark",
+          "title": "Память II: коснуться светящегося дерева",
+          "icon": "minecraft:glow_lichen"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 24.0,
+      "y": 22.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q96_beyond_reality_craft6",
+      "title": "Работа 6/6",
+      "subtitle": "По ту сторону реальности",
+      "icon": "minecraft:beacon",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q96_beyond_reality_craft5"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Память IV: увидеть, как Сейла входит в свет",
+          "icon": "minecraft:beacon"
+        },
+        {
+          "type": "checkmark",
+          "title": "Память V: увидеть фонарь и третью луну",
+          "icon": "minecraft:lantern"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 27.0,
+      "y": 22.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q96_beyond_reality",
+      "title": "По ту сторону реальности",
+      "subtitle": "Beyond Reality",
+      "icon": "minecraft:blue_ice",
+      "x": 30.0,
+      "y": 22.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q96_beyond_reality_craft6"
+      ],
+      "description": [
+        "Нифльхейм. Ирвен ведёт, я иду следом. Держаться так, чтобы видеть его плащ. Ничего не брать. Не кричать.",
+        "",
+        "Синее небо без солнца, снег, падающий вверх, стеклянные сосны, олени из инея, поющие озёра со светящимися рыбами подо льдом и черепаха с лесом на панцире. Знаки Круга Восьми Арок совпадают с огнями карты архива: узел 4 сети здесь.",
+        "",
+        "В Тёплой Ложбине Ирвен рассказывает о Сейле, женщине с фонарём, и ведёт игрока к Плите Отражений. В его памяти - небо трёх лун, светящееся дерево, мачта с пятью гнёздами, из которых занято четыре, и Сейла, уходящая в столб света.",
+        "",
+        "Награда по сюжету: стеклянная игла (теплеет рядом с активными узлами сети), запись «Нифльхейм», отметка мира на карте миров, +1 к отношениям с Ирвеном (и ещё +1 за перевязку)."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Вернуться домой через обратный портал",
+          "icon": "minecraft:compass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p10_q97_impossible_possible_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Невозможное становится возможным",
+      "icon": "minecraft:writable_book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q96_beyond_reality"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выслушать Селену о пятом гнезде",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Иваром о снаряжении",
+          "icon": "minecraft:bundle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дойти до Сизых холмов",
+          "icon": "minecraft:compass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 26.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q97_impossible_possible_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Невозможное становится возможным",
+      "icon": "minecraft:cobblestone_wall",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q97_impossible_possible_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть межевой камень на гребне",
+          "icon": "minecraft:cobblestone_wall"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 3.0,
+      "y": 26.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q97_impossible_possible_craft1",
+      "title": "Работа 1/3",
+      "subtitle": "Невозможное становится возможным",
+      "icon": "minecraft:book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q97_impossible_possible_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Рассказать спутникам о Нифльхейме",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Ответить Ориону на вопрос об арках",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить узел 4 на карте лагеря",
+          "icon": "minecraft:filled_map"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 26.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q97_impossible_possible_craft2",
+      "title": "Работа 2/3",
+      "subtitle": "Невозможное становится возможным",
+      "icon": "minecraft:lodestone",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q97_impossible_possible_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сравнить знак мачты на плите данных с легендой U3",
+          "icon": "minecraft:lodestone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Положить стеклянную иглу на карту",
+          "icon": "minecraft:glass_pane"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обсудить с Варденом выход в Сизые холмы",
+          "icon": "minecraft:anvil"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 9.0,
+      "y": 26.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q97_impossible_possible_craft3",
+      "title": "Работа 3/3",
+      "subtitle": "Невозможное становится возможным",
+      "icon": "minecraft:chest",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q97_impossible_possible_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить у Ивара полевую аптечку",
+          "icon": "minecraft:chest"
+        },
+        {
+          "type": "checkmark",
+          "title": "Договориться с Лиорой о выходе",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметиться у стола экспедиции",
+          "icon": "minecraft:respawn_anchor"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 12.0,
+      "y": 26.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q97_impossible_possible",
+      "title": "Невозможное становится возможным",
+      "subtitle": "The Impossible Becomes Possible",
+      "icon": "minecraft:cartography_table",
+      "x": 15.0,
+      "y": 26.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q97_impossible_possible_craft3"
+      ],
+      "description": [
+        "Я вернулся из Нифльхейма. Нужно рассказать остальным, что я видел, и понять, что это значит для карты. Если пятое гнездо существует, его могли искать и здесь.",
+        "",
+        "Сутки в Нифльхейме, полдня в лагере. Круг Восьми Арок совпал с узлом 4, а знак мачты с пятью гнёздами совпадает с легендой U3 карты архива: узлом, ещё не включённым в сеть. Стеклянная игла на карте поворачивается остриём к Сизым холмам и теплеет.",
+        "",
+        "Варден впервые отдаёт распоряжения: в Сизые холмы идут трое - игрок, Лиора и Ивар. На гребне у межевого камня со знаком U3 внизу виден каменный двор и крыша. Дыма нет.",
+        "",
+        "Награда по сюжету: полевая аптечка Ивара (3 бинта, шерстяное одеяло, фляга тёплого отвара), +1 к отношениям с Иваром, точка быстрого перемещения в Сизых холмах, запись «Узел 3»."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Вернуться в лагерь в вестибюле обсерватории",
+          "icon": "minecraft:campfire"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p10_q98_one_who_stayed_intel1",
+      "title": "Разведка 1/4",
+      "subtitle": "Та, что осталась",
+      "icon": "minecraft:bucket",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q97_impossible_possible"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть колодец",
+          "icon": "minecraft:bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть входную дверь",
+          "icon": "minecraft:oak_door"
+        },
+        {
+          "type": "checkmark",
+          "title": "Посмотреть на ключ на гвозде",
+          "icon": "minecraft:tripwire_hook"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 30.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q98_one_who_stayed_intel2",
+      "title": "Разведка 2/4",
+      "subtitle": "Та, что осталась",
+      "icon": "minecraft:bowl",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q98_one_who_stayed_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть стол в трапезной",
+          "icon": "minecraft:bowl"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть кельи (0/3)",
+          "icon": "minecraft:white_bed"
+        },
+        {
+          "type": "checkmark",
+          "title": "Прочитать книгу лазарета",
+          "icon": "minecraft:book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 30.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q98_one_who_stayed_intel3",
+      "title": "Разведка 3/4",
+      "subtitle": "Та, что осталась",
+      "icon": "minecraft:lantern",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q98_one_who_stayed_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть статую в часовне",
+          "icon": "minecraft:lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дойти до древней шахты",
+          "icon": "minecraft:deepslate_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть каменное кольцо у устья шахты",
+          "icon": "minecraft:lodestone"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 30.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q98_one_who_stayed_intel4",
+      "title": "Разведка 4/4",
+      "subtitle": "Та, что осталась",
+      "icon": "minecraft:candle",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q98_one_who_stayed_intel3"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти ту, что осталась",
+          "icon": "minecraft:candle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Послушать Лиору и решить, как подойти к девочке",
+          "icon": "minecraft:book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 9.0,
+      "y": 30.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q98_one_who_stayed_craft1",
+      "title": "Работа 1/5",
+      "subtitle": "Та, что осталась",
+      "icon": "minecraft:cobblestone",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q98_one_who_stayed_intel4"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Спуститься во двор скита",
+          "icon": "minecraft:cobblestone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Снять ключ",
+          "icon": "minecraft:tripwire_hook"
+        },
+        {
+          "type": "checkmark",
+          "title": "Открыть дверь",
+          "icon": "minecraft:oak_door"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 12.0,
+      "y": 30.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q98_one_who_stayed_craft2",
+      "title": "Работа 2/5",
+      "subtitle": "Та, что осталась",
+      "icon": "minecraft:oak_planks",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q98_one_who_stayed_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Войти в главный зал",
+          "icon": "minecraft:oak_planks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заметить свежие следы",
+          "icon": "minecraft:candle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Рассмотреть рисунки мелом",
+          "icon": "minecraft:white_dye"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 15.0,
+      "y": 30.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q98_one_who_stayed_craft3",
+      "title": "Работа 3/5",
+      "subtitle": "Та, что осталась",
+      "icon": "minecraft:campfire",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q98_one_who_stayed_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Отметиться у очага в зале",
+          "icon": "minecraft:campfire"
+        },
+        {
+          "type": "checkmark",
+          "title": "Открыть люк в подвал",
+          "icon": "minecraft:oak_trapdoor"
+        },
+        {
+          "type": "checkmark",
+          "title": "Спуститься в подвал",
+          "icon": "minecraft:ladder"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 18.0,
+      "y": 30.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q98_one_who_stayed_craft4",
+      "title": "Работа 4/5",
+      "subtitle": "Та, что осталась",
+      "icon": "minecraft:oak_planks",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q98_one_who_stayed_craft3"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Разобрать завал (0/2)",
+          "icon": "minecraft:oak_planks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поднести к кольцу стеклянную иглу",
+          "icon": "minecraft:glass_pane"
+        },
+        {
+          "type": "checkmark",
+          "title": "Предложить девочке тёплый отвар",
+          "icon": "minecraft:mushroom_stew"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 21.0,
+      "y": 30.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q98_one_who_stayed_craft5",
+      "title": "Работа 5/5",
+      "subtitle": "Та, что осталась",
+      "icon": "minecraft:sunflower",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q98_one_who_stayed_craft4"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выйти из скита вместе",
+          "icon": "minecraft:sunflower"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 24.0,
+      "y": 30.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q98_one_who_stayed",
+      "title": "Та, что осталась",
+      "subtitle": "The One Who Stayed",
+      "icon": "minecraft:candle",
+      "x": 27.0,
+      "y": 30.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q98_one_who_stayed_craft5"
+      ],
+      "description": [
+        "Внизу, в лощине, Сизый скит. Дверь закрыта снаружи, а у колодца мокрое ведро. Здесь кто-то живёт. Или жил совсем недавно.",
+        "",
+        "Скит построили около ста лет назад как приют для больных и путников, над древней шахтой. Дверь заперта снаружи на засов, ключ висит рядом на гвозде. «Так запирают не того, кого прячут. Так запирают того, за кем должны прийти». Внутри - одна миска на столе, детские следы босиком, семь чёрточек углём в книге лазарета и рисунок мелом: пять кругов, четыре закрашены.",
+        "",
+        "У устья древней шахты со знаком U3 стеклянная игла раскаляется: здесь дверь, но она не открыта. А в нише у стены сидит девочка лет двенадцати в слишком большом сером плаще. «Вы пришли за мной?» Не подходите сразу. Пусть она сама решит, когда.",
+        "",
+        "Награда по сюжету: ключ от скита (сюжетный предмет), +1 к отношениям с Лиорой и Иваром, запись «Сизый скит», точка быстрого перемещения у скита."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Отдать ей одеяло",
+          "icon": "minecraft:gray_wool"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p10_q99_not_alone_intel1",
+      "title": "Разведка 1/3",
+      "subtitle": "Больше не одна",
+      "icon": "minecraft:hay_block",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q98_one_who_stayed"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Дойти до Вересковки",
+          "icon": "minecraft:hay_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Мартой",
+          "icon": "minecraft:anvil"
+        },
+        {
+          "type": "checkmark",
+          "title": "Познакомить её со спутниками",
+          "icon": "minecraft:campfire"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 34.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q99_not_alone_intel2",
+      "title": "Разведка 2/3",
+      "subtitle": "Больше не одна",
+      "icon": "minecraft:anvil",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q99_not_alone_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Варденом",
+          "icon": "minecraft:anvil"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Селеной о рисунках",
+          "icon": "minecraft:white_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Посмотреть, что она нарисовала",
+          "icon": "minecraft:painting"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 34.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q99_not_alone_intel3",
+      "title": "Разведка 3/3",
+      "subtitle": "Больше не одна",
+      "icon": "minecraft:bow",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q99_not_alone_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Рейнаром",
+          "icon": "minecraft:bow"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подождать, пока Ивар её осмотрит",
+          "icon": "minecraft:glistering_melon_slice"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать Лиору",
+          "icon": "minecraft:book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 34.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q99_not_alone_craft1",
+      "title": "Работа 1/3",
+      "subtitle": "Больше не одна",
+      "icon": "minecraft:leather_boots",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q99_not_alone_intel3"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить детские ботинки",
+          "icon": "minecraft:leather_boots"
+        },
+        {
+          "type": "checkmark",
+          "title": "Взять маленький фонарь",
+          "icon": "minecraft:lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Приготовить ей место для сна",
+          "icon": "minecraft:light_gray_bed"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 9.0,
+      "y": 34.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q99_not_alone_craft2",
+      "title": "Работа 2/3",
+      "subtitle": "Больше не одна",
+      "icon": "minecraft:writable_book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q99_not_alone_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сделать запись в журнале экспедиции",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сесть у костра",
+          "icon": "minecraft:campfire"
+        },
+        {
+          "type": "checkmark",
+          "title": "Услышать её ответ",
+          "icon": "minecraft:name_tag"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 12.0,
+      "y": 34.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q99_not_alone_craft3",
+      "title": "Работа 3/3",
+      "subtitle": "Больше не одна",
+      "icon": "minecraft:writable_book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q99_not_alone_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Дописать имя в журнал",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пожелать Алексии спокойной ночи",
+          "icon": "minecraft:candle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 15.0,
+      "y": 34.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q99_not_alone",
+      "title": "Больше не одна",
+      "subtitle": "Not Alone Anymore",
+      "icon": "minecraft:name_tag",
+      "x": 18.0,
+      "y": 34.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q99_not_alone_craft3"
+      ],
+      "description": [
+        "Она идёт с нами. Молчит, держится за край плаща Лиоры и всё время оглядывается назад. Нужно довести её до лагеря и сделать так, чтобы там ей было не страшно.",
+        "",
+        "У девочки нет имени: ей обещали, что имя скажут те, кто придёт. Квест построен на мелких жестах: ботинки по размеру от Марты, маленький фонарь от Рейнара, телескоп Ориона, мел Селены, осмотр Ивара и спальное место у костра.",
+        "",
+        "Ночью у костра Лиора предлагает имя - Алексия, так звали женщину, которая научила её читать звёзды. «Хорошо. Пусть будет Алексия».",
+        "",
+        "Награда по сюжету: +1 к отношениям с Лиорой и Рейнаром, запись «Алексия», камень с именем в лагере."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Отдать ботинки девочке",
+          "icon": "minecraft:leather_boots"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вернуться в лагерь",
+          "icon": "minecraft:campfire"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать ей телескоп вместе с Орионом",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отдать фонарь девочке",
+          "icon": "minecraft:lantern"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:ch1_p10_q100_road_begins_intel1",
+      "title": "Разведка 1/2",
+      "subtitle": "Начало пути",
+      "icon": "minecraft:anvil",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q99_not_alone"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подойти к Вардену",
+          "icon": "minecraft:anvil"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Селеной",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Орионом",
+          "icon": "minecraft:spyglass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 0.0,
+      "y": 38.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q100_road_begins_intel2",
+      "title": "Разведка 2/2",
+      "subtitle": "Начало пути",
+      "icon": "minecraft:lantern",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q100_road_begins_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Рейнаром",
+          "icon": "minecraft:lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Иваром",
+          "icon": "minecraft:glistering_melon_slice"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Лиорой",
+          "icon": "minecraft:book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 38.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q100_road_begins_craft1",
+      "title": "Работа 1/4",
+      "subtitle": "Начало пути",
+      "icon": "minecraft:cartography_table",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q100_road_begins_intel2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Принять участие в совете у карты",
+          "icon": "minecraft:cartography_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить узел 3 на карте",
+          "icon": "minecraft:filled_map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать итог в журнал экспедиции",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 38.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q100_road_begins_craft2",
+      "title": "Работа 2/4",
+      "subtitle": "Начало пути",
+      "icon": "minecraft:name_tag",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q100_road_begins_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Ответить Алексии",
+          "icon": "minecraft:name_tag"
+        },
+        {
+          "type": "checkmark",
+          "title": "Забрать дорожные припасы (0/6)",
+          "icon": "minecraft:bread"
+        },
+        {
+          "type": "checkmark",
+          "title": "Зайти в Вересковку",
+          "icon": "minecraft:hay_block"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 9.0,
+      "y": 38.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q100_road_begins_craft3",
+      "title": "Работа 3/4",
+      "subtitle": "Начало пути",
+      "icon": "minecraft:oak_fence",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q100_road_begins_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Попрощаться с Мартой и Бором",
+          "icon": "minecraft:oak_fence"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подняться на Ведьмин холм и попрощаться с Ирвеном",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выйти на северную дорогу",
+          "icon": "minecraft:dirt_path"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 12.0,
+      "y": 38.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q100_road_begins_craft4",
+      "title": "Работа 4/4",
+      "subtitle": "Начало пути",
+      "icon": "minecraft:lodestone",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q100_road_begins_craft3"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Отметиться у дорожного камня",
+          "icon": "minecraft:lodestone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обернуться на долину",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Открыть карту мира",
+          "icon": "minecraft:map"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 15.0,
+      "y": 38.0
+    },
+    {
+      "id": "euphoria:ch1_p10_q100_road_begins",
+      "title": "Начало пути",
+      "subtitle": "The Road Begins",
+      "icon": "minecraft:compass",
+      "shape": "diamond",
+      "size": 1.25,
+      "x": 18.0,
+      "y": 38.0,
+      "dependencies": [
+        "euphoria:ch1_p10_q100_road_begins_craft4"
+      ],
+      "description": [
+        "Варден собирает всех у карты. Мы узнали достаточно, чтобы понять, как мало мы знаем. Пора решить, куда идти дальше, и попрощаться с долиной.",
+        "",
+        "Сеть из пяти узлов существует. Узел 4 ведёт в Нифльхейм, узел 3 под Сизым скитом, и дверь в нём закрыта. Лагерь у обсерватории сделал своё дело - дальше ответы нужно искать в дороге. Алексия спрашивает, можно ли ей пойти: «Не потому что сказали. Потому что я хочу».",
+        "",
+        "Лагерь свёрнут, в Вересковке прощаются Марта и Бор, на Ведьмином холме Ирвен слышит, как тикают его часы. С перевала Алексия в последний раз оборачивается на долину. Глава I завершена.",
+        "",
+        "Награда по сюжету: дорожные припасы x6, запись «Итог Главы I», достижение главы «Пробуждение», +1 к отношениям со всеми шестью спутниками. Алексия теперь путешествует вместе с вами."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Свернуть лагерь",
+          "icon": "minecraft:campfire"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "title": "Наследие Элиари",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Карта неизвестного",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "За гранью понимания",
+      "x": -1.0,
+      "y": 7.0,
+      "w": 14.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Незнакомец",
+      "x": -1.0,
+      "y": 11.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Сила за пределами знаний",
+      "x": -1.0,
+      "y": 15.0,
+      "w": 11.0,
+      "h": 4.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "По ту сторону реальности",
+      "x": -1.0,
+      "y": 21.0,
+      "w": 32.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Невозможное становится возможным",
+      "x": -1.0,
+      "y": 25.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Та, что осталась",
+      "x": -1.0,
+      "y": 29.0,
+      "w": 29.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Больше не одна",
+      "x": -1.0,
+      "y": 33.0,
+      "w": 20.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    },
+    {
+      "title": "Начало пути",
+      "x": -1.0,
+      "y": 37.0,
+      "w": 20.0,
+      "h": 2.0,
+      "fill": "#1E3A2A14",
+      "borderItem": "minecraft:oak_sapling",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:campfire",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
+}

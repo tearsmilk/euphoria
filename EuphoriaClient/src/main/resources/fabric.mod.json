@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "euphoriaclient",
+  "version": "${version}",
+  "name": "EuphoriaClient",
+  "description": "Клиентский мод сборки Euphoria: замена ванильных экранов (главное меню, пауза, инвентарь) на собственные.",
+  "authors": [
+    "tearsmilk"
+  ],
+  "contact": {},
+  "license": "ARR",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.euphoria.client.EuphoriaClient"
+    ]
+  },
+  "mixins": [
+    "euphoriaclient.client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

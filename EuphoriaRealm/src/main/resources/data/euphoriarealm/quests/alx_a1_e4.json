@@ -1,0 +1,438 @@
+{
+  "id": "alx_a1_e4",
+  "group": "Сюжет. История Алексии. Акт I «Осколки прошлого»",
+  "title": "IV. За пределами памяти",
+  "icon": "minecraft:spyglass",
+  "order": 2040,
+  "quests": [
+    {
+      "id": "euphoria:alx_act01_q031",
+      "title": "Вопрос без ответа",
+      "subtitle": "A Question Without Answer",
+      "icon": "minecraft:barrier",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Чем больше находок, тем яснее один вопрос: что именно случилось с Алексией? Ответа пока нет.",
+        "",
+        "Квест ALX_ACT01_Q031. Необязательная ветка «История Алексии».",
+        "Связь с другими этапами: ALX_ACT01_Q030."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q030"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сформулировать главный вопрос",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обсудить догадки с Алексией",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Решить, где искать ответ",
+          "icon": "minecraft:map"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 17
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q032",
+      "title": "Следы исчезновения",
+      "subtitle": "Traces of Vanishing",
+      "icon": "minecraft:soul_torch",
+      "x": 2.5,
+      "y": 0.0,
+      "description": [
+        "Появляются первые следы того, как Алексия исчезла из прежней жизни. Они ведут прочь от обжитых мест.",
+        "",
+        "Квест ALX_ACT01_Q032. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q031"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Пойти по следам исчезновения",
+          "icon": "minecraft:soul_torch"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть покинутые места",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить направление следов",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 17
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q033",
+      "title": "Забытая экспедиция",
+      "subtitle": "The Forgotten Expedition",
+      "icon": "minecraft:leather_chestplate",
+      "x": 5.0,
+      "y": 0.0,
+      "description": [
+        "Выясняется, что когда-то была экспедиция, связанная с семьёй Алексии. О ней почти не осталось памяти.",
+        "",
+        "Квест ALX_ACT01_Q033. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q032"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти упоминания об экспедиции",
+          "icon": "minecraft:bookshelf"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть снаряжение участников",
+          "icon": "minecraft:leather_chestplate"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать то, что известно",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 18
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q034",
+      "title": "Место последней остановки",
+      "subtitle": "The Last Camp",
+      "icon": "minecraft:campfire",
+      "x": 7.5,
+      "y": 0.0,
+      "description": [
+        "Следы приводят к месту последней стоянки экспедиции. Отсюда никто, похоже, не вернулся прежним путём.",
+        "",
+        "Квест ALX_ACT01_Q034. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q033"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти место последней стоянки",
+          "icon": "minecraft:campfire"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть остатки лагеря",
+          "icon": "minecraft:brush"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить тревожное воспоминание",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 18
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q035",
+      "title": "Под землёй",
+      "subtitle": "Underground",
+      "icon": "minecraft:deepslate",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "От стоянки вниз уходит старый подземный ход. Там и обрывается след экспедиции.",
+        "",
+        "Квест ALX_ACT01_Q035. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q034"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Спуститься в подземный ход",
+          "icon": "minecraft:torch"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пройти вглубь по следам",
+          "icon": "minecraft:deepslate"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть то, что внизу",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 18
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q036",
+      "title": "Закрытые помещения",
+      "subtitle": "Sealed Chambers",
+      "icon": "minecraft:chain",
+      "x": 12.5,
+      "y": 0.0,
+      "description": [
+        "Внизу - запертые помещения. Чтобы продвинуться, нужно найти способ их открыть.",
+        "",
+        "Квест ALX_ACT01_Q036. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q035"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть запертые двери",
+          "icon": "minecraft:tripwire_hook"
+        },
+        {
+          "type": "item",
+          "title": "Собрать детали для механизма",
+          "item": "minecraft:iron_ingot",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:iron_ingot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Открыть одно из помещений",
+          "icon": "minecraft:chain"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 19
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q037",
+      "title": "Нарушенная тишина",
+      "subtitle": "Broken Silence",
+      "icon": "minecraft:sculk_sensor",
+      "x": 15.0,
+      "y": 0.0,
+      "description": [
+        "В тишине подземелья что-то отзывается на присутствие Алексии. Это не опасность, но и не случайность.",
+        "",
+        "Квест ALX_ACT01_Q037. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q036"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Прислушаться к отклику",
+          "icon": "minecraft:sculk_sensor"
+        },
+        {
+          "type": "checkmark",
+          "title": "Понять, на что реагирует место",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать странное явление",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 19
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q038",
+      "title": "То, чего она боится",
+      "subtitle": "What She Fears",
+      "icon": "minecraft:soul_lantern",
+      "x": 0.0,
+      "y": 4.0,
+      "description": [
+        "Алексия признаётся, что боится узнать правду о том, что случилось. Игрок решает, поддержать её или дать время.",
+        "",
+        "Квест ALX_ACT01_Q038. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q037"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Алексией о её страхе",
+          "icon": "minecraft:soul_lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поддержать её решение идти дальше",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать её слова",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 19
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q039",
+      "title": "Уцелевшие свидетельства",
+      "subtitle": "Surviving Evidence",
+      "icon": "minecraft:tripwire_hook",
+      "x": 2.5,
+      "y": 4.0,
+      "description": [
+        "В открытых помещениях находятся уцелевшие свидетельства: записи, вещи, следы работы.",
+        "",
+        "Квест ALX_ACT01_Q039. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q038"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Собрать уцелевшие записи",
+          "item": "minecraft:paper",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть сохранившиеся вещи",
+          "icon": "minecraft:item_frame"
+        },
+        {
+          "type": "checkmark",
+          "title": "Свести свидетельства вместе",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q040",
+      "title": "Не всё потеряно",
+      "subtitle": "Not All Is Lost",
+      "icon": "minecraft:glow_berries",
+      "x": 5.0,
+      "y": 4.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Среди тяжёлых находок есть и обнадёживающая: не всё утрачено, часть пути ещё можно восстановить.",
+        "",
+        "Квест ALX_ACT01_Q040. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q039"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти обнадёживающую находку",
+          "icon": "minecraft:glow_berries"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поделиться надеждой с Алексией",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Наметить следующий шаг",
+          "icon": "minecraft:map"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "title": "Вопрос без ответа",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    },
+    {
+      "title": "То, чего она боится",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:writable_book",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
+}

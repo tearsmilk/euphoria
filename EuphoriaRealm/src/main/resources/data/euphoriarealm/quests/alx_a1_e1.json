@@ -1,0 +1,436 @@
+{
+  "id": "alx_a1_e1",
+  "group": "Сюжет. История Алексии. Акт I «Осколки прошлого»",
+  "title": "I. Первые трещины",
+  "icon": "minecraft:amethyst_shard",
+  "order": 2010,
+  "quests": [
+    {
+      "id": "euphoria:alx_act01_q001",
+      "title": "Неожиданное воспоминание",
+      "subtitle": "A Sudden Memory",
+      "icon": "minecraft:amethyst_shard",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Алексия внезапно замирает: короткая вспышка образа, которого она не может объяснить. Она сама обращается к игроку и просит помочь разобраться, что с ней происходит.",
+        "",
+        "Квест ALX_ACT01_Q001. Необязательная ветка «История Алексии».",
+        "Открывается после CH02_ACT02_Q032: разговор с Алексией, тема alexia_memory_intro."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Алексией о вспышке воспоминания",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть предмет, вызвавший образ",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать первое воспоминание в дневник",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 28
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "euphoria:alx_act01_q002",
+      "title": "То, что осталось внутри",
+      "subtitle": "What Remains Within",
+      "icon": "minecraft:ender_pearl",
+      "x": 2.5,
+      "y": 0.0,
+      "description": [
+        "Алексия пытается понять, настоящий это образ или выдумка. Она боится довериться собственной памяти.",
+        "",
+        "Квест ALX_ACT01_Q002. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q001"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выслушать Алексию о её сомнениях",
+          "icon": "minecraft:ender_pearl"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить образ с тем, что она знает о себе",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Успокоить Алексию и предложить искать дальше",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 7
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q003",
+      "title": "Разговор с Лиорой",
+      "subtitle": "Talking to Liora",
+      "icon": "minecraft:candle",
+      "x": 5.0,
+      "y": 0.0,
+      "description": [
+        "Лиора, давшая Алексии имя, лучше других поймёт, с чего начать. Игрок и Алексия идут к ней за советом.",
+        "",
+        "Квест ALX_ACT01_Q003. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q002"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Дойти до дома Лиоры",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Лиорой о воспоминаниях Алексии",
+          "icon": "minecraft:candle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить первый совет Лиоры",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q004",
+      "title": "Старые записи",
+      "subtitle": "Old Notes",
+      "icon": "minecraft:paper",
+      "x": 7.5,
+      "y": 0.0,
+      "description": [
+        "Лиора хранит старые записи о появлении Алексии. Среди них может найтись первая зацепка.",
+        "",
+        "Квест ALX_ACT01_Q004. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q003"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Разобрать записи Лиоры",
+          "icon": "minecraft:bookshelf"
+        },
+        {
+          "type": "item",
+          "title": "Собрать уцелевшие листы",
+          "item": "minecraft:paper",
+          "count": 3,
+          "consume": false,
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить то, что совпадает с образом",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q005",
+      "title": "Возвращение к началу",
+      "subtitle": "Return to the Beginning",
+      "icon": "minecraft:torch",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Всё началось в подземелье, где игрок впервые встретил Алексию. Стоит вернуться туда с новым взглядом.",
+        "",
+        "Квест ALX_ACT01_Q005. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q004"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Вернуться к месту первой встречи",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть подземелье заново",
+          "icon": "minecraft:torch"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить, вызовет ли место воспоминание",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q006",
+      "title": "Знакомые стены",
+      "subtitle": "Familiar Walls",
+      "icon": "minecraft:cobblestone",
+      "x": 12.5,
+      "y": 0.0,
+      "description": [
+        "Алексия чувствует смутное узнавание в очертаниях камня, но не может вспомнить почему.",
+        "",
+        "Квест ALX_ACT01_Q006. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q005"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть стены вместе с Алексией",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Найти деталь, которая кажется ей знакомой",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать новое наблюдение",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 9
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q007",
+      "title": "Оставленный след",
+      "subtitle": "A Left Trace",
+      "icon": "minecraft:trail_ruins_pottery_sherd",
+      "x": 15.0,
+      "y": 0.0,
+      "description": [
+        "В подземелье находится след, который Алексия могла оставить сама до потери памяти.",
+        "",
+        "Квест ALX_ACT01_Q007. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q006"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Расчистить старый след",
+          "icon": "minecraft:brush"
+        },
+        {
+          "type": "item",
+          "title": "Поднять обронённый предмет",
+          "item": "minecraft:flint",
+          "count": 1,
+          "consume": false,
+          "icon": "minecraft:flint"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать находку Алексии",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 9
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q008",
+      "title": "Голос из прошлого",
+      "subtitle": "A Voice from the Past",
+      "icon": "minecraft:note_block",
+      "x": 0.0,
+      "y": 4.0,
+      "description": [
+        "Короткий звук или напев пробуждает у Алексии обрывок голоса, который она когда-то слышала.",
+        "",
+        "Квест ALX_ACT01_Q008. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q007"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Воспроизвести услышанный мотив",
+          "icon": "minecraft:note_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить короткое видение голоса",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать воспоминание о голосе",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 9
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q009",
+      "title": "Тихий вечер",
+      "subtitle": "A Quiet Evening",
+      "icon": "minecraft:campfire",
+      "x": 2.5,
+      "y": 4.0,
+      "description": [
+        "Спокойный вечер у костра. Алексия впервые говорит о том, каково это - не помнить себя.",
+        "",
+        "Квест ALX_ACT01_Q009. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q008"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Разжечь костёр и отдохнуть",
+          "icon": "minecraft:campfire"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разделить ужин с Алексией",
+          "icon": "minecraft:cooked_cod"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить по душам",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q010",
+      "title": "Решение искать дальше",
+      "subtitle": "The Choice to Search On",
+      "icon": "minecraft:lantern",
+      "x": 5.0,
+      "y": 4.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Алексия принимает решение: она хочет найти своё прошлое, даже если правда окажется тяжёлой. Игрок соглашается идти с ней.",
+        "",
+        "Квест ALX_ACT01_Q010. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q009"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог первым находкам",
+          "icon": "minecraft:lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать решение Алексии",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Наметить дальнейший путь",
+          "icon": "minecraft:map"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 31
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "title": "Неожиданное воспоминание",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    },
+    {
+      "title": "Голос из прошлого",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:writable_book",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
+}

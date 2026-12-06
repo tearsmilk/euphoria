@@ -1,0 +1,432 @@
+{
+  "id": "alx_a1_e6",
+  "group": "Сюжет. История Алексии. Акт I «Осколки прошлого»",
+  "title": "VI. Неизвестная магия",
+  "icon": "minecraft:end_crystal",
+  "order": 2060,
+  "quests": [
+    {
+      "id": "euphoria:alx_act01_q051",
+      "title": "За гранью обычного",
+      "subtitle": "Beyond the Ordinary",
+      "icon": "minecraft:end_rod",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "След семьи выводит к явлениям, которых не объяснить обычными законами. Начинается соприкосновение с магией.",
+        "",
+        "Квест ALX_ACT01_Q051. Необязательная ветка «История Алексии».",
+        "Связь с другими этапами: ALX_ACT01_Q050."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q050"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть необычное явление",
+          "icon": "minecraft:end_rod"
+        },
+        {
+          "type": "checkmark",
+          "title": "Почувствовать отклик Алексии",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать первое столкновение с магией",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 24
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q052",
+      "title": "Следы магической энергии",
+      "subtitle": "Traces of Magic",
+      "icon": "minecraft:glowstone_dust",
+      "x": 2.5,
+      "y": 0.0,
+      "description": [
+        "В найденных местах остаются следы магической энергии. Игрок учится их замечать, не владея магией.",
+        "",
+        "Квест ALX_ACT01_Q052. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q051"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти следы магической энергии",
+          "icon": "minecraft:glowstone_dust"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проследить, куда они ведут",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить закономерность",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 24
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q053",
+      "title": "Символы другого мира",
+      "subtitle": "Symbols of Another World",
+      "icon": "minecraft:enchanting_table",
+      "x": 5.0,
+      "y": 0.0,
+      "description": [
+        "Семейный знак оказывается частью письма другого мира. Эти символы нигде в обычном мире не встречаются.",
+        "",
+        "Квест ALX_ACT01_Q053. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q052"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сравнить знак с символами",
+          "icon": "minecraft:enchanting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить воспоминание о письме",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать вывод о другом мире",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 24
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q054",
+      "title": "Знакомый свет",
+      "subtitle": "A Familiar Light",
+      "icon": "minecraft:soul_lantern",
+      "x": 7.5,
+      "y": 0.0,
+      "description": [
+        "Алексия узнаёт особый свет, который помнит с детства. Такой свет бывает только в её родном краю.",
+        "",
+        "Квест ALX_ACT01_Q054. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q053"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти источник знакомого света",
+          "icon": "minecraft:soul_lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить видение родного света",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать воспоминание о свете",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q055",
+      "title": "Человек, знающий больше",
+      "subtitle": "The One Who Knows More",
+      "icon": "minecraft:ender_eye",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Есть тот, кто понимает межмировые явления, - магический NPC Нем Арун. К нему и стоит обратиться.",
+        "",
+        "Квест ALX_ACT01_Q055. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q054"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти Нема Аруна",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с ним о явлениях",
+          "icon": "minecraft:ender_eye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать его объяснения",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q056",
+      "title": "Разговор о невозможном",
+      "subtitle": "A Talk of the Impossible",
+      "icon": "minecraft:amethyst_cluster",
+      "x": 12.5,
+      "y": 0.0,
+      "description": [
+        "Нем Арун подтверждает: Алексия родом из другого мира, из Нифльхейма. Для обычного мира это звучит невозможно.",
+        "",
+        "Квест ALX_ACT01_Q056. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q055"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выслушать подтверждение Нема Аруна",
+          "icon": "minecraft:amethyst_cluster"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разделить потрясение с Алексией",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать слова о Нифльхейме",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q057",
+      "title": "Воспоминание о городе",
+      "subtitle": "A Memory of the City",
+      "icon": "minecraft:lodestone",
+      "x": 15.0,
+      "y": 0.0,
+      "description": [
+        "При словах о Нифльхейме у Алексии оживает образ города - улицы, башни, свет над крышами.",
+        "",
+        "Квест ALX_ACT01_Q057. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q056"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сосредоточиться на образе города",
+          "icon": "minecraft:lodestone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить воспоминание о городе",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать детали города",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 26
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q058",
+      "title": "Город без карты",
+      "subtitle": "The City Off the Map",
+      "icon": "minecraft:filled_map",
+      "x": 0.0,
+      "y": 4.0,
+      "description": [
+        "Город Алексии нельзя найти на обычных картах. Он существует за границей известного мира.",
+        "",
+        "Квест ALX_ACT01_Q058. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q057"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Убедиться, что города нет на картах",
+          "icon": "minecraft:filled_map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Расспросить Нема Аруна о пути туда",
+          "icon": "minecraft:ender_eye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать, что путь лежит через магию",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 26
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q059",
+      "title": "Последнее сомнение",
+      "subtitle": "The Last Doubt",
+      "icon": "minecraft:amethyst_shard",
+      "x": 2.5,
+      "y": 4.0,
+      "description": [
+        "Перед решающим шагом Алексия сомневается: готова ли она узнать всё до конца? Игрок помогает ей решиться.",
+        "",
+        "Квест ALX_ACT01_Q059. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q058"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выслушать последнее сомнение Алексии",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поддержать её выбор",
+          "icon": "minecraft:soul_lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать её решение",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 26
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q060",
+      "title": "След Нифльхейма",
+      "subtitle": "The Trail of Niflheim",
+      "icon": "minecraft:respawn_anchor",
+      "x": 5.0,
+      "y": 4.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Все следы сходятся в одном: дорога домой ведёт в Нифльхейм. Остаётся понять, с чего начать путь туда.",
+        "",
+        "Квест ALX_ACT01_Q060. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q059"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Свести все следы к Нифльхейму",
+          "icon": "minecraft:respawn_anchor"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обсудить начало пути с Немом Аруном",
+          "icon": "minecraft:ender_eye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подготовиться к следующему шагу",
+          "icon": "minecraft:map"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "title": "За гранью обычного",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    },
+    {
+      "title": "Город без карты",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:writable_book",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
+}

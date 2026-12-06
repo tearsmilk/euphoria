@@ -1,0 +1,496 @@
+{
+  "id": "alc_d06",
+  "group": "Ветка. Алкогольная промышленность",
+  "title": "VI. Сидры и медовуха",
+  "icon": "minecraft:apple",
+  "order": 1060,
+  "quests": [
+    {
+      "id": "euphoria:alc_q067",
+      "title": "Яблочный сидр",
+      "subtitle": "Apple Cider",
+      "icon": "minecraft:apple",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Агафья знает, что сидр начинается с кислых яблок, а не сладких.",
+        "",
+        "Требуется: завершённый Акт II Главы II.",
+        "Связь с другими направлениями: ALC_Q014, ALC_Q023."
+      ],
+      "dependencies": [
+        "euphoria:alc_q014",
+        "euphoria:alc_q023"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Собрать яблоки",
+          "item": "minecraft:apple",
+          "count": 24,
+          "consume": false,
+          "icon": "minecraft:apple"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отжать сок",
+          "icon": "minecraft:piston"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить сидр на сидровой культуре",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить сидр",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 38
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q068",
+      "title": "Грушевый сидр",
+      "subtitle": "Pear Cider",
+      "icon": "minecraft:golden_apple",
+      "x": 2.5,
+      "y": 0.0,
+      "description": [
+        "Груша даёт мягкий сидр. Её отжимают позже, когда плод чуть отлежится.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q067"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать груши",
+          "icon": "minecraft:oak_sapling"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дать плодам отлежаться",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить грушевый сидр",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить сидр",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 39
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q069",
+      "title": "Сухой и сладкий",
+      "subtitle": "Dry and Sweet",
+      "icon": "minecraft:sugar",
+      "x": 5.0,
+      "y": 0.0,
+      "description": [
+        "Сухой сидр дображивает полностью, сладкий снимают раньше. Это урок про окно готовности.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q068"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Заложить две партии сидра",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Снять сладкий раньше",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Довести сухой до конца",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить партии",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q070",
+      "title": "Ягодный сидр",
+      "subtitle": "Berry Cider",
+      "icon": "minecraft:sweet_berries",
+      "x": 7.5,
+      "y": 0.0,
+      "description": [
+        "Малина и смородина из сада добавляют цвет и кислинку.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q069"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать малину и смородину",
+          "icon": "minecraft:sweet_berries"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отжать ягоды вместе с яблоками",
+          "icon": "minecraft:piston"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить ягодный сидр",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить сидр",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q071",
+      "title": "Мёд и вода",
+      "subtitle": "Honey and Water",
+      "icon": "minecraft:honey_bottle",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Агафья учит разводить мёд чистой водой в нужной пропорции, указанной в её тетради.",
+        "",
+        "Требуется: завершённый Акт II Главы II.",
+        "Связь с другими направлениями: ALC_Q016, ALC_Q023."
+      ],
+      "dependencies": [
+        "euphoria:alc_q016",
+        "euphoria:alc_q023"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Собрать мёд",
+          "item": "minecraft:honey_bottle",
+          "count": 8,
+          "consume": false,
+          "icon": "minecraft:honey_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Набрать чистой воды",
+          "icon": "minecraft:water_bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Развести мёд",
+          "icon": "minecraft:cauldron"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать пропорцию в журнал",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q072",
+      "title": "Простая медовуха",
+      "subtitle": "Simple Mead",
+      "icon": "minecraft:honey_bottle",
+      "x": 12.5,
+      "y": 0.0,
+      "description": [
+        "Медовуха бродит долго и спокойно. Её главный враг - спешка.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q071"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Заложить медовуху на медовой культуре",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выдержать полный срок",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осветлить",
+          "icon": "minecraft:glass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить медовуху",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q073",
+      "title": "Пряная медовуха",
+      "subtitle": "Spiced Mead",
+      "icon": "minecraft:fern",
+      "x": 15.0,
+      "y": 0.0,
+      "description": [
+        "Чабрец и мята с выгона дают медовухе аромат.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q072"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать чабрец и мяту",
+          "icon": "minecraft:fern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить пряную медовуху",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выдержать срок",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Оценить аромат",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q074",
+      "title": "Выдержанная медовуха",
+      "subtitle": "Aged Mead",
+      "icon": "minecraft:barrel",
+      "x": 0.0,
+      "y": 4.0,
+      "description": [
+        "Медовуха в бочке становится мягче. Бочка после неё пригодится и для других напитков.",
+        "",
+        "Требуется: завершённый Акт III Главы II.",
+        "Связь с другими направлениями: ALC_Q105."
+      ],
+      "dependencies": [
+        "euphoria:alc_q073",
+        "euphoria:alc_q105"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Взять бочку из бондарни",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Залить пряную медовуху",
+          "icon": "minecraft:honey_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выдержать в погребе",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить, что бочка стала медовой",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q075",
+      "title": "Игристый сидр",
+      "subtitle": "Sparkling Cider",
+      "icon": "minecraft:glass_bottle",
+      "x": 2.5,
+      "y": 4.0,
+      "description": [
+        "Сидр с вторичным брожением в крепкой таре - любимый напиток праздников Пади.",
+        "",
+        "Требуется: завершённый Акт II Главы II.",
+        "Связь с другими направлениями: ALC_Q030."
+      ],
+      "dependencies": [
+        "euphoria:alc_q030",
+        "euphoria:alc_q070"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подготовить сидр основы",
+          "icon": "minecraft:apple"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить в толстостенную тару",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выдержать",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Оценить игристость",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q076",
+      "title": "Сидровый двор",
+      "subtitle": "Cider Yard",
+      "icon": "minecraft:bell",
+      "x": 5.0,
+      "y": 4.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Агафья предлагает отдельный двор для сидра и медовухи возле сада.",
+        "",
+        "Требуется: завершённый Акт III Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q074",
+        "euphoria:alc_q075"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Построить сидровый двор",
+          "icon": "minecraft:oak_planks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить пресс у сада",
+          "icon": "minecraft:piston"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перенести медовые бочки",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Открыть двор вместе с Агафьей",
+          "icon": "minecraft:bell"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "title": "Яблочный сидр",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    },
+    {
+      "title": "Выдержанная медовуха",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:wheat",
+    "alpha": 0.07,
+    "tile": 3.0
+  }
+}

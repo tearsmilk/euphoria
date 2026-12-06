@@ -1,0 +1,700 @@
+{
+  "id": "alc_d03",
+  "group": "Ветка. Алкогольная промышленность",
+  "title": "III. Брожение",
+  "icon": "minecraft:brewing_stand",
+  "order": 1030,
+  "quests": [
+    {
+      "id": "euphoria:alc_q023",
+      "title": "Живая культура",
+      "subtitle": "Living Culture",
+      "icon": "minecraft:flower_pot",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Закваска - это живая культура. Ульяна объясняет: от неё зависит, каким выйдет напиток. Нужно научиться выделять и хранить её отдельно.",
+        "",
+        "Требуется: завершённый Акт II Главы II.",
+        "Связь с другими направлениями: ALC_Q010."
+      ],
+      "dependencies": [
+        "euphoria:alc_q010"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Ульяной о культурах",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разделить закваску на три горшка (0/3)",
+          "icon": "minecraft:flower_pot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подкармливать каждую часть по графику",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать, какая часть растёт лучше",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q024",
+      "title": "Дрожжевая полка",
+      "subtitle": "Culture Shelf",
+      "icon": "minecraft:bookshelf",
+      "x": 2.5,
+      "y": 0.0,
+      "description": [
+        "Культуры нужно хранить в прохладе и по порядку. Полка с подписанными горшками - первая дрожжевая библиотека.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q023"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сделать полку для культур",
+          "icon": "minecraft:spruce_slab"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подписать горшки",
+          "icon": "minecraft:name_tag"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перенести культуры на полку (0/3)",
+          "icon": "minecraft:flower_pot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Завести раздел культур в журнале",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 17
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q025",
+      "title": "Прохлада погреба",
+      "subtitle": "Cellar Cool",
+      "icon": "minecraft:snow_block",
+      "x": 5.0,
+      "y": 0.0,
+      "description": [
+        "Брожение любит ровный режим. В погребе нужно поставить указатель режима и научиться держать тёплый и прохладный уголок.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q023"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поставить указатель режима погреба",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отгородить тёплый угол у печной стены",
+          "icon": "minecraft:torch"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отгородить прохладный угол у наружной стены",
+          "icon": "minecraft:snow_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать режим каждой полки",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 18
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q026",
+      "title": "Время брожения",
+      "subtitle": "Fermentation Time",
+      "icon": "minecraft:clock",
+      "x": 7.5,
+      "y": 0.0,
+      "description": [
+        "Партия, снятая рано, недобродит, снятая поздно - перестоит. У каждого напитка своё окно готовности. Ульяна учит его ловить.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q023"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Заложить три пробные партии (0/3)",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Снять первую раньше окна",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Снять вторую в окне",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Снять третью позже окна",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить качество трёх партий",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 18
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q027",
+      "title": "Разбор испорченной партии",
+      "subtitle": "Spoiled Batch Review",
+      "icon": "minecraft:rotten_flesh",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Одна партия испортилась. Вместо того чтобы вылить её молча, Алексия предлагает разобрать причину по журналу. Испорченное идёт в компост.",
+        "",
+        "Алексия: «Ошибка без записи повторится. Ошибка с записью - уже опыт».",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q026"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти испорченную партию по журналу",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить чистоту тары",
+          "icon": "minecraft:water_bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить режим погреба",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить время брожения",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отправить партию в компост",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать причину и правило",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 18
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q028",
+      "title": "Открытое и закрытое брожение",
+      "subtitle": "Open and Closed",
+      "icon": "minecraft:spruce_trapdoor",
+      "x": 12.5,
+      "y": 0.0,
+      "description": [
+        "Одни напитки бродят под тканью, другим нужна плотная крышка с водяным затвором. Деревянная крышка и глиняный затвор - работа для Акта II.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q025"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Подготовить доски для крышек",
+          "item": "minecraft:spruce_planks",
+          "count": 8,
+          "consume": false,
+          "icon": "minecraft:spruce_planks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сделать плотные крышки (0/2)",
+          "icon": "minecraft:spruce_trapdoor"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сделать глиняный водяной затвор",
+          "icon": "minecraft:flower_pot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить партию под тканью и под крышкой",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить результат",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 19
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q029_intel1",
+      "title": "Разведка",
+      "subtitle": "Шесть штаммов",
+      "icon": "minecraft:brown_mushroom",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:alc_q024"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти дикую культуру в старом погребе",
+          "icon": "minecraft:brown_mushroom"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 0.0,
+      "y": 4.0
+    },
+    {
+      "id": "euphoria:alc_q029_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Шесть штаммов",
+      "icon": "minecraft:barrel",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:alc_q029_intel1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Взять культуру из старого чана: элевая",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вывести холодную культуру: лагерная",
+          "icon": "minecraft:snow_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Снять культуру с винограда: винная",
+          "icon": "minecraft:sweet_berries"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 3.0,
+      "y": 4.0
+    },
+    {
+      "id": "euphoria:alc_q029_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Шесть штаммов",
+      "icon": "minecraft:apple",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:alc_q029_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Снять культуру с яблок: сидровая",
+          "icon": "minecraft:apple"
+        },
+        {
+          "type": "checkmark",
+          "title": "Взять культуру у Агафьи: медовая",
+          "icon": "minecraft:honeycomb"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить все шесть на полку (0/6)",
+          "icon": "minecraft:bookshelf"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 6.0,
+      "y": 4.0
+    },
+    {
+      "id": "euphoria:alc_q029",
+      "title": "Шесть штаммов",
+      "subtitle": "Six Strains",
+      "icon": "minecraft:brown_mushroom",
+      "x": 9.0,
+      "y": 4.0,
+      "description": [
+        "По Пади и окрестностям живут разные культуры: в старом пивном чане, на кожице винограда, в улье, на яблоках, в погребе. Собрав шесть, можно подбирать культуру под напиток.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q029_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог: «Шесть штаммов»",
+          "icon": "minecraft:brown_mushroom"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q030",
+      "title": "Вторичное брожение",
+      "subtitle": "Secondary Fermentation",
+      "icon": "minecraft:glass_bottle",
+      "x": 11.5,
+      "y": 4.0,
+      "description": [
+        "Если после основного брожения перелить напиток в плотную тару с подкормкой, он доиграет и станет игристым. Тара должна быть крепкой, иначе её сорвёт.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q028"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Закончить основное брожение партии",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перелить в толстостенные кувшины (0/4)",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Добавить подкормку",
+          "icon": "minecraft:honey_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выдержать в погребе",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить, что ни один кувшин не треснул",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q031",
+      "title": "Осветление",
+      "subtitle": "Clarification",
+      "icon": "minecraft:glass",
+      "x": 14.0,
+      "y": 4.0,
+      "description": [
+        "Мутная партия теряет баллы на дегустационном листе. Отстаивание и аккуратное переливание с осадка делают напиток прозрачным.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q030"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Дать партии отстояться",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Аккуратно слить с осадка",
+          "icon": "minecraft:bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Профильтровать через ткань",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить прозрачность до и после",
+          "icon": "minecraft:glass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q032",
+      "title": "Контроль вкуса",
+      "subtitle": "Taste Control",
+      "icon": "minecraft:spyglass",
+      "x": 0.0,
+      "y": 8.0,
+      "description": [
+        "Ульяна доверяет игроку оценку партий. Три партии подряд должны выйти хорошего качества, без единой ошибки в журнале.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q027",
+        "euphoria:alc_q031"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Заложить три партии по правилам журнала (0/3)",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Оценить каждую на дегустационном столе",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить качество «Хорошее» у всех трёх",
+          "icon": "minecraft:emerald"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить подпись Ульяны в журнале",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 21
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q033",
+      "title": "Холодное брожение",
+      "subtitle": "Cold Fermentation",
+      "icon": "minecraft:blue_ice",
+      "x": 2.5,
+      "y": 8.0,
+      "description": [
+        "С электричеством в Пади можно держать холод весь год. Холодильная камера даёт ровный низкий режим, и лагерная культура раскрывается полностью.",
+        "",
+        "Требуется: завершённый Акт VIII Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q032"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать холодильную камеру брожения",
+          "icon": "minecraft:blue_ice"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подключить камеру к сети",
+          "icon": "minecraft:redstone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить партию на лагерной культуре",
+          "icon": "minecraft:snow_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выдержать партию в холодном режиме",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать прирост качества",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 22
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q034",
+      "title": "Мастер брожения",
+      "subtitle": "Fermentation Master",
+      "icon": "minecraft:enchanted_book",
+      "x": 5.0,
+      "y": 8.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Игрок знает все культуры и режимы. Ульяна признаёт: дальше она учиться у игрока будет сама.",
+        "",
+        "Требуется: завершённый Акт VIII Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q029",
+        "euphoria:alc_q033"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Заложить партии на всех шести культурах (0/6)",
+          "icon": "minecraft:bookshelf"
+        },
+        {
+          "type": "checkmark",
+          "title": "Провести партии в трёх режимах погреба (0/3)",
+          "icon": "minecraft:compass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить качество «Высокое» в любой партии",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать журнал брожения Ульяне",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 39
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "title": "Живая культура",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 14.5,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    },
+    {
+      "title": "Шесть штаммов",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 16.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    },
+    {
+      "title": "Контроль вкуса",
+      "x": -1.0,
+      "y": 7.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:wheat",
+    "alpha": 0.07,
+    "tile": 3.0
+  }
+}

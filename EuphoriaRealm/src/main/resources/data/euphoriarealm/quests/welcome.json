@@ -1,0 +1,58 @@
+{
+  "id": "welcome",
+  "group": "Euphoria",
+  "title": "Добро пожаловать",
+  "icon": "minecraft:writable_book",
+  "order": 0,
+  "quests": [
+    {
+      "id": "euphoria:welcome_book",
+      "title": "Книга квестов",
+      "subtitle": "Как пользоваться журналом",
+      "icon": "minecraft:writable_book",
+      "shape": "circle",
+      "size": 1.25,
+      "x": 0.0,
+      "y": 0.0,
+      "description": [
+        "Это книга квестов Euphoria. Она открывается клавишей G.",
+        "",
+        "Слева - главы, справа - карта квестов. Холст можно двигать мышью и приближать колесом. Закрытые квесты затемнены: сначала нужно выполнить те, от которых тянутся линии.",
+        "",
+        "Отметьте эту задачу, затем заберите награду кнопкой внизу окна."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Прочитать и отметить"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:bread",
+          "count": 2
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "regions": [
+    {
+      "title": "Книга квестов",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 2.0,
+      "h": 2.0,
+      "fill": "#1A5030A0",
+      "borderItem": "minecraft:amethyst_shard",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:amethyst_shard",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
+}

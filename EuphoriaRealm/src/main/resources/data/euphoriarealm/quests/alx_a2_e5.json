@@ -1,0 +1,435 @@
+{
+  "id": "alx_a2_e5",
+  "group": "Сюжет. История Алексии. Акт II «Дорога домой»",
+  "title": "V. Те, кто её помнит",
+  "icon": "minecraft:player_head",
+  "order": 2150,
+  "quests": [
+    {
+      "id": "euphoria:alx_act02_q106",
+      "title": "Старый сосед",
+      "subtitle": "The Old Neighbor",
+      "icon": "minecraft:composter",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Игрок находит человека, когда-то жившего рядом с семьёй Алексии. Полноценный диалог и достоверные воспоминания свидетеля.",
+        "",
+        "Квест ALX_ACT02_Q106. Необязательная ветка «История Алексии».",
+        "Связь с другими этапами: ALX_ACT02_Q105."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q105"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти старого соседа",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с ним о семье",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать воспоминания соседа",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q107",
+      "title": "Девочка из прошлого",
+      "subtitle": "The Girl from the Past",
+      "icon": "minecraft:player_head",
+      "x": 2.5,
+      "y": 0.0,
+      "description": [
+        "Один из жителей начинает узнавать Алексию. Реакция соответствует её возрасту, внешности и времени отсутствия - без мгновенного узнавания всеми.",
+        "",
+        "Квест ALX_ACT02_Q107. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q106"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Встретить узнавшего Алексию жителя",
+          "icon": "minecraft:player_head"
+        },
+        {
+          "type": "checkmark",
+          "title": "Увидеть осторожную реакцию узнавания",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать слова жителя",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q108",
+      "title": "Знакомое имя",
+      "subtitle": "A Familiar Name",
+      "icon": "minecraft:name_tag",
+      "x": 5.0,
+      "y": 0.0,
+      "description": [
+        "Игрок узнаёт о личности Алексии до потери памяти. Если у неё было другое имя, его происхождение объясняется; имя Алексия от Лиоры сохраняется, и она сама решает, как называться дальше.",
+        "",
+        "Квест ALX_ACT02_Q108. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q107"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Узнать прежнее имя Алексии",
+          "icon": "minecraft:name_tag"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дать Алексии решить, как называться",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать её выбор",
+          "icon": "minecraft:written_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q109",
+      "title": "Друг семьи",
+      "subtitle": "A Friend of the Family",
+      "icon": "minecraft:cake",
+      "x": 7.5,
+      "y": 0.0,
+      "description": [
+        "Игрок знакомится с человеком, близко знавшим родителей Алексии. Он делится важными сведениями о семейной жизни.",
+        "",
+        "Квест ALX_ACT02_Q109. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q108"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти друга семьи",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разделить беседу за столом",
+          "icon": "minecraft:cake"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать сведения о семье",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q110",
+      "title": "Дни, которых она не помнит",
+      "subtitle": "The Days She Doesn't Remember",
+      "icon": "minecraft:clock",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Полноценное интерактивное воспоминание: игрок наблюдает обычный день семьи Алексии.",
+        "",
+        "Квест ALX_ACT02_Q110. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q109"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Войти в интерактивное воспоминание",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Прожить обычный день семьи",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать воспоминание",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q111",
+      "title": "Последняя встреча",
+      "subtitle": "The Last Meeting",
+      "icon": "minecraft:soul_lantern",
+      "x": 12.5,
+      "y": 0.0,
+      "description": [
+        "Свидетель рассказывает о последнем известном разговоре с родителями Алексии. Диалог полный, но пределы достоверности оговорены.",
+        "",
+        "Квест ALX_ACT02_Q111. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q110"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выслушать рассказ о последней встрече",
+          "icon": "minecraft:soul_lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить, что достоверно, а что нет",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать показания",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q112",
+      "title": "След исчезновения",
+      "subtitle": "Trace of the Vanishing",
+      "icon": "minecraft:paper",
+      "x": 15.0,
+      "y": 0.0,
+      "description": [
+        "Игрок находит документы, связанные с исчезновением Алексии. Картина произошедшего начинает складываться.",
+        "",
+        "Квест ALX_ACT02_Q112. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q111"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Собрать документы об исчезновении",
+          "item": "minecraft:paper",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сложить события по порядку",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить пробелы в картине",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q113",
+      "title": "Неизвестная угроза",
+      "subtitle": "An Unknown Threat",
+      "icon": "minecraft:soul_torch",
+      "x": 0.0,
+      "y": 4.0,
+      "description": [
+        "Игрок узнаёт об обстоятельствах, из-за которых семья могла оказаться в опасности. Причина обоснована и не привязана автоматически к Великому Разлому.",
+        "",
+        "Квест ALX_ACT02_Q113. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q112"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Узнать об угрозе семье",
+          "icon": "minecraft:soul_torch"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обсудить опасность с Алексией",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать обоснованную причину",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q114",
+      "title": "Разговор, которого она боялась",
+      "subtitle": "The Talk She Feared",
+      "icon": "minecraft:amethyst_shard",
+      "x": 2.5,
+      "y": 4.0,
+      "description": [
+        "Алексия понимает, что её воспоминания могут хранить болезненную правду. Игрок может поддержать её, без искусственной драмы.",
+        "",
+        "Квест ALX_ACT02_Q114. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q113"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Алексией о тяжёлой правде",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поддержать её",
+          "icon": "minecraft:soul_lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать её чувства",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q115",
+      "title": "Почти дома",
+      "subtitle": "Almost Home",
+      "icon": "minecraft:lodestone",
+      "x": 5.0,
+      "y": 4.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Игрок подтверждает местоположение родительского дома. Но для доступа к нему нужно решить оставшиеся вопросы.",
+        "",
+        "Квест ALX_ACT02_Q115. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q114"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подтвердить расположение дома",
+          "icon": "minecraft:lodestone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить дом на карте",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать, что мешает войти",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "title": "Старый сосед",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    },
+    {
+      "title": "Неизвестная угроза",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:writable_book",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
+}

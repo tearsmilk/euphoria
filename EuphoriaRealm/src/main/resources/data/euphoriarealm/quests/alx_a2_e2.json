@@ -1,0 +1,441 @@
+{
+  "id": "alx_a2_e2",
+  "group": "Сюжет. История Алексии. Акт II «Дорога домой»",
+  "title": "II. За границу миров",
+  "icon": "minecraft:ender_pearl",
+  "order": 2120,
+  "quests": [
+    {
+      "id": "euphoria:alx_act02_q076",
+      "title": "Подготовка к путешествию",
+      "subtitle": "Preparing to Travel",
+      "icon": "minecraft:bundle",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Игрок собирает обычные припасы и сюжетные предметы. Дорогих материалов, механизмов и магических инструментов не требуется.",
+        "",
+        "Квест ALX_ACT02_Q076. Необязательная ветка «История Алексии».",
+        "Связь с другими этапами: ALX_ACT02_Q075."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q075"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Собрать припасы в дорогу",
+          "item": "minecraft:bread",
+          "count": 8,
+          "consume": false,
+          "icon": "minecraft:bread"
+        },
+        {
+          "type": "item",
+          "title": "Запасти источники света",
+          "item": "minecraft:torch",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:torch"
+        },
+        {
+          "type": "checkmark",
+          "title": "Уложить вещи для путешествия",
+          "icon": "minecraft:bundle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 35
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q077",
+      "title": "Вещи, которые стоит взять",
+      "subtitle": "Things Worth Taking",
+      "icon": "minecraft:item_frame",
+      "x": 2.5,
+      "y": 0.0,
+      "description": [
+        "Алексия выбирает личные вещи и документы, найденные в первом акте, которые хочет взять с собой. Спокойный личный разговор.",
+        "",
+        "Квест ALX_ACT02_Q077. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q076"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Помочь Алексии выбрать личные вещи",
+          "icon": "minecraft:item_frame"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отобрать нужные документы",
+          "icon": "minecraft:written_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить о том, что ей дорого",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 36
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q078",
+      "title": "Письмо перед отъездом",
+      "subtitle": "A Letter Before Leaving",
+      "icon": "minecraft:writable_book",
+      "x": 5.0,
+      "y": 0.0,
+      "description": [
+        "Игрок и Алексия навещают Лиору. Алексия оставляет ей письмо и копию дневника на случай, если дорога окажется долгой.",
+        "",
+        "Квест ALX_ACT02_Q078. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q077"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Подготовить письмо для Лиоры",
+          "item": "minecraft:paper",
+          "count": 1,
+          "consume": false,
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Написать прощальное письмо",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Оставить Лиоре копию дневника",
+          "icon": "minecraft:book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 36
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q079",
+      "title": "Последний вечер",
+      "subtitle": "The Last Evening",
+      "icon": "minecraft:campfire",
+      "x": 7.5,
+      "y": 0.0,
+      "description": [
+        "Спокойный вечер перед путешествием. Алексия делится ожиданиями и страхами, у игрока есть несколько вариантов ответа.",
+        "",
+        "Квест ALX_ACT02_Q079. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q078"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Провести вечер у костра",
+          "icon": "minecraft:campfire"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать ожидания и страхи Алексии",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разделить последний ужин перед дорогой",
+          "icon": "minecraft:cooked_cod"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 36
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q080",
+      "title": "Место перехода",
+      "subtitle": "The Crossing Point",
+      "icon": "minecraft:lodestone",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Игрок прибывает к подготовленной точке перехода. Нем Арун объясняет правила путешествия, но не даёт знаний об открытии порталов.",
+        "",
+        "Квест ALX_ACT02_Q080. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q079"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Прийти к точке перехода",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать правила путешествия",
+          "icon": "minecraft:lodestone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подтвердить готовность к переходу",
+          "icon": "minecraft:ender_eye"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 37
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q081",
+      "title": "Открытие врат",
+      "subtitle": "Opening the Gate",
+      "icon": "minecraft:end_portal_frame",
+      "x": 12.5,
+      "y": 0.0,
+      "description": [
+        "Нем Арун сам открывает портал в Нифльхейм. Кат-сцена: врата разгораются, и Алексия откликается на знакомую магическую энергию.",
+        "",
+        "Квест ALX_ACT02_Q081. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q080"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Наблюдать, как Нем Арун открывает портал",
+          "icon": "minecraft:ender_eye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дождаться полного раскрытия врат",
+          "icon": "minecraft:end_portal_frame"
+        },
+        {
+          "type": "checkmark",
+          "title": "Увидеть, как Алексия чувствует родную энергию",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 37
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q082",
+      "title": "По ту сторону",
+      "subtitle": "The Other Side",
+      "icon": "minecraft:ender_pearl",
+      "x": 15.0,
+      "y": 0.0,
+      "description": [
+        "Игрок, Алексия и Нем Арун проходят через портал. Игрок физически оказывается в Нифльхейме - это настоящее посещение мира, а не воспоминание.",
+        "",
+        "Квест ALX_ACT02_Q082. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q081"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Пройти через портал",
+          "icon": "minecraft:ender_pearl"
+        },
+        {
+          "type": "checkmark",
+          "title": "Оказаться в Нифльхейме",
+          "icon": "minecraft:amethyst_cluster"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить прибытие в другой мир",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 37
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q083",
+      "title": "Воздух родного мира",
+      "subtitle": "The Air of Home",
+      "icon": "minecraft:soul_lantern",
+      "x": 0.0,
+      "y": 4.0,
+      "description": [
+        "Алексия начинает узнавать особенности окружающего мира. Первая прогулка по доступной территории и несколько контекстных воспоминаний.",
+        "",
+        "Квест ALX_ACT02_Q083. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q082"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Пройтись по первой территории",
+          "icon": "minecraft:soul_lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить контекстные воспоминания Алексии",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать первые впечатления",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 38
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q084",
+      "title": "Дорога к городу",
+      "subtitle": "The Road to the City",
+      "icon": "minecraft:dirt_path",
+      "x": 2.5,
+      "y": 4.0,
+      "description": [
+        "Игрок идёт по безопасному сюжетному маршруту. По пути - необычные природные явления, магическая флора и древняя архитектура. Свободное исследование всего Нифльхейма пока закрыто.",
+        "",
+        "Квест ALX_ACT02_Q084. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q083"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Идти по сюжетному маршруту",
+          "icon": "minecraft:dirt_path"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть магическую флору",
+          "icon": "minecraft:glow_lichen"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть древние сооружения у дороги",
+          "icon": "minecraft:amethyst_cluster"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 38
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q085",
+      "title": "Город на горизонте",
+      "subtitle": "The City on the Horizon",
+      "icon": "minecraft:spyglass",
+      "x": 5.0,
+      "y": 4.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Игрок впервые видит родной город Алексии. Масштабная эмоциональная сцена: Алексия узнаёт отдельные элементы архитектуры. Открывается следующий этап.",
+        "",
+        "Квест ALX_ACT02_Q085. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q084"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Увидеть город на горизонте",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разделить с Алексией миг узнавания",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать первое впечатление о городе",
+          "icon": "minecraft:written_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "title": "Подготовка к путешествию",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    },
+    {
+      "title": "Воздух родного мира",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:writable_book",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
+}

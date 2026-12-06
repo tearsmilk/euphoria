@@ -1,0 +1,672 @@
+{
+  "id": "alc_d02",
+  "group": "Ветка. Алкогольная промышленность",
+  "title": "II. Сельское хозяйство",
+  "icon": "minecraft:wheat",
+  "order": 1020,
+  "quests": [
+    {
+      "id": "euphoria:alc_q011",
+      "title": "Старый выгон",
+      "subtitle": "Old Pasture",
+      "icon": "minecraft:grass_block",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "За Падью лежит заброшенный выгон: ровная земля, ручей и остатки старого сада. Агроном Степан Межник готов размежевать участок, если игрок расчистит его.",
+        "",
+        "Требуется: завершённый Акт II Главы II.",
+        "Связь с другими направлениями: ALC_Q010."
+      ],
+      "dependencies": [
+        "euphoria:alc_q010"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти старый выгон по плану Ульяны",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить со Степаном Межником",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Расчистить кусты и сухостой",
+          "icon": "minecraft:iron_axe"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить изгородь вокруг участка",
+          "icon": "minecraft:oak_fence"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разметить грядки, сад, хмельник и пасеку (0/4)",
+          "icon": "minecraft:oak_sign"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q012",
+      "title": "Ячменное поле",
+      "subtitle": "Barley Field",
+      "icon": "minecraft:wheat",
+      "x": 2.5,
+      "y": 0.0,
+      "description": [
+        "Ячмень - основа солода. Степан даёт первые семена и объясняет: поле нужно вспахать, увлажнить и собрать вовремя, перезревший колос теряет качество.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q011"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить у Степана семена ячменя",
+          "icon": "minecraft:wheat_seeds"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вспахать поле",
+          "icon": "minecraft:iron_hoe"
+        },
+        {
+          "type": "checkmark",
+          "title": "Провести воду к полю",
+          "icon": "minecraft:water_bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать урожай ячменя",
+          "icon": "minecraft:wheat"
+        },
+        {
+          "type": "item",
+          "title": "Сдать зерно Степану на проверку",
+          "item": "minecraft:wheat",
+          "count": 32,
+          "consume": false,
+          "icon": "minecraft:wheat"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 11
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q013",
+      "title": "Хмельник",
+      "subtitle": "Hop Yard",
+      "icon": "minecraft:vine",
+      "x": 5.0,
+      "y": 0.0,
+      "description": [
+        "Хмель растёт вверх по шпалерам. Нужны столбы, верёвки и терпение: первый урожай мелкий, но для таверны хватит.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q011"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Свить шпалерные верёвки",
+          "item": "minecraft:string",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:string"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить столбы шпалер (0/8)",
+          "icon": "minecraft:oak_fence"
+        },
+        {
+          "type": "checkmark",
+          "title": "Высадить хмель",
+          "icon": "minecraft:vine"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать шишки хмеля",
+          "icon": "minecraft:shears"
+        },
+        {
+          "type": "checkmark",
+          "title": "Просушить хмель на чердаке",
+          "icon": "minecraft:hay_block"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 12
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q014",
+      "title": "Сад над Падью",
+      "subtitle": "Orchard",
+      "icon": "minecraft:oak_sapling",
+      "x": 7.5,
+      "y": 0.0,
+      "description": [
+        "Старые яблони одичали. Степан учит обрезать их и прививать черенки груши и сливы. Ягодные кусты сажают вдоль изгороди.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q011"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Обрезать старые яблони (0/5)",
+          "icon": "minecraft:shears"
+        },
+        {
+          "type": "checkmark",
+          "title": "Посадить молодые деревья: груша и слива (0/4)",
+          "icon": "minecraft:oak_sapling"
+        },
+        {
+          "type": "item",
+          "title": "Собрать ягоды для кустов малины и смородины",
+          "item": "minecraft:sweet_berries",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:sweet_berries"
+        },
+        {
+          "type": "checkmark",
+          "title": "Удобрить сад",
+          "icon": "minecraft:bone_meal"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать первый урожай",
+          "icon": "minecraft:apple"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 12
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q015",
+      "title": "Виноградная терраса",
+      "subtitle": "Vine Terrace",
+      "icon": "minecraft:vine",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Южный склон над выгоном прогревается лучше всего. Если выложить террасы, там приживётся виноград. Лоза дорогая, Степан даст две, остальное - черенками.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q011"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Добыть камень для подпорных стенок",
+          "item": "minecraft:cobblestone",
+          "count": 48,
+          "consume": false,
+          "icon": "minecraft:cobblestone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выложить три террасы на склоне (0/3)",
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Посадить красную и белую лозу",
+          "icon": "minecraft:vine"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить опоры для лозы",
+          "icon": "minecraft:oak_fence"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить участки террасы в журнале",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 12
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q016",
+      "title": "Пасека",
+      "subtitle": "Apiary",
+      "icon": "minecraft:beehive",
+      "x": 12.5,
+      "y": 0.0,
+      "description": [
+        "Пасечница Агафья Пчелина продаёт рамочные ульи и учит, как брать мёд, не губя рой. Мёд нужен для медовухи и как сладкая основа.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q011"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Агафьей Пчелиной",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить рамочные ульи (0/3)",
+          "icon": "minecraft:beehive"
+        },
+        {
+          "type": "checkmark",
+          "title": "Посадить цветы рядом с ульями",
+          "icon": "minecraft:poppy"
+        },
+        {
+          "type": "checkmark",
+          "title": "Развести дымарь у ульев",
+          "icon": "minecraft:campfire"
+        },
+        {
+          "type": "item",
+          "title": "Собрать мёд",
+          "item": "minecraft:honey_bottle",
+          "count": 4,
+          "consume": false,
+          "icon": "minecraft:honey_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 13
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q017",
+      "title": "Компост из жмыха",
+      "subtitle": "Pomace Compost",
+      "icon": "minecraft:composter",
+      "x": 15.0,
+      "y": 0.0,
+      "description": [
+        "После пресса и затора остаётся жмых и дробина. Выбрасывать жалко: в компосте они станут удобрением для поля.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q012",
+        "euphoria:alc_q014"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поставить компостные ящики (0/3)",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить жмых после прессования",
+          "icon": "minecraft:apple"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить дробину после затора",
+          "icon": "minecraft:wheat"
+        },
+        {
+          "type": "item",
+          "title": "Получить удобрение",
+          "item": "minecraft:bone_meal",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:bone_meal"
+        },
+        {
+          "type": "checkmark",
+          "title": "Удобрить поле и сад",
+          "icon": "minecraft:farmland"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 14
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q018",
+      "title": "Водовод к полям",
+      "subtitle": "Irrigation",
+      "icon": "minecraft:water_bucket",
+      "x": 0.0,
+      "y": 4.0,
+      "description": [
+        "Носить воду ведрами долго. Ручей можно отвести канавой и деревянным желобом к полю и саду.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q012"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Прокопать канаву от ручья",
+          "icon": "minecraft:iron_shovel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Положить деревянный желоб через овраг",
+          "icon": "minecraft:oak_trapdoor"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пустить воду к полю",
+          "icon": "minecraft:water_bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить, что все грядки увлажнены",
+          "icon": "minecraft:farmland"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 14
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q019",
+      "title": "Солодовня",
+      "subtitle": "Malt House",
+      "icon": "minecraft:smoker",
+      "x": 2.5,
+      "y": 4.0,
+      "description": [
+        "Зерно нужно прорастить, просушить и смолоть. Ульяна сушила солод на противне у печки, но для партий побольше нужен солодовый настил и сушка потоком тёплого воздуха.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q012"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сложить солодовый настил",
+          "icon": "minecraft:spruce_slab"
+        },
+        {
+          "type": "checkmark",
+          "title": "Замочить и прорастить ячмень",
+          "icon": "minecraft:wheat"
+        },
+        {
+          "type": "checkmark",
+          "title": "Просушить солод над огнём",
+          "icon": "minecraft:smoker"
+        },
+        {
+          "type": "checkmark",
+          "title": "Смолоть солод",
+          "icon": "minecraft:grindstone"
+        },
+        {
+          "type": "item",
+          "title": "Подготовить зерно на следующую партию солода",
+          "item": "minecraft:wheat",
+          "count": 24,
+          "consume": false,
+          "icon": "minecraft:wheat"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 14
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q020",
+      "title": "Сортовые семена",
+      "subtitle": "Selected Seeds",
+      "icon": "minecraft:wheat_seeds",
+      "x": 5.0,
+      "y": 4.0,
+      "description": [
+        "Степан отбирает лучшие колосья и плоды на семена. Сортовые семена дают урожай высокого качества и открывают новые культуры: овёс, просо, кукурузу, мяту.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q017",
+        "euphoria:alc_q018"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить со Степаном об отборе",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отобрать лучшие колосья с поля (0/10)",
+          "icon": "minecraft:wheat"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отобрать лучшие плоды из сада (0/5)",
+          "icon": "minecraft:apple"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить семенной сундук",
+          "icon": "minecraft:chest"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить сортовые семена",
+          "icon": "minecraft:wheat_seeds"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q021",
+      "title": "Зернохранилище",
+      "subtitle": "Granary",
+      "icon": "minecraft:hay_block",
+      "x": 7.5,
+      "y": 4.0,
+      "description": [
+        "Зерно сыреет и портится. Нужен сухой амбар на сваях с продухами, иначе качество урожая падает ещё до солодовни.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q019"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Заготовить брёвна для свай",
+          "item": "minecraft:oak_log",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:oak_log"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить амбар на сваях",
+          "icon": "minecraft:oak_planks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сделать продухи",
+          "icon": "minecraft:oak_trapdoor"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить лари для зерна (0/4)",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить урожай на хранение",
+          "icon": "minecraft:hay_block"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q022",
+      "title": "Урожай всего хозяйства",
+      "subtitle": "Full Harvest",
+      "icon": "minecraft:hay_block",
+      "x": 10.0,
+      "y": 4.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Хозяйство заработало: поле, хмельник, сад, терраса и пасека. Степан предлагает собрать весь урожай за один сезон и показать его в Пади.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q013",
+        "euphoria:alc_q015",
+        "euphoria:alc_q016",
+        "euphoria:alc_q020",
+        "euphoria:alc_q021"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Собрать зерно",
+          "item": "minecraft:wheat",
+          "count": 64,
+          "consume": false,
+          "icon": "minecraft:wheat"
+        },
+        {
+          "type": "item",
+          "title": "Собрать плоды",
+          "item": "minecraft:apple",
+          "count": 24,
+          "consume": false,
+          "icon": "minecraft:apple"
+        },
+        {
+          "type": "item",
+          "title": "Собрать ягоды и виноград",
+          "item": "minecraft:sweet_berries",
+          "count": 24,
+          "consume": false,
+          "icon": "minecraft:sweet_berries"
+        },
+        {
+          "type": "item",
+          "title": "Собрать мёд",
+          "item": "minecraft:honey_bottle",
+          "count": 6,
+          "consume": false,
+          "icon": "minecraft:honey_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать хмель",
+          "icon": "minecraft:vine"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать урожай Степану и Ульяне",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 33
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "title": "Старый выгон",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    },
+    {
+      "title": "Водовод к полям",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 12.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:wheat",
+    "alpha": 0.07,
+    "tile": 3.0
+  }
+}

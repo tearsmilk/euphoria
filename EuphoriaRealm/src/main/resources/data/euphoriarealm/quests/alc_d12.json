@@ -1,0 +1,767 @@
+{
+  "id": "alc_d12",
+  "group": "Ветка. Алкогольная промышленность",
+  "title": "XII. Коллекционер",
+  "icon": "minecraft:item_frame",
+  "order": 1120,
+  "quests": [
+    {
+      "id": "euphoria:alc_q137",
+      "title": "Витрина коллекции",
+      "subtitle": "Collection Display",
+      "icon": "minecraft:item_frame",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Коллекционер Елисей Витринин заходит в таверну и замечает дегустационные листы. Он предлагает собрать коллекцию всех напитков Пади и ставит в зале витрину.",
+        "",
+        "Елисей: «Я не пью, я храню. Бутылка в витрине говорит больше, чем бутылка на столе».",
+        "",
+        "Требуется: завершённый Акт II Главы II.",
+        "Связь с другими направлениями: ALC_Q009."
+      ],
+      "dependencies": [
+        "euphoria:alc_q009"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Елисеем Витрининым",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить витрину в таверне",
+          "icon": "minecraft:item_frame"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать в витрину первую партию",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить книгу коллекции",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q138",
+      "title": "Двадцать напитков",
+      "subtitle": "Twenty Drinks",
+      "icon": "minecraft:item_frame",
+      "x": 2.5,
+      "y": 0.0,
+      "description": [
+        "Первая полка витрины. Елисей просит двадцать разных напитков, неважно какого качества, лишь бы разные.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q137"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сдать пиво и медовуху",
+          "icon": "minecraft:honey_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать сидры",
+          "icon": "minecraft:apple"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать домашние вина",
+          "icon": "minecraft:red_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать 20 разных напитков (0/20)",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q139",
+      "title": "Все категории",
+      "subtitle": "Every Category",
+      "icon": "minecraft:item_frame",
+      "x": 5.0,
+      "y": 0.0,
+      "description": [
+        "Вторая полка - по одному напитку каждой из девяти категорий: пиво, вино, сидр, медовуха, крепкий, ликёр, купаж, региональный, легендарный. Легендарную полку Елисей пока держит пустой.",
+        "",
+        "Требуется: завершённый Акт IV Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q138"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Пиво",
+          "icon": "minecraft:honey_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вино",
+          "icon": "minecraft:red_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сидр",
+          "icon": "minecraft:apple"
+        },
+        {
+          "type": "checkmark",
+          "title": "Медовуха",
+          "icon": "minecraft:honeycomb"
+        },
+        {
+          "type": "checkmark",
+          "title": "Крепкий напиток",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать напитки восьми доступных категорий (0/8)",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q140",
+      "title": "Редкий экземпляр",
+      "subtitle": "Rare Specimen",
+      "icon": "minecraft:amethyst_shard",
+      "x": 7.5,
+      "y": 0.0,
+      "description": [
+        "Елисею нужен первый напиток редкой ступени. Он подскажет, какие из известных игроку напитков редкие.",
+        "",
+        "Требуется: завершённый Акт IV Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q139"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Спросить Елисея о редких напитках",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выбрать рецепт редкого напитка",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выпустить партию",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать редкий напиток в витрину",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q141_e1",
+      "title": "Работа 1/3",
+      "subtitle": "Шесть мест",
+      "icon": "minecraft:barrel",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:alc_q140"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Таверна «Тёплый забой»: старый рецепт Ульяны",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Старый выгон: напиток Степана",
+          "icon": "minecraft:wheat"
+        },
+        {
+          "type": "checkmark",
+          "title": "Солнечная терраса: напиток Веры",
+          "icon": "minecraft:vine"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 10.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:alc_q141_e2",
+      "title": "Работа 2/3",
+      "subtitle": "Шесть мест",
+      "icon": "minecraft:deepslate_bricks",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:alc_q141_e1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Погреба Пади: напиток Платона",
+          "icon": "minecraft:deepslate_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Медная слобода: напиток Тихона",
+          "icon": "minecraft:copper_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заводская площадка: напиток Аркадия",
+          "icon": "minecraft:hopper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 13.0,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:alc_q141",
+      "title": "Шесть мест",
+      "subtitle": "Six Places",
+      "icon": "minecraft:map",
+      "x": 16.0,
+      "y": 0.0,
+      "description": [
+        "Елисей знает: в каждом из шести мест Пади есть свой напиток, который делают только из местного сырья. Его нужно найти, понять и повторить.",
+        "",
+        "Требуется: завершённый Акт IV Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q141_e2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сдать все шесть в витрину",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q142",
+      "title": "Региональные напитки",
+      "subtitle": "Regional Drinks",
+      "icon": "minecraft:filled_map",
+      "x": 0.0,
+      "y": 4.0,
+      "description": [
+        "За пределами Пади растёт тлеющее зерно - тёплое на ощупь даже зимой. Из него и местных культур выходят региональные напитки.",
+        "",
+        "Требуется: завершённый Акт IV Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q141"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти тлеющее зерно в окрестностях",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Вырастить тлеющее зерно на выгоне",
+          "icon": "minecraft:blaze_powder"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сбродить основу из тлеющего зерна",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выпустить 5 региональных напитков (0/5)",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать их в витрину",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q143",
+      "title": "Лунная ягода",
+      "subtitle": "Moonberry",
+      "icon": "minecraft:glow_berries",
+      "x": 2.5,
+      "y": 4.0,
+      "description": [
+        "Елисей рассказывает о ягоде, что спеет только в лунную ночь. Её нужно найти, пересадить и собрать до рассвета.",
+        "",
+        "Требуется: завершённый Акт IV Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q142"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти куст лунной ягоды",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пересадить куст на выгон",
+          "icon": "minecraft:iron_shovel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать урожай в лунную ночь",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сбродить напиток из лунной ягоды",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать в витрину",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q144",
+      "title": "Эпическая партия",
+      "subtitle": "Epic Batch",
+      "icon": "minecraft:diamond",
+      "x": 5.0,
+      "y": 4.0,
+      "description": [
+        "Эпический напиток требует всего, чему игрок научился: сортового сырья, нужной культуры, бочки, купажа и чистого анализа.",
+        "",
+        "Требуется: завершённый Акт IX Главы II.",
+        "Связь с другими направлениями: ALC_Q124."
+      ],
+      "dependencies": [
+        "euphoria:alc_q124",
+        "euphoria:alc_q143"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выбрать рецепт эпического напитка",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Провести партию через выдержку",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Довести купажом до профиля",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить чистый анализ",
+          "icon": "minecraft:observer"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать эпический напиток качества «Высокое»",
+          "icon": "minecraft:diamond"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q145",
+      "title": "Сто напитков",
+      "subtitle": "Hundred Drinks",
+      "icon": "minecraft:item_frame",
+      "x": 7.5,
+      "y": 4.0,
+      "description": [
+        "Витрина таверны заполнена. Елисей переносит коллекцию в отдельный зал и просит сотню разных напитков.",
+        "",
+        "Требуется: завершённый Акт IX Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q144"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Построить зал витрины",
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перенести коллекцию в зал",
+          "icon": "minecraft:item_frame"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать 100 напитков (0/100)",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q146",
+      "title": "Легендарные рецепты",
+      "subtitle": "Legendary Recipes",
+      "icon": "minecraft:enchanted_book",
+      "x": 10.0,
+      "y": 4.0,
+      "description": [
+        "У Елисея хранятся три легендарных рецепта Пади. Он отдаст их только хранителю погреба: легендарный напиток требует бочки и времени.",
+        "",
+        "Требуется: завершённый Акт IX Главы II.",
+        "Связь с другими направлениями: ALC_Q114."
+      ],
+      "dependencies": [
+        "euphoria:alc_q114",
+        "euphoria:alc_q145"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Показать Елисею ключи от Погребов Пади",
+          "icon": "minecraft:tripwire_hook"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить три легендарных рецепта",
+          "icon": "minecraft:enchanted_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить легендарную партию в бочку",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выдержать полный срок",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выпустить легендарный напиток",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать его в витрину",
+          "icon": "minecraft:item_frame"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q147",
+      "title": "Шедевр",
+      "subtitle": "Masterpiece",
+      "icon": "minecraft:nether_star",
+      "x": 12.5,
+      "y": 4.0,
+      "description": [
+        "Высшая ступень качества. Ни одной ошибки от поля до бутылки: сортовое сырьё, своя культура, верное окно брожения, чистое сердце, выдержка, купаж, анализ.",
+        "",
+        "Алексия: «Я проверила журнал трижды. Ни одной лишней строки. Это редкость».",
+        "",
+        "Требуется: завершённый Акт IX Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q146"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Вырастить сырьё из сортовых семян",
+          "icon": "minecraft:wheat_seeds"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подобрать культуру под напиток",
+          "icon": "minecraft:bookshelf"
+        },
+        {
+          "type": "checkmark",
+          "title": "Провести выдержку без перепадов",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить чистый анализ",
+          "icon": "minecraft:observer"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выпустить партию качества «Шедевр»",
+          "icon": "minecraft:nether_star"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q148",
+      "title": "Двести двадцать",
+      "subtitle": "Two Hundred Twenty",
+      "icon": "minecraft:item_frame",
+      "x": 15.0,
+      "y": 4.0,
+      "description": [
+        "Вся коллекция Пади. Каждый из 220 напитков в зале витрины.",
+        "",
+        "Требуется: завершённый Акт IX Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q147"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать 220 напитков (0/220)",
+          "icon": "minecraft:item_frame"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сверить книгу коллекции с Елисеем",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q149",
+      "title": "Совет дегустаторов",
+      "subtitle": "Tasting Council",
+      "icon": "minecraft:lectern",
+      "x": 0.0,
+      "y": 8.0,
+      "description": [
+        "Ульяна собирает совет мастеров: Мирон, Вера, Тихон и Ксения. Они смотрят журнал, витрину и завод. Оценка идёт по виду, аромату и записям, никто ничего не пьёт.",
+        "",
+        "Требуется: завершённый Акт XII Главы II.",
+        "Связь с другими направлениями: ALC_Q136."
+      ],
+      "dependencies": [
+        "euphoria:alc_q136",
+        "euphoria:alc_q148"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Пригласить всех пятерых в таверну",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Представить совету журнал партий",
+          "icon": "minecraft:lectern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать совету коллекцию",
+          "icon": "minecraft:item_frame"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать совету завод",
+          "icon": "minecraft:bell"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пройти оценку пяти мастеров (0/5)",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q150",
+      "title": "Легенда ремесла",
+      "subtitle": "Legend of the Craft",
+      "icon": "minecraft:nether_star",
+      "x": 2.5,
+      "y": 8.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Совет решил: в Пади появился мастер. Осталась последняя партия - шедевр под своей маркой, который встанет в витрину рядом с первым кувшином из таверны.",
+        "",
+        "Ульяна: «Ты начинал с трёх старых кадушек. Не забывай этого».",
+        "",
+        "Требуется: завершённый Акт XII Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q149"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выпустить шедевр под своей маркой",
+          "icon": "minecraft:nether_star"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить его в витрину рядом с первой партией",
+          "icon": "minecraft:item_frame"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить последнюю запись Ульяны в журнале",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить звание «Легенда ремесла»",
+          "icon": "minecraft:bell"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "title": "Витрина коллекции",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 18.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    },
+    {
+      "title": "Региональные напитки",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    },
+    {
+      "title": "Совет дегустаторов",
+      "x": -1.0,
+      "y": 7.0,
+      "w": 4.5,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:wheat",
+    "alpha": 0.07,
+    "tile": 3.0
+  }
+}

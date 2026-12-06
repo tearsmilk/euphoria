@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "euphoriarealm",
+  "version": "${version}",
+  "name": "EuphoriaRealm",
+  "description": "Сюжетный мод сборки Euphoria: квестовая книга (клавиша G), data-driven квесты и прогресс игроков.",
+  "authors": [
+    "tearsmilk"
+  ],
+  "contact": {},
+  "license": "ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.euphoria.realm.EuphoriaRealm"
+    ],
+    "client": [
+      "com.euphoria.realm.client.EuphoriaRealmClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

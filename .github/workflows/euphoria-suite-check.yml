@@ -1,0 +1,17 @@
+name: Euphoria suite check
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Проверка системы целостности модов
+        run: python3 suite/patch.py --check

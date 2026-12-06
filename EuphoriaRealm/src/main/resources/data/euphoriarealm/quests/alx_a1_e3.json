@@ -1,0 +1,438 @@
+{
+  "id": "alx_a1_e3",
+  "group": "Сюжет. История Алексии. Акт I «Осколки прошлого»",
+  "title": "III. Лица без имён",
+  "icon": "minecraft:painting",
+  "order": 2030,
+  "quests": [
+    {
+      "id": "euphoria:alx_act01_q021",
+      "title": "Хранитель старых вещей",
+      "subtitle": "Keeper of Old Things",
+      "icon": "minecraft:barrel",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Эдрик, собиратель и архивариус быта, хранит вещи, оставшиеся без владельцев. Он поможет опознать находки.",
+        "",
+        "Квест ALX_ACT01_Q021. Необязательная ветка «История Алексии».",
+        "Связь с другими этапами: ALX_ACT01_Q020."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q020"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти Эдрика среди его собрания",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать ему находки Алексии",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать, что он знает",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 14
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q022",
+      "title": "Неизвестное происхождение",
+      "subtitle": "Unknown Origin",
+      "icon": "minecraft:clay_ball",
+      "x": 2.5,
+      "y": 0.0,
+      "description": [
+        "Одна из вещей Алексии сделана не местными руками. Эдрик не узнаёт ни материал, ни работу.",
+        "",
+        "Квест ALX_ACT01_Q022. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q021"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Изучить необычный предмет",
+          "icon": "minecraft:spyglass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить его с местными изделиями",
+          "icon": "minecraft:clay_ball"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать вывод о чужом происхождении",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 14
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q023",
+      "title": "Письмо без адреса",
+      "subtitle": "A Letter with No Address",
+      "icon": "minecraft:paper",
+      "x": 5.0,
+      "y": 0.0,
+      "description": [
+        "Среди вещей находится письмо без адреса, написанное незнакомым почерком. Кому оно предназначалось?",
+        "",
+        "Квест ALX_ACT01_Q023. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q022"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Поднять старое письмо",
+          "item": "minecraft:paper",
+          "count": 1,
+          "consume": false,
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Прочитать письмо вместе с Алексией",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить знакомые Алексии слова",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 14
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q024",
+      "title": "Потерянные страницы",
+      "subtitle": "The Lost Pages",
+      "icon": "minecraft:book",
+      "x": 7.5,
+      "y": 0.0,
+      "description": [
+        "От письма уцелели не все страницы. Остальные нужно отыскать среди собрания Эдрика.",
+        "",
+        "Квест ALX_ACT01_Q024. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q023"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Собрать недостающие страницы",
+          "item": "minecraft:paper",
+          "count": 3,
+          "consume": false,
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сложить страницы по порядку",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Восстановить смысл записи",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q025",
+      "title": "Чужие воспоминания",
+      "subtitle": "Others' Memories",
+      "icon": "minecraft:painting",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "В записях упомянуты люди, которых Алексия будто знала. Но их лица в её памяти без имён.",
+        "",
+        "Квест ALX_ACT01_Q025. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q024"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Рассмотреть изображения людей",
+          "icon": "minecraft:painting"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить видение лиц без имён",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать, кого удалось почувствовать знакомым",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q026",
+      "title": "Закрытый архив",
+      "subtitle": "The Sealed Archive",
+      "icon": "minecraft:iron_door",
+      "x": 12.5,
+      "y": 0.0,
+      "description": [
+        "Часть записей хранится в запертом архиве. Чтобы попасть внутрь, нужно разрешение хранителя.",
+        "",
+        "Квест ALX_ACT01_Q026. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q025"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти вход в закрытый архив",
+          "icon": "minecraft:iron_door"
+        },
+        {
+          "type": "checkmark",
+          "title": "Договориться с хранителем о допуске",
+          "icon": "minecraft:emerald"
+        },
+        {
+          "type": "checkmark",
+          "title": "Открыть архив",
+          "icon": "minecraft:tripwire_hook"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q027",
+      "title": "Имя, которого не вспомнить",
+      "subtitle": "A Name Unremembered",
+      "icon": "minecraft:name_tag",
+      "x": 15.0,
+      "y": 0.0,
+      "description": [
+        "В архиве встречается имя, которое, возможно, принадлежало самой Алексии. Но она не чувствует отклика.",
+        "",
+        "Квест ALX_ACT01_Q027. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q026"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти запись с именем",
+          "icon": "minecraft:name_tag"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить, отзывается ли имя в памяти",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать находку, не делая выводов",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q028",
+      "title": "Предмет из другой жизни",
+      "subtitle": "An Object from Another Life",
+      "icon": "minecraft:gold_ingot",
+      "x": 0.0,
+      "y": 4.0,
+      "description": [
+        "В архиве хранится вещь, явно связанная с Алексией и с другим, непохожим миром.",
+        "",
+        "Квест ALX_ACT01_Q028. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q027"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Изучить предмет из другой жизни",
+          "icon": "minecraft:gold_ingot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить воспоминание, связанное с ним",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать детали предмета",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q029",
+      "title": "Первый ясный образ",
+      "subtitle": "The First Clear Image",
+      "icon": "minecraft:glow_ink_sac",
+      "x": 2.5,
+      "y": 4.0,
+      "description": [
+        "Впервые воспоминание приходит чётко: дом, свет, люди рядом. Алексия понимает, что у неё была семья.",
+        "",
+        "Квест ALX_ACT01_Q029. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q028"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сосредоточиться на ясном образе",
+          "icon": "minecraft:glow_ink_sac"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить первое чёткое воспоминание",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подробно записать образ семьи",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act01_q030",
+      "title": "Нити одной истории",
+      "subtitle": "Threads of One Story",
+      "icon": "minecraft:string",
+      "x": 5.0,
+      "y": 4.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Игрок и Алексия связывают все зацепки: вещи, письма, лица. Становится ясно, что прошлое уходит за пределы обычного мира.",
+        "",
+        "Квест ALX_ACT01_Q030. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act01_q029"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Свести все нити воедино",
+          "icon": "minecraft:string"
+        },
+        {
+          "type": "checkmark",
+          "title": "Определить, куда ведёт история",
+          "icon": "minecraft:filled_map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Принять, что искать придётся дальше",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 38
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "title": "Хранитель старых вещей",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    },
+    {
+      "title": "Предмет из другой жизни",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:writable_book",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
+}

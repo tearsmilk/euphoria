@@ -1,0 +1,432 @@
+{
+  "id": "alx_a2_e3",
+  "group": "Сюжет. История Алексии. Акт II «Дорога домой»",
+  "title": "III. Город воспоминаний",
+  "icon": "minecraft:soul_lantern",
+  "order": 2130,
+  "quests": [
+    {
+      "id": "euphoria:alx_act02_q086",
+      "title": "За городскими воротами",
+      "subtitle": "Beyond the City Gates",
+      "icon": "minecraft:iron_door",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Игрок и Алексия входят в город. Система допуска для путешественников без магии: городской страж проверяет разрешение.",
+        "",
+        "Квест ALX_ACT02_Q086. Необязательная ветка «История Алексии».",
+        "Связь с другими этапами: ALX_ACT02_Q085."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q085"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подойти к городским воротам",
+          "icon": "minecraft:iron_door"
+        },
+        {
+          "type": "checkmark",
+          "title": "Предъявить разрешение стражу",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Войти в город",
+          "icon": "minecraft:bell"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 39
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q087",
+      "title": "Незнакомое знакомое",
+      "subtitle": "Familiar and Strange",
+      "icon": "minecraft:lodestone",
+      "x": 2.5,
+      "y": 0.0,
+      "description": [
+        "Алексия пытается ориентироваться: часть улиц кажется знакомой, другие сильно изменились за годы отсутствия.",
+        "",
+        "Квест ALX_ACT02_Q087. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q086"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Пройтись по первым улицам",
+          "icon": "minecraft:lodestone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить знакомые и изменившиеся места",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать наблюдения Алексии",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 39
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q088",
+      "title": "Светящиеся улицы",
+      "subtitle": "Glowing Streets",
+      "icon": "minecraft:soul_lantern",
+      "x": 5.0,
+      "y": 0.0,
+      "description": [
+        "Игрок знакомится с магической архитектурой, освещением и повседневной жизнью города. Создавать увиденные устройства нельзя.",
+        "",
+        "Квест ALX_ACT02_Q088. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q087"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Осмотреть магическое освещение",
+          "icon": "minecraft:soul_lantern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Понаблюдать за повседневной магией города",
+          "icon": "minecraft:glowstone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать увиденное",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 39
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q089",
+      "title": "Место для отдыха",
+      "subtitle": "A Place to Rest",
+      "icon": "minecraft:purple_bed",
+      "x": 7.5,
+      "y": 0.0,
+      "description": [
+        "Игрок получает доступ к гостевому дому - временной сюжетной базе. Здесь появляется точка сохранения.",
+        "",
+        "Квест ALX_ACT02_Q089. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q088"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти гостевой дом",
+          "icon": "minecraft:oak_door"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разместиться в комнате",
+          "icon": "minecraft:purple_bed"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить точку сохранения",
+          "icon": "minecraft:respawn_anchor"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q090",
+      "title": "Утро в другом мире",
+      "subtitle": "Morning in Another World",
+      "icon": "minecraft:clock",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Игрок наблюдает обычную жизнь города: прогулка, бытовые взаимодействия и необязательные разговоры с жителями.",
+        "",
+        "Квест ALX_ACT02_Q090. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q089"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Встретить утро в городе",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с местными жителями",
+          "icon": "minecraft:emerald"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разделить спокойное утро с Алексией",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q091",
+      "title": "Рыночная площадь",
+      "subtitle": "The Market Square",
+      "icon": "minecraft:emerald",
+      "x": 12.5,
+      "y": 0.0,
+      "description": [
+        "Игрок посещает городской рынок: торговцы, местные продукты, декоративные предметы и культурные особенности. Магическое оборудование не продаётся.",
+        "",
+        "Квест ALX_ACT02_Q091. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q090"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Обойти рыночную площадь",
+          "icon": "minecraft:emerald"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть местные продукты",
+          "icon": "minecraft:apple"
+        },
+        {
+          "type": "checkmark",
+          "title": "Рассмотреть декоративные товары",
+          "icon": "minecraft:flower_banner_pattern"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q092",
+      "title": "Знакомый аромат",
+      "subtitle": "A Familiar Scent",
+      "icon": "minecraft:sweet_berries",
+      "x": 15.0,
+      "y": 0.0,
+      "description": [
+        "Определённое растение или блюдо вызывает у Алексии новое воспоминание, опирающееся на ранее установленные мотивы.",
+        "",
+        "Квест ALX_ACT02_Q092. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q091"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Найти знакомый Алексии аромат",
+          "icon": "minecraft:sweet_berries"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пережить новое воспоминание",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать воспоминание",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q093",
+      "title": "Сад из воспоминаний",
+      "subtitle": "A Garden of Memories",
+      "icon": "minecraft:flowering_azalea",
+      "x": 0.0,
+      "y": 4.0,
+      "description": [
+        "Игрок посещает городской сад. Алексия узнаёт место из одного из воспоминаний первого акта.",
+        "",
+        "Квест ALX_ACT02_Q093. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q092"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Войти в городской сад",
+          "icon": "minecraft:flowering_azalea"
+        },
+        {
+          "type": "checkmark",
+          "title": "Узнать место из воспоминания",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Связать сад с прошлым",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q094",
+      "title": "Город, который изменился",
+      "subtitle": "The City That Changed",
+      "icon": "minecraft:filled_map",
+      "x": 2.5,
+      "y": 4.0,
+      "description": [
+        "Игрок узнаёт, что изменилось в городе за время отсутствия Алексии. Нужно сопоставить прошлое и настоящее.",
+        "",
+        "Квест ALX_ACT02_Q094. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q093"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сравнить старый и новый город",
+          "icon": "minecraft:filled_map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выслушать Алексию о переменах",
+          "icon": "minecraft:amethyst_shard"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить, что изменилось",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alx_act02_q095",
+      "title": "Первый настоящий след",
+      "subtitle": "The First Real Trail",
+      "icon": "minecraft:lodestone",
+      "x": 5.0,
+      "y": 4.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Игрок получает достоверные сведения о районе, где могла жить семья Алексии. Открывается дальнейшее расследование.",
+        "",
+        "Квест ALX_ACT02_Q095. Необязательная ветка «История Алексии»."
+      ],
+      "dependencies": [
+        "euphoria:alx_act02_q094"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить сведения о семейном районе",
+          "icon": "minecraft:lodestone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить район на карте города",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Обсудить находку с Алексией",
+          "icon": "minecraft:amethyst_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "title": "За городскими воротами",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    },
+    {
+      "title": "Сад из воспоминаний",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1A5038A0",
+      "borderItem": "minecraft:paper",
+      "alpha": 0.08
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:writable_book",
+    "alpha": 0.05,
+    "tile": 3.0
+  }
+}

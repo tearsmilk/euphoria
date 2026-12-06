@@ -1,0 +1,598 @@
+{
+  "id": "alc_d07",
+  "group": "Ветка. Алкогольная промышленность",
+  "title": "VII. Дистилляция",
+  "icon": "minecraft:copper_block",
+  "order": 1070,
+  "quests": [
+    {
+      "id": "euphoria:alc_q077",
+      "title": "Письмо медника",
+      "subtitle": "Coppersmith's Letter",
+      "icon": "minecraft:paper",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "В Медной слободе работает медник Тихон. Он слышал о партиях из «Тёплого забоя» и пишет, что может собрать перегонный куб, если игрок освоит медь.",
+        "",
+        "Алексия: «Перегонка - это давление, огонь и дисциплина. Я буду считать каждый шаг, а ты - соблюдать».",
+        "",
+        "Требуется: завершённый Акт III Главы II.",
+        "Связь с другими направлениями: ALC_Q032."
+      ],
+      "dependencies": [
+        "euphoria:alc_q032"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить письмо Тихона у Ульяны",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дойти до Медной слободы",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Тихоном Медником",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать Тихону медь Акта III",
+          "icon": "minecraft:copper_ingot"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q078",
+      "title": "Медный куб на огне",
+      "subtitle": "Copper Pot Still",
+      "icon": "minecraft:copper_block",
+      "x": 2.5,
+      "y": 0.0,
+      "description": [
+        "Тихон собирает куб, шлем и трубку. Работа долгая: каждый шов проверяют водой.",
+        "",
+        "Требуется: завершённый Акт III Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q077"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Принести медь",
+          "item": "minecraft:copper_ingot",
+          "count": 32,
+          "consume": false,
+          "icon": "minecraft:copper_ingot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выковать куб и шлем",
+          "icon": "minecraft:anvil"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выковать трубку",
+          "icon": "minecraft:lightning_rod"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить швы водой",
+          "icon": "minecraft:water_bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить куб в цехе слободы",
+          "icon": "minecraft:copper_block"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q079",
+      "title": "Первая перегонка",
+      "subtitle": "First Run",
+      "icon": "minecraft:copper_ingot",
+      "x": 5.0,
+      "y": 0.0,
+      "description": [
+        "Первая перегонка проводится под присмотром Тихона. Игрок следит за шкалой куба и не отходит от огня.",
+        "",
+        "Требуется: завершённый Акт III Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q078"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подготовить сброженную основу",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разжечь огонь под кубом",
+          "icon": "minecraft:campfire"
+        },
+        {
+          "type": "checkmark",
+          "title": "Следить за шкалой куба до конца перегонки",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать дистиллят",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать ход перегонки",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q080",
+      "title": "Три фракции",
+      "subtitle": "Three Cuts",
+      "icon": "minecraft:glass_bottle",
+      "x": 7.5,
+      "y": 0.0,
+      "description": [
+        "На шкале куба три зоны: «головы», «сердце», «хвосты». В напиток идёт только сердце; головы и хвосты уходят в технический спирт для лаборатории.",
+        "",
+        "Требуется: завершённый Акт III Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q079"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Отделить «головы»",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать «сердце»",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отделить «хвосты»",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать технический спирт Тихону",
+          "icon": "minecraft:chest"
+        },
+        {
+          "type": "checkmark",
+          "title": "Оценить чистоту «сердца»",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q081",
+      "title": "Зерновой дистиллят",
+      "subtitle": "Grain Spirit",
+      "icon": "minecraft:wheat",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Зерновая основа из амбара даёт простой и чистый дистиллят.",
+        "",
+        "Требуется: завершённый Акт III Главы II.",
+        "Связь с другими направлениями: ALC_Q021."
+      ],
+      "dependencies": [
+        "euphoria:alc_q021",
+        "euphoria:alc_q080"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Взять зерно из амбара",
+          "item": "minecraft:wheat",
+          "count": 32,
+          "consume": false,
+          "icon": "minecraft:wheat"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сбродить зерновую основу",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перегнать основу",
+          "icon": "minecraft:copper_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать «сердце»",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q082",
+      "title": "Винный дистиллят",
+      "subtitle": "Wine Spirit",
+      "icon": "minecraft:red_dye",
+      "x": 12.5,
+      "y": 0.0,
+      "description": [
+        "Из домашнего красного выходит ароматный дистиллят. Вера просит часть для креплёного вина.",
+        "",
+        "Требуется: завершённый Акт III Главы II.",
+        "Связь с другими направлениями: ALC_Q054."
+      ],
+      "dependencies": [
+        "euphoria:alc_q054",
+        "euphoria:alc_q080"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Взять партию красного",
+          "icon": "minecraft:red_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перегнать вино",
+          "icon": "minecraft:copper_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать «сердце»",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отдать часть Вере",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q083",
+      "title": "Фруктовый дистиллят",
+      "subtitle": "Fruit Spirit",
+      "icon": "minecraft:apple",
+      "x": 15.0,
+      "y": 0.0,
+      "description": [
+        "Слива, груша и яблоко из сада дают разные фруктовые дистилляты.",
+        "",
+        "Требуется: завершённый Акт III Главы II.",
+        "Связь с другими направлениями: ALC_Q014."
+      ],
+      "dependencies": [
+        "euphoria:alc_q014",
+        "euphoria:alc_q080"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Сбродить фруктовые основы (0/3)",
+          "icon": "minecraft:apple"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перегнать каждую",
+          "icon": "minecraft:copper_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать три дистиллята",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить аромат",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q084",
+      "title": "Стальная колонна",
+      "subtitle": "Steel Column",
+      "icon": "minecraft:iron_block",
+      "x": 0.0,
+      "y": 4.0,
+      "description": [
+        "Сталь Акта IV позволяет поставить колонну с тарелками. Дистиллят выходит чище за один проход.",
+        "",
+        "Требуется: завершённый Акт IV Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q081"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Принести сталь",
+          "item": "minecraft:iron_ingot",
+          "count": 40,
+          "consume": false,
+          "icon": "minecraft:iron_ingot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выковать тарелки колонны (0/6)",
+          "icon": "minecraft:anvil"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать колонну",
+          "icon": "minecraft:iron_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить допуск Тихона",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q085",
+      "title": "Двойная перегонка",
+      "subtitle": "Double Distillation",
+      "icon": "minecraft:copper_ingot",
+      "x": 2.5,
+      "y": 4.0,
+      "description": [
+        "Повторная перегонка сердца даёт мягкий дистиллят для выдержки.",
+        "",
+        "Требуется: завершённый Акт IV Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q084"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать сердце первой перегонки",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перегнать повторно",
+          "icon": "minecraft:iron_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить с одиночной перегонкой",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q086",
+      "title": "Водяное охлаждение змеевика",
+      "subtitle": "Coil Cooling",
+      "icon": "minecraft:water_bucket",
+      "x": 5.0,
+      "y": 4.0,
+      "description": [
+        "Змеевик в бочке с проточной водой держит шкалу ровно, и сердце выходит длиннее.",
+        "",
+        "Требуется: завершённый Акт IV Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q084"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Выковать змеевик",
+          "icon": "minecraft:iron_bars"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить бочку охлаждения",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пустить проточную воду",
+          "icon": "minecraft:water_bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить ровность шкалы",
+          "icon": "minecraft:clock"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q087",
+      "title": "Паровой куб",
+      "subtitle": "Steam Still",
+      "icon": "minecraft:blast_furnace",
+      "x": 7.5,
+      "y": 4.0,
+      "description": [
+        "Пар Акта VII греет куб без открытого огня. Это безопаснее и ровнее.",
+        "",
+        "Требуется: завершённый Акт VII Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q086"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подключить куб к паровой линии",
+          "icon": "minecraft:blast_furnace"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить паровой вентиль",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Провести пробную перегонку на паре",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать расход пара",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q088",
+      "title": "Перегонный цех",
+      "subtitle": "Distillery",
+      "icon": "minecraft:bell",
+      "x": 10.0,
+      "y": 4.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Колонна непрерывного действия, паровые кубы и змеевики работают как один цех.",
+        "",
+        "Требуется: завершённый Акт VII Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q085",
+        "euphoria:alc_q087"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать колонну непрерывного действия",
+          "icon": "minecraft:iron_block"
+        },
+        {
+          "type": "checkmark",
+          "title": "Наладить подачу основы",
+          "icon": "minecraft:hopper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Наладить сбор сердца и технического спирта",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Открыть цех вместе с Тихоном",
+          "icon": "minecraft:bell"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "title": "Письмо медника",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    },
+    {
+      "title": "Стальная колонна",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 12.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:wheat",
+    "alpha": 0.07,
+    "tile": 3.0
+  }
+}

@@ -1,0 +1,582 @@
+{
+  "id": "alc_d01",
+  "group": "Ветка. Алкогольная промышленность",
+  "title": "I. Основы производства",
+  "icon": "minecraft:barrel",
+  "order": 1010,
+  "quests": [
+    {
+      "id": "euphoria:alc_q001",
+      "title": "Деревенская таверна",
+      "subtitle": "Village Tavern",
+      "icon": "minecraft:barrel",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Вечером Горная Падь собирается в таверне «Тёплый забой». Ульяна Хмелёва наливает усталым забойщикам квас и лёгкое пиво по старым записям, но её погреб мал, а кадушки рассыхаются. Она просит помочь и обещает научить ремеслу.",
+        "",
+        "Алексия: «Я посчитаю, ты поработаешь руками. Пробовать не буду, даже не уговаривай».",
+        "",
+        "Требуется: завершённый Акт II Главы II.",
+        "Ветка открывается после квеста CH02_ACT02_Q032: разговор с Ульяной, тема alcohol_intro."
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Ульяной в таверне «Тёплый забой»",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть зал таверны и стойку",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Спуститься в погреб под таверной",
+          "icon": "minecraft:ladder"
+        },
+        {
+          "type": "checkmark",
+          "title": "Осмотреть старые кадушки (0/3)",
+          "icon": "minecraft:spruce_planks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Прочитать тетрадь Ульяны со старыми записями",
+          "icon": "minecraft:book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать в журнал, что нужно починить",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 6
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "euphoria:alc_q002",
+      "title": "Старые кадушки",
+      "subtitle": "Old Tubs",
+      "icon": "minecraft:composter",
+      "x": 2.5,
+      "y": 0.0,
+      "description": [
+        "Три кадушки в погребе рассохлись и текут. Новые обручи Ульяна купить не может, а старые ещё можно перебить. Нужны доски, железные полосы и терпение.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q001"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Подготовить еловые доски",
+          "item": "minecraft:spruce_planks",
+          "count": 24,
+          "consume": false,
+          "icon": "minecraft:spruce_planks"
+        },
+        {
+          "type": "item",
+          "title": "Принести железо на полосы обручей",
+          "item": "minecraft:iron_ingot",
+          "count": 3,
+          "consume": false,
+          "icon": "minecraft:iron_ingot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выковать новые обручи (0/6)",
+          "icon": "minecraft:smithing_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Перебрать и стянуть кадушки (0/3)",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Замочить кадушки на ночь и проверить, что не текут",
+          "icon": "minecraft:water_bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать работу Ульяне",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q003",
+      "title": "Журнал партий",
+      "subtitle": "Batch Journal",
+      "icon": "minecraft:writable_book",
+      "x": 5.0,
+      "y": 0.0,
+      "description": [
+        "Ульяна держит рецепты в голове, а итоги - нигде. Алексия предлагает завести журнал: что заложено, когда, в какой кадушке и что вышло.",
+        "",
+        "Алексия: «Без записи любая хорошая партия - случайность. С записью - повторяемый результат».",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q001"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить у Алексии форму журнала партий",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Переписать последние три партии Ульяны (0/3)",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пронумеровать кадушки",
+          "icon": "minecraft:name_tag"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить журнал на пюпитр в погребе",
+          "icon": "minecraft:lectern"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сверить журнал с Ульяной",
+          "icon": "minecraft:book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q004",
+      "title": "Чистая тара",
+      "subtitle": "Clean Vessels",
+      "icon": "minecraft:water_bucket",
+      "x": 7.5,
+      "y": 0.0,
+      "description": [
+        "Половина испорченных партий Ульяны начиналась с грязной тары. Перед закладкой кадушки нужно отмыть, ошпарить и просушить. В журнал добавляется строка «тара чистая».",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q002"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Натаскать воды",
+          "item": "minecraft:water_bucket",
+          "count": 4,
+          "consume": false,
+          "icon": "minecraft:water_bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Нагреть воду на костре",
+          "icon": "minecraft:campfire"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отмыть и ошпарить кадушки (0/3)",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Просушить кадушки на солнце",
+          "icon": "minecraft:sunflower"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить в журнале чистоту тары",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 7
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q005",
+      "title": "Ручной пресс",
+      "subtitle": "Hand Press",
+      "icon": "minecraft:piston",
+      "x": 10.0,
+      "y": 0.0,
+      "description": [
+        "Для сока из яблок и ягод нужен пресс. Ульяна помнит устройство: рама из бруса, винт и плита. Винт можно заменить клином и рычагом из деталей Акта I.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q002"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Заготовить дубовые брёвна для рамы",
+          "item": "minecraft:oak_log",
+          "count": 8,
+          "consume": false,
+          "icon": "minecraft:oak_log"
+        },
+        {
+          "type": "item",
+          "title": "Принести железо для скоб и заклёпок",
+          "item": "minecraft:iron_ingot",
+          "count": 2,
+          "consume": false,
+          "icon": "minecraft:iron_ingot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать раму пресса из бруса",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить рычаг и клин",
+          "icon": "minecraft:lever"
+        },
+        {
+          "type": "checkmark",
+          "title": "Пробный отжим: выжать сок из яблок (0/8)",
+          "icon": "minecraft:apple"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать выход сока в журнал",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q006",
+      "title": "Погреб под таверной",
+      "subtitle": "Tavern Cellar",
+      "icon": "minecraft:cobblestone",
+      "x": 12.5,
+      "y": 0.0,
+      "description": [
+        "Погреб тесный, сырой и неровно холодный. Нужно расчистить его, выложить пол камнем и поставить полки, чтобы партии стояли в одном режиме.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q003"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Добыть камень для пола и стен",
+          "item": "minecraft:cobblestone",
+          "count": 64,
+          "consume": false,
+          "icon": "minecraft:cobblestone"
+        },
+        {
+          "type": "checkmark",
+          "title": "Расчистить погреб от мусора",
+          "icon": "minecraft:iron_shovel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выложить пол и укрепить стену",
+          "icon": "minecraft:stone_bricks"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сделать продух под потолком",
+          "icon": "minecraft:oak_trapdoor"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить полки для кадушек (0/4)",
+          "icon": "minecraft:spruce_slab"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить, что в погребе ровно прохладно",
+          "icon": "minecraft:torch"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q007",
+      "title": "Первая закваска",
+      "subtitle": "First Starter",
+      "icon": "minecraft:bread",
+      "x": 15.0,
+      "y": 0.0,
+      "description": [
+        "Ульяна хранит закваску в глиняном горшке и подкармливает её мукой. Нужно поддержать культуру живой три дня, прежде чем закладывать партию.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q004",
+        "euphoria:alc_q005"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Принести пшеницу на муку",
+          "item": "minecraft:wheat",
+          "count": 12,
+          "consume": false,
+          "icon": "minecraft:wheat"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить горшок с закваской у Ульяны",
+          "icon": "minecraft:flower_pot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подкармливать закваску три дня (0/3)",
+          "icon": "minecraft:bread"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отметить время подкормки в журнале",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать живую закваску Ульяне",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q008",
+      "title": "Первая партия",
+      "subtitle": "First Batch",
+      "icon": "minecraft:honey_bottle",
+      "x": 0.0,
+      "y": 4.0,
+      "description": [
+        "Всё готово: чистая кадушка, сок, закваска и прохладный погреб. Первая партия - лёгкий яблочный напиток для таверны. Цель - не идеал, а ровный результат без порчи.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q006",
+        "euphoria:alc_q007"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Собрать яблоки",
+          "item": "minecraft:apple",
+          "count": 16,
+          "consume": false,
+          "icon": "minecraft:apple"
+        },
+        {
+          "type": "checkmark",
+          "title": "Выжать сок на ручном прессе",
+          "icon": "minecraft:piston"
+        },
+        {
+          "type": "checkmark",
+          "title": "Заложить партию в чистую кадушку",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дождаться окончания брожения",
+          "icon": "minecraft:clock"
+        },
+        {
+          "type": "checkmark",
+          "title": "Разлить партию в кувшины (0/4)",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать номер партии и итог",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 9
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q009",
+      "title": "Дегустационный лист",
+      "subtitle": "Tasting Sheet",
+      "icon": "minecraft:paper",
+      "x": 2.5,
+      "y": 4.0,
+      "description": [
+        "Ульяна оценивает партию по цвету, прозрачности и аромату и записывает оценку. Игрок учится заполнять лист: качество партии видно без того, чтобы её пить.",
+        "",
+        "Алексия: «Цвет, прозрачность, запах, запись в журнале. Это и есть оценка. Остальное - дело гостей таверны».",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q008"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Получить у Ульяны дегустационный лист",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Оценить цвет и прозрачность партии",
+          "icon": "minecraft:glass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Оценить аромат партии",
+          "icon": "minecraft:poppy"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить оценку с журналом партии",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Поставить дегустационный стол в таверне",
+          "icon": "minecraft:lectern"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q010",
+      "title": "Своё дело",
+      "subtitle": "One's Own Trade",
+      "icon": "minecraft:emerald",
+      "x": 5.0,
+      "y": 4.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Первая партия ушла в зал, гости довольны. Ульяна предлагает партнёрство: таверна берёт напитки, игрок строит своё производство. Открываются поля, брожение, бондарня и витрина коллекции.",
+        "",
+        "Требуется: завершённый Акт II Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q009"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Обсудить с Ульяной условия партнёрства",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать в таверну партию обычного качества или выше (0/4)",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить от Ульяны план старого выгона",
+          "icon": "minecraft:map"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить первую оплату",
+          "icon": "minecraft:emerald"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 27
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "title": "Деревенская таверна",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    },
+    {
+      "title": "Первая партия",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 7.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:wheat",
+    "alpha": 0.07,
+    "tile": 3.0
+  }
+}

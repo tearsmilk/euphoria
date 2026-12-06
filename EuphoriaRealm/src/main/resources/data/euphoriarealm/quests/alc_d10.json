@@ -1,0 +1,640 @@
+{
+  "id": "alc_d10",
+  "group": "Ветка. Алкогольная промышленность",
+  "title": "X. Купажирование",
+  "icon": "minecraft:cauldron",
+  "order": 1100,
+  "quests": [
+    {
+      "id": "euphoria:alc_q115",
+      "title": "Купажный стол",
+      "subtitle": "Blending Table",
+      "icon": "minecraft:crafting_table",
+      "x": 0.0,
+      "y": 0.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Купажистка Ксения Долина работает в Погребах Пади. Она смешивает партии, чтобы каждый год вино выходило одинаковым, даже если урожай другой.",
+        "",
+        "Ксения: «Один сорт - это голос. Купаж - это хор. Хор не должен зависеть от того, у кого простуда».",
+        "",
+        "Требуется: завершённый Акт V Главы II.",
+        "Связь с другими направлениями: ALC_Q059."
+      ],
+      "dependencies": [
+        "euphoria:alc_q059"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Поговорить с Ксенией Долиной",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "item",
+          "title": "Подготовить стекло на мерные кувшины",
+          "item": "minecraft:glass",
+          "count": 12,
+          "consume": false,
+          "icon": "minecraft:glass"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сделать мерные кувшины (0/5)",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать купажный стол",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Завести раздел купажей в журнале",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q116_gather1",
+      "title": "Сбор материалов",
+      "subtitle": "Доли компонентов",
+      "icon": "minecraft:glass_bottle",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:alc_q115"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать пробу с перевесом красного",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать пробу поровну",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать пробу с перевесом белого",
+          "icon": "minecraft:glass_bottle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 2.5,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:alc_q116_craft1",
+      "title": "Работа 1/2",
+      "subtitle": "Доли компонентов",
+      "icon": "minecraft:red_dye",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:alc_q116_gather1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Взять красное домашнее",
+          "icon": "minecraft:red_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Взять белое домашнее",
+          "icon": "minecraft:white_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Оценить каждую пробу на дегустационном столе",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 2
+        }
+      ],
+      "x": 5.5,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:alc_q116_craft2",
+      "title": "Работа 2/2",
+      "subtitle": "Доли компонентов",
+      "icon": "minecraft:writable_book",
+      "shape": "square",
+      "size": 1.0,
+      "dependencies": [
+        "euphoria:alc_q116_craft1"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Записать лучшие доли",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 1
+        }
+      ],
+      "x": 8.5,
+      "y": 0.0
+    },
+    {
+      "id": "euphoria:alc_q116",
+      "title": "Доли компонентов",
+      "subtitle": "Component Shares",
+      "icon": "minecraft:paper",
+      "x": 11.5,
+      "y": 0.0,
+      "description": [
+        "Купаж - это доли. Ксения даёт задание: смешать красное и белое в трёх разных долях и понять, какая ближе к целевому профилю.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q116_craft2"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подвести итог: «Доли компонентов»",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q117",
+      "title": "Купаж вин",
+      "subtitle": "Wine Blend",
+      "icon": "minecraft:purple_dye",
+      "x": 14.0,
+      "y": 0.0,
+      "description": [
+        "Таверне нужно постоянное вино дома. Ксения предлагает собрать его из трёх вин так, чтобы оно не менялось от урожая к урожаю.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q116"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Подобрать красный компонент",
+          "icon": "minecraft:red_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подобрать белый компонент",
+          "icon": "minecraft:white_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подобрать сортовой компонент",
+          "icon": "minecraft:purple_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать купаж трёх вин",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Попасть в целевой профиль",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать купаж «Вино дома»",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q118",
+      "title": "Купаж пива",
+      "subtitle": "Beer Blend",
+      "icon": "minecraft:honey_bottle",
+      "x": 0.0,
+      "y": 4.0,
+      "description": [
+        "Мирон сомневается, что пиво можно купажировать. Ксения уверена, что можно: светлое и тёмное в одной партии дают сорт, которого нет в отдельности.",
+        "",
+        "Требуется: завершённый Акт V Главы II.",
+        "Связь с другими направлениями: ALC_Q045."
+      ],
+      "dependencies": [
+        "euphoria:alc_q045",
+        "euphoria:alc_q116"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Уговорить Мирона попробовать",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Взять партию светлого",
+          "icon": "minecraft:honey_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Взять партию тёмного",
+          "icon": "minecraft:cocoa_beans"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать купаж пива",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Попасть в целевой профиль",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Показать результат Мирону",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q119",
+      "title": "Купаж крепких",
+      "subtitle": "Spirits Blend",
+      "icon": "minecraft:glass_bottle",
+      "x": 2.5,
+      "y": 4.0,
+      "description": [
+        "Тихон присылает три дистиллята разных основ. Ксения просит собрать из них один напиток, мягче каждого по отдельности.",
+        "",
+        "Требуется: завершённый Акт V Главы II.",
+        "Связь с другими направлениями: ALC_Q103."
+      ],
+      "dependencies": [
+        "euphoria:alc_q103",
+        "euphoria:alc_q116"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Взять зерновой дистиллят",
+          "icon": "minecraft:wheat"
+        },
+        {
+          "type": "checkmark",
+          "title": "Взять фруктовый дистиллят",
+          "icon": "minecraft:apple"
+        },
+        {
+          "type": "checkmark",
+          "title": "Взять виноградный дистиллят",
+          "icon": "minecraft:sweet_berries"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать купаж крепких",
+          "icon": "minecraft:crafting_table"
+        },
+        {
+          "type": "checkmark",
+          "title": "Дать купажу отлежаться в бочке",
+          "icon": "minecraft:barrel"
+        },
+        {
+          "type": "checkmark",
+          "title": "Попасть в целевой профиль",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q120",
+      "title": "Дозатор",
+      "subtitle": "Doser",
+      "icon": "minecraft:dispenser",
+      "x": 5.0,
+      "y": 4.0,
+      "description": [
+        "Руками доли гуляют. Механизмы Акта V позволяют собрать дозатор: он отмеряет каждую долю одинаково, партия за партией.",
+        "",
+        "Требуется: завершённый Акт V Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q116"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "title": "Принести железо на механизм",
+          "item": "minecraft:iron_ingot",
+          "count": 8,
+          "consume": false,
+          "icon": "minecraft:iron_ingot"
+        },
+        {
+          "type": "checkmark",
+          "title": "Собрать дозатор",
+          "icon": "minecraft:dispenser"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подвести вращение",
+          "icon": "minecraft:water_bucket"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отмерить купаж на дозаторе",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить разброс с ручным купажом",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q121",
+      "title": "Лаборатория вкуса",
+      "subtitle": "Taste Lab",
+      "icon": "minecraft:brewing_stand",
+      "x": 7.5,
+      "y": 4.0,
+      "description": [
+        "С электричеством Акта VIII Ксения ставит лабораторию. Профиль партии теперь видно не только по листу, но и в цифрах.",
+        "",
+        "Требуется: завершённый Акт VIII Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q120"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать лабораторию вкуса",
+          "icon": "minecraft:brewing_stand"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подключить лабораторию к сети",
+          "icon": "minecraft:redstone_torch"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сдать технический спирт на реактивы",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Снять профиль трёх партий (0/3)",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Сравнить цифры с дегустационными листами",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q122",
+      "title": "Повторяемый купаж",
+      "subtitle": "Repeatable Blend",
+      "icon": "minecraft:writable_book",
+      "x": 10.0,
+      "y": 4.0,
+      "description": [
+        "Рецептура купажа записывается в журнал и повторяется на любой партии. Это и есть промышленный купаж.",
+        "",
+        "Требуется: завершённый Акт VIII Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q121"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Записать рецептуру купажа",
+          "icon": "minecraft:writable_book"
+        },
+        {
+          "type": "checkmark",
+          "title": "Повторить купаж на дозаторе",
+          "icon": "minecraft:dispenser"
+        },
+        {
+          "type": "checkmark",
+          "title": "Повторить купаж ещё раз",
+          "icon": "minecraft:dispenser"
+        },
+        {
+          "type": "checkmark",
+          "title": "Снять профиль обеих партий",
+          "icon": "minecraft:brewing_stand"
+        },
+        {
+          "type": "checkmark",
+          "title": "Совпасть по профилю",
+          "icon": "minecraft:paper"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q123",
+      "title": "Анализатор партии",
+      "subtitle": "Batch Analyzer",
+      "icon": "minecraft:observer",
+      "x": 12.5,
+      "y": 4.0,
+      "description": [
+        "Химия Акта IX даёт анализатор: он находит примеси, которых не видно на глаз и не слышно в аромате. Без него не бывает «Превосходного» и «Шедевра».",
+        "",
+        "Требуется: завершённый Акт IX Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q122"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Собрать анализатор партии",
+          "icon": "minecraft:observer"
+        },
+        {
+          "type": "checkmark",
+          "title": "Подключить к лаборатории",
+          "icon": "minecraft:redstone_torch"
+        },
+        {
+          "type": "checkmark",
+          "title": "Проверить три партии на примеси (0/3)",
+          "icon": "minecraft:paper"
+        },
+        {
+          "type": "checkmark",
+          "title": "Отправить партию с примесями в компост",
+          "icon": "minecraft:composter"
+        },
+        {
+          "type": "checkmark",
+          "title": "Записать причину примесей",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "euphoria:alc_q124",
+      "title": "Мастер купажа",
+      "subtitle": "Blend Master",
+      "icon": "minecraft:enchanted_book",
+      "x": 15.0,
+      "y": 4.0,
+      "shape": "circle",
+      "size": 1.25,
+      "description": [
+        "Ксения устраивает экзамен: три купажа, каждый высокого качества и с чистым анализом.",
+        "",
+        "Требуется: завершённый Акт IX Главы II."
+      ],
+      "dependencies": [
+        "euphoria:alc_q117",
+        "euphoria:alc_q118",
+        "euphoria:alc_q119",
+        "euphoria:alc_q123"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "Купаж вин качества «Высокое»",
+          "icon": "minecraft:purple_dye"
+        },
+        {
+          "type": "checkmark",
+          "title": "Купаж пива качества «Высокое»",
+          "icon": "minecraft:honey_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Купаж крепких качества «Высокое»",
+          "icon": "minecraft:glass_bottle"
+        },
+        {
+          "type": "checkmark",
+          "title": "Чистый анализ всех трёх",
+          "icon": "minecraft:observer"
+        },
+        {
+          "type": "checkmark",
+          "title": "Получить подпись Ксении в журнале",
+          "icon": "minecraft:writable_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "zlotie",
+          "amount": 40
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "title": "Купажный стол",
+      "x": -1.0,
+      "y": -1.0,
+      "w": 16.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    },
+    {
+      "title": "Купаж пива",
+      "x": -1.0,
+      "y": 3.0,
+      "w": 17.0,
+      "h": 2.0,
+      "fill": "#1EE0B44A",
+      "borderItem": "minecraft:wheat",
+      "alpha": 0.1
+    }
+  ],
+  "background": {
+    "type": "item",
+    "item": "minecraft:wheat",
+    "alpha": 0.07,
+    "tile": 3.0
+  }
+}
